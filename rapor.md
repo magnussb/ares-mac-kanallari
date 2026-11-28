@@ -1,6 +1,6 @@
-# Rapor 2026-11-28 10:13 UTC
+# Rapor 2026-11-28 18:52 UTC
 
-ESPN maç: 117 · EPG program: 650 · eşleşen maç: 43
+ESPN maç: 117 · EPG program: 590 · eşleşen maç: 43
 
 ## Çekim
 ```
@@ -16,52 +16,36 @@ ch_dsmart deneme 3: 0/2 kanal, 0 program
 [info]     ERR: Request failed with status code 403
 [info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Nov 30, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 429 program
+ch_tvplus deneme 1: 9/9 kanal, 396 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
-beIN: 4 kanal, 16 sayfa ok, 0 hata, 224 program
+beIN: 4 kanal, 14 sayfa ok, 2 hata, 199 program
 ```
 
 ## Kanal başına program
-- S SPORT: 47
-- S SPORT 2: 45
+- S SPORT: 41
+- S SPORT 2: 38
 - SPORTS TV: 42
-- TRT 1: 40
-- TRT SPOR: 36
-- TRT SPOR YILDIZ: 111
+- TRT 1: 42
+- TRT SPOR: 30
+- TRT SPOR YILDIZ: 99
 - TV8: 39
-- TV8,5: 41
+- TV8,5: 42
 - beIN SPORTS 1: 51
 - beIN SPORTS 2: 58
-- beIN SPORTS 3: 50
+- beIN SPORTS 3: 25
 - beIN SPORTS 4: 65
-- tabii spor: 25
+- tabii spor: 18
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 28.11 10:15 beIN SPORTS 4: Lorient - Rennes
-- 28.11 10:45 beIN SPORTS 1: Ç. Rizespor - Kasımpaşa
-- 28.11 11:15 beIN SPORTS 2: Ümraniyespor - Manisa FK
-- 28.11 11:30 beIN SPORTS 3: Brentford - Everton
-- 28.11 12:00 beIN SPORTS 4: Brest - Paris FC
-- 28.11 12:30 beIN SPORTS 1: C. Alanyaspor - T. Konyaspor
-- 28.11 13:30 TRT SPOR: Bandırma Spor - Batman P.
-- 28.11 13:30 beIN SPORTS 2: Bandırmaspor - Batman P.
-- 28.11 13:55 TRT SPOR YILDIZ: Halkbank - Fenerbahçe M.
-- 28.11 15:30 beIN SPORTS 3: Nott'm Forest - Chelsea
-- 28.11 15:45 beIN SPORTS 2: Göztepe - Trabzonspor
-- 28.11 16:00 TRT SPOR: Van Spor - Bursaspor
-- 28.11 16:05 tabii spor: Slavia Prag - Villerreal
-- 28.11 16:55 TRT SPOR YILDIZ: Beşiktaş - Raimond Sassari
-- 28.11 18:10 tabii spor: Galatasaray - Aston Villa
-- 28.11 18:55 TRT SPOR YILDIZ: Spor Toto - Ziraat Bankkart
-- 28.11 19:00 TRT SPOR: Muğlaspor - Mardin 1969 S:
 - 28.11 19:00 beIN SPORTS 2: Muğlaspor - Mardin 1969
 - 28.11 20:15 tabii spor: Çska Sofya - Trabzonspor
 - 28.11 21:55 tabii spor: Beşiktaş - Hapoel Beerşeba
 - 28.11 22:30 TRT SPOR YILDIZ: ÇBK Mersin - Baxi Ferrol
 - 29.11 02:15 TRT SPOR YILDIZ: Kapı Kulenin Anahtarı - Naim Süleymanoğlu
-- 29.11 07:45 beIN SPORTS 3: Leeds - Coventry
+- 29.11 07:15 TRT SPOR YILDIZ: Halkbank - Fenerbahçe M.
+- 29.11 07:45 beIN SPORTS 2: Bandırmaspor - Batman P.
 - 29.11 08:00 beIN SPORTS 4: Nice - Troyes
 - 29.11 09:30 beIN SPORTS 2: Sivasspor - Bodrum FK
 - 29.11 09:45 beIN SPORTS 4: Le Havre - Strasbourg
@@ -80,39 +64,28 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 224 program
 - 29.11 19:00 TRT SPOR: Bursaspor - Sivasspor
 - 29.11 19:00 beIN SPORTS 2: A. Keçiörengücü - Kayserispor
 - 29.11 20:15 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıatletıco Madrıd - Vıkıng
+- 29.11 22:00 beIN SPORTS 2: Göztepe - Trabzonspor
 - 29.11 22:20 tabii spor: Galatasaray - Aston Villa , Uefa Şampiyonlar Ligi Grup Maçları
 - 30.11 01:55 TRT SPOR YILDIZ: Raimond Sassari - Beşiktaş
 - 30.11 02:00 TRT SPOR: Keçiörengücü - Kayserispor
 - 30.11 09:45 TRT SPOR YILDIZ: Türkiye - İzlanda
+- 30.11 18:15 TRT SPOR YILDIZ: Eczacıbaşı - Galatasaray
 
 ## ESPN maçları (önümüzdeki 48 saat)
-- 28.11 16:00 Samsunspor - Genclerbirligi → beIN SPORTS 1
 - 28.11 19:00 Gaziantep FK - Amed SFK → beIN SPORTS 1
-- 28.11 18:00 Leeds United - Coventry City → —
-- 28.11 18:00 Manchester United - Brentford → beIN SPORTS 3
 - 28.11 20:30 Ipswich Town - Aston Villa → beIN SPORTS 3
-- 28.11 16:00 Real Betis - Rayo Vallecano → S SPORT
-- 28.11 18:15 Málaga - Athletic Club → S SPORT
 - 28.11 20:30 Elche - Atlético Madrid → S SPORT
 - 28.11 23:00 Real Madrid - Alavés → S SPORT
-- 28.11 17:00 Frosinone - Parma → S SPORT 2
 - 28.11 20:00 Torino - Lazio → S SPORT 2
 - 28.11 22:45 Internazionale - Genoa → S SPORT 2
-- 28.11 17:30 FC Cologne - SV Elversberg → —
-- 28.11 17:30 Hamburg SV - Bayern Munich → —
-- 28.11 17:30 Mainz - 1. FC Union Berlin → —
-- 28.11 17:30 SC Paderborn 07 - Schalke 04 → —
 - 28.11 20:30 VfB Stuttgart - Eintracht Frankfurt → —
 - 28.11 19:15 Angers - Lens → —
 - 28.11 22:45 Le Havre AC - Strasbourg → —
 - 28.11 22:45 Le Mans - Lille → beIN SPORTS 3
 - 28.11 22:45 Nice - Troyes → —
 - 28.11 22:45 Paris Saint-Germain - Lorient → beIN SPORTS 2
-- 28.11 18:30 Arouca - Rio Ave → —
-- 28.11 18:30 Moreirense - Santa Clara → —
 - 28.11 21:00 Académico de Viseu - Alverca → —
 - 28.11 23:30 Vitória de Guimaraes - Estrela → —
-- 28.11 18:30 Excelsior - Telstar → —
 - 28.11 20:45 PSV Eindhoven - Go Ahead Eagles → —
 - 28.11 23:00 SC Cambuur - Sparta Rotterdam → —
 - 29.11 13:30 Çorum FK - Kocaelispor → beIN SPORTS 1
@@ -145,6 +118,9 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 224 program
 - 29.11 16:30 Fortuna Sittard - Heerenveen → —
 - 29.11 18:45 PEC Zwolle - AZ Alkmaar → —
 - 29.11 22:00 NEC Nijmegen - FC Twente → —
+- 30.11 19:00 Goztepe - Trabzonspor → —
+- 30.11 21:00 Besiktas - Galatasaray → —
+- 30.11 20:30 Lecce - Atalanta → S SPORT 2
 - 29.11 01:00 Washington Wizards - Orlando Magic → —
 - 29.11 02:00 Charlotte Hornets - Brooklyn Nets → —
 - 29.11 04:00 Chicago Bulls - Indiana Pacers → —

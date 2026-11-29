@@ -1,6 +1,6 @@
-# Rapor 2026-11-29 08:39 UTC
+# Rapor 2026-11-29 17:42 UTC
 
-ESPN maç: 118 · EPG program: 551 · eşleşen maç: 38
+ESPN maç: 119 · EPG program: 535 · eşleşen maç: 38
 
 ## Çekim
 ```
@@ -16,43 +16,30 @@ ch_dsmart deneme 3: 0/2 kanal, 0 program
 [info]     ERR: Request failed with status code 403
 [info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 1, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 364 program
+ch_tvplus deneme 1: 9/9 kanal, 335 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
-beIN: 4 kanal, 15 sayfa ok, 1 hata, 194 program
+beIN: 4 kanal, 16 sayfa ok, 0 hata, 206 program
 ```
 
 ## Kanal başına program
-- S SPORT: 36
-- S SPORT 2: 33
+- S SPORT: 26
+- S SPORT 2: 27
 - SPORTS TV: 48
-- TRT 1: 41
-- TRT SPOR: 17
-- TRT SPOR YILDIZ: 77
-- TV8: 38
-- TV8,5: 43
+- TRT 1: 42
+- TRT SPOR: 31
+- TRT SPOR YILDIZ: 58
+- TV8: 39
+- TV8,5: 42
 - beIN SPORTS 1: 54
-- beIN SPORTS 2: 38
+- beIN SPORTS 2: 50
 - beIN SPORTS 3: 47
 - beIN SPORTS 4: 55
-- tabii spor: 24
+- tabii spor: 16
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 29.11 09:30 beIN SPORTS 2: Sivasspor - Bodrum FK
-- 29.11 09:30 beIN SPORTS 3: Ipswich - Aston Villa
-- 29.11 09:45 beIN SPORTS 4: Le Havre - Strasbourg
-- 29.11 11:15 beIN SPORTS 2: Vanspor FK - Bursaspor
-- 29.11 11:15 beIN SPORTS 3: Nott'm Forest - Chelsea
-- 29.11 13:00 beIN SPORTS 3: Man Utd - Brentford
-- 29.11 13:30 TRT SPOR: Pendikspor - A.H. Iğdır
-- 29.11 13:30 beIN SPORTS 2: Pendikspor - Igdır FK
-- 29.11 13:55 TRT SPOR YILDIZ: Zeren Spor - Afyon B. Yüntaş
-- 29.11 16:00 beIN SPORTS 2: Antalyaspor - F. Karagümrük
-- 29.11 17:20 tabii spor: Lille - Bayern Münih
-- 29.11 17:55 TRT SPOR YILDIZ: Eczacıbaşı P. - Galatasaray
 - 29.11 19:00 S SPORT 2: Türkiye - İzlanda
-- 29.11 19:00 tabii spor: Club Brugge - Liverpool
 - 29.11 19:00 TRT 1: Türkiye - İzlanda
 - 29.11 19:00 TRT SPOR: Bursaspor - Sivasspor
 - 29.11 19:00 beIN SPORTS 2: A. Keçiörengücü - Kayserispor
@@ -74,34 +61,19 @@ beIN: 4 kanal, 15 sayfa ok, 1 hata, 194 program
 - 01.12 01:00 S SPORT: Fransa - İsveç
 
 ## ESPN maçları (önümüzdeki 48 saat)
-- 29.11 13:30 Çorum FK - Kocaelispor → beIN SPORTS 1
-- 29.11 16:00 Eyupspor - Istanbul Basaksehir → beIN SPORTS 1
 - 29.11 19:00 Fenerbahce - Erzurum BB → beIN SPORTS 1
-- 29.11 15:00 Everton - Liverpool → beIN SPORTS 3
-- 29.11 17:05 Brighton & Hove Albion - Newcastle United → —
-- 29.11 17:05 Crystal Palace - Hull City → —
-- 29.11 17:05 Fulham - AFC Bournemouth → —
-- 29.11 17:05 Sunderland - Tottenham Hotspur → beIN SPORTS 3
 - 29.11 19:30 Arsenal - Manchester City → beIN SPORTS 3
-- 29.11 16:00 Valencia - Osasuna → S SPORT
 - 29.11 18:15 Deportivo - Barcelona → S SPORT
 - 29.11 20:30 Celta Vigo - Villarreal → S SPORT
 - 29.11 23:00 Real Sociedad - Sevilla → S SPORT
-- 29.11 14:30 Udinese - Fiorentina → S SPORT 2
-- 29.11 17:00 Sassuolo - Napoli → S SPORT 2
 - 29.11 20:00 AS Roma - Monza → —
 - 29.11 22:45 Como - Juventus → S SPORT 2
-- 29.11 17:30 SC Freiburg - RB Leipzig → —
 - 29.11 19:30 TSG Hoffenheim - FC Augsburg → —
 - 29.11 21:30 Borussia Dortmund - Bayer Leverkusen → —
-- 29.11 17:00 AJ Auxerre - Marseille → —
 - 29.11 19:15 Toulouse - Stade Rennais → —
 - 29.11 22:45 Lyon - AS Monaco → beIN SPORTS 3
 - 29.11 21:00 Gil Vicente - Estoril → —
 - 29.11 23:30 FC Porto - Sporting CP → beIN SPORTS 2
-- 29.11 14:15 ADO Den Haag - FC Utrecht → —
-- 29.11 16:30 Feyenoord Rotterdam - Ajax Amsterdam → —
-- 29.11 16:30 Fortuna Sittard - Heerenveen → —
 - 29.11 18:45 PEC Zwolle - AZ Alkmaar → —
 - 29.11 22:00 NEC Nijmegen - FC Twente → —
 - 30.11 19:00 Goztepe - Trabzonspor → —

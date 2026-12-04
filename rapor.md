@@ -1,6 +1,6 @@
-# Rapor 2026-12-04 07:48 UTC
+# Rapor 2026-12-04 16:55 UTC
 
-ESPN maç: 104 · EPG program: 656 · eşleşen maç: 48
+ESPN maç: 106 · EPG program: 641 · eşleşen maç: 48
 
 ## Çekim
 ```
@@ -16,50 +16,29 @@ ch_dsmart deneme 3: 0/2 kanal, 0 program
 [info]     ERR: Request failed with status code 403
 [info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 6, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 417 program
+ch_tvplus deneme 1: 9/9 kanal, 397 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
-beIN: 4 kanal, 16 sayfa ok, 0 hata, 241 program
+beIN: 4 kanal, 16 sayfa ok, 0 hata, 247 program
 ```
 
 ## Kanal başına program
-- S SPORT: 50
-- S SPORT 2: 51
+- S SPORT: 53
+- S SPORT 2: 45
 - SPORTS TV: 36
-- TRT 1: 38
-- TRT SPOR: 56
-- TRT SPOR YILDIZ: 101
+- TRT 1: 40
+- TRT SPOR: 46
+- TRT SPOR YILDIZ: 90
 - TV8: 32
-- TV8,5: 23
-- beIN SPORTS 1: 50
+- TV8,5: 31
+- beIN SPORTS 1: 51
 - beIN SPORTS 2: 62
-- beIN SPORTS 3: 47
-- beIN SPORTS 4: 82
-- tabii spor: 28
+- beIN SPORTS 3: 48
+- beIN SPORTS 4: 86
+- tabii spor: 21
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 04.12 08:00 beIN SPORTS 2: Bandırmaspor - Batman P.
-- 04.12 08:05 beIN SPORTS 3: Liverpool - Sunderland
-- 04.12 09:00 beIN SPORTS 1: A. Çorum FK - Kocaelispor
-- 04.12 09:15 TRT SPOR YILDIZ: Türkiye - Yunanistan
-- 04.12 09:45 beIN SPORTS 2: Sivasspor - Bodrum FK
-- 04.12 09:52 beIN SPORTS 3: Man City - Leeds
-- 04.12 10:45 beIN SPORTS 1: Eyüpspor - Başakşehir FK
-- 04.12 11:10 TRT SPOR YILDIZ: ÇBK Mersin - Olympiacos
-- 04.12 11:30 beIN SPORTS 2: Vanspor FK - Bursaspor
-- 04.12 11:31 beIN SPORTS 3: Aston Villa - Everton
-- 04.12 12:05 tabii spor: Como - Cremonese
-- 04.12 13:15 beIN SPORTS 2: Muğlaspor - Mardin 1969
-- 04.12 13:15 beIN SPORTS 3: Bournemouth - Brighton
-- 04.12 14:05 tabii spor: Inter - Genoa
-- 04.12 15:00 beIN SPORTS 1: Ç. Rizespor - Kasımpaşa
-- 04.12 15:00 beIN SPORTS 2: Pendikspor - Igdır FK
-- 04.12 15:00 beIN SPORTS 3: Brentford - Arsenal
-- 04.12 15:45 tabii spor: Sabah - Barcelona
-- 04.12 16:30 TRT SPOR YILDIZ: Gaziantep Gençlik - Spor Toto
-- 04.12 16:45 beIN SPORTS 2: Antalyaspor - F. Karagümrük
-- 04.12 16:45 beIN SPORTS 3: Newcastle - Man Utd
 - 04.12 18:15 tabii spor: Juventus - Sassuolo
 - 04.12 18:15 beIN SPORTS 1: Galatasaray - Rizespor
 - 04.12 18:30 beIN SPORTS 2: Boluspor - E. Erokspor
@@ -68,14 +47,23 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 241 program
 - 04.12 20:15 beIN SPORTS 2: A. Keçiörengücü - Kayserispor
 - 04.12 20:15 beIN SPORTS 3: Coventry - Ipswich
 - 04.12 20:50 tabii spor: Beşiktaş - Hapoel Beerşeba
+- 04.12 21:30 TRT SPOR YILDIZ: Türkiye - Yunanistan
 - 04.12 22:00 beIN SPORTS 3: Chelsea - C. Palace
 - 04.12 22:30 tabii spor: Wimborne Town - Bradford City
+- 05.12 00:15 TRT SPOR YILDIZ: ÇBK Mersin - Olympiacos
 - 05.12 01:00 S SPORT 2: Zalgiris Kaunas - Dubai Basket
 - 05.12 02:00 TRT SPOR: Wimborne Town - Bradford City
 - 05.12 03:20 TRT SPOR YILDIZ: Eczacıbaşı P. - Turan Tovuz
 - 05.12 03:45 TRT SPOR: Inter - Genoa
 - 05.12 05:30 TRT SPOR: Como - Cremonese
+- 05.12 07:00 beIN SPORTS 3: Bournemouth - Brighton
 - 05.12 07:15 TRT SPOR: Juventus - Sassuolo
+- 05.12 07:45 beIN SPORTS 2: Sivasspor - Bodrum FK
+- 05.12 08:45 beIN SPORTS 3: Brentford - Arsenal
+- 05.12 09:45 beIN SPORTS 2: Vanspor FK - Bursaspor
+- 05.12 10:30 beIN SPORTS 3: Newcastle - Man Utd
+- 05.12 11:45 beIN SPORTS 2: Muğlaspor - Mardin 1969
+- 05.12 13:45 beIN SPORTS 2: Pendikspor - Igdır FK
 - 05.12 15:40 tabii spor: Türkiye Extreme Kupası - İstanbul
 - 05.12 16:00 tabii spor: Fa Cup 2. Tur Futbol Karşılaşması Wimborne Town - Bradford City
 - 05.12 16:00 TRT SPOR: Manisa - Bandırma Spor
@@ -84,12 +72,19 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 241 program
 - 05.12 18:05 tabii spor: Galatasaray - Aston Villa , Uefa Şampiyonlar Ligi Grup Maçları
 - 05.12 18:30 TRT SPOR YILDIZ: Ziraat Bankkart - Halkbank
 - 05.12 19:00 TRT SPOR: İstanbulspor - Ümraniyespor
-- 05.12 20:15 tabii spor: Fa Cup 2. Tur Futbol Karşılaşması Dover Athletic - Leicester City
+- 05.12 20:15 tabii spor: Dover Athletic - Leicester City
 - 05.12 20:50 TRT SPOR YILDIZ: Danimarka - Türkiye
-- 05.12 23:00 tabii spor: Fa Cup 2. Tur Futbol Karşılaşması Barrow Afc - Kidderminster Harriers
+- 05.12 23:00 tabii spor: Barrow Afc - Kidderminster Harriers
 - 06.12 03:00 S SPORT 2: Moto GP - Moto 2
 - 06.12 08:30 beIN SPORTS 2: Manisa FK - Bandırmaspor
 - 06.12 10:15 beIN SPORTS 2: İstanbulspor - Ümraniyespor
+- 06.12 13:30 TRT SPOR: Kayserispor - Bodrum FK
+- 06.12 15:00 beIN SPORTS 3: Aston Villa - C. Palace
+- 06.12 16:00 TRT SPOR: Muğlaspor - Antalyaspor
+- 06.12 16:30 TRT SPOR YILDIZ: İlbank - Manisa B.
+- 06.12 18:55 TRT SPOR YILDIZ: Nilüfer B. - Göztepe Y.
+- 06.12 19:00 TRT SPOR: Bursaspor - Boluspor
+- 06.12 19:00 beIN SPORTS 2: Bursaspor - Boluspor
 
 ## ESPN maçları (önümüzdeki 48 saat)
 - 04.12 20:00 Galatasaray - Caykur Rizespor → beIN SPORTS 1
@@ -134,6 +129,27 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 241 program
 - 05.12 20:45 Sparta Rotterdam - NEC Nijmegen → —
 - 05.12 22:00 AZ Alkmaar - PSV Eindhoven → —
 - 05.12 23:00 Fortuna Sittard - PEC Zwolle → —
+- 06.12 13:30 Erzurum BB - Kocaelispor → beIN SPORTS 2
+- 06.12 16:00 Besiktas - Samsunspor → beIN SPORTS 1
+- 06.12 16:00 Genclerbirligi - Eyupspor → beIN SPORTS 2
+- 06.12 19:00 Trabzonspor - Çorum FK → beIN SPORTS 1
+- 06.12 17:00 Everton - Fulham → —
+- 06.12 17:00 Newcastle United - Sunderland → beIN SPORTS 3
+- 06.12 19:30 Tottenham Hotspur - Arsenal → beIN SPORTS 3
+- 06.12 16:00 Osasuna - Elche → S SPORT
+- 06.12 18:15 Athletic Club - Real Madrid → S SPORT
+- 06.12 14:30 Genoa - Torino → S SPORT 2
+- 06.12 17:00 Lazio - Atalanta → S SPORT 2
+- 06.12 17:30 Schalke 04 - Borussia Dortmund → —
+- 06.12 19:30 SV Elversberg - VfB Stuttgart → —
+- 06.12 17:00 Troyes - Lyon → —
+- 06.12 19:15 Stade Rennais - Brest → —
+- 06.12 18:30 Estrela - Gil Vicente → —
+- 06.12 18:30 Rio Ave - Casa Pia → —
+- 06.12 14:15 Heerenveen - SC Cambuur → —
+- 06.12 16:30 Ajax Amsterdam - FC Utrecht → —
+- 06.12 16:30 Go Ahead Eagles - FC Twente → —
+- 06.12 18:45 ADO Den Haag - Excelsior → —
 - 05.12 03:00 Atlanta Hawks - Philadelphia 76ers → —
 - 05.12 05:30 Dallas Mavericks - San Antonio Spurs → —
 - 06.12 03:30 Detroit Pistons - Boston Celtics → —

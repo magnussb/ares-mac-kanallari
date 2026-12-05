@@ -1,6 +1,6 @@
-# Rapor 2026-12-05 17:05 UTC
+# Rapor 2026-12-05 23:08 UTC
 
-ESPN maç: 112 · EPG program: 617 · eşleşen maç: 56
+ESPN maç: 119 · EPG program: 604 · eşleşen maç: 60
 
 ## Çekim
 ```
@@ -16,48 +16,47 @@ ch_dsmart deneme 3: 0/2 kanal, 0 program
 [info]     ERR: Request failed with status code 403
 [info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 7, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 406 program
+ch_tvplus deneme 1: 9/9 kanal, 392 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
-beIN: 4 kanal, 15 sayfa ok, 1 hata, 213 program
+beIN: 4 kanal, 16 sayfa ok, 0 hata, 212 program
 ```
 
 ## Kanal başına program
-- S SPORT: 43
-- S SPORT 2: 42
+- S SPORT: 37
+- S SPORT 2: 37
 - SPORTS TV: 42
 - TRT 1: 43
-- TRT SPOR: 48
-- TRT SPOR YILDIZ: 94
+- TRT SPOR: 44
+- TRT SPOR YILDIZ: 82
 - TV8: 35
 - TV8,5: 42
-- beIN SPORTS 1: 37
-- beIN SPORTS 2: 59
-- beIN SPORTS 3: 51
-- beIN SPORTS 4: 66
-- tabii spor: 15
+- beIN SPORTS 1: 58
+- beIN SPORTS 2: 52
+- beIN SPORTS 3: 48
+- beIN SPORTS 4: 54
+- tabii spor: 30
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 05.12 17:15 beIN SPORTS 2: Başakşehir - Fenerbahçe
-- 05.12 18:00 beIN SPORTS 3: Man Utd - Coventry
-- 05.12 18:30 TRT SPOR YILDIZ: Ziraat Bankkart - Halkbank
-- 05.12 19:00 TRT SPOR: İstanbulspor - Ümraniyespor
-- 05.12 20:00 beIN SPORTS 2: Toulouse - PSG
-- 05.12 20:15 tabii spor: Dover Athletic - Leicester City
-- 05.12 20:29 beIN SPORTS 2: Sporting CP - Maritimo
-- 05.12 20:50 TRT SPOR YILDIZ: Danimarka - Türkiye
-- 05.12 21:15 beIN SPORTS 4: Toulouse - PSG
-- 05.12 23:00 tabii spor: Barrow Afc - Kidderminster Harriers
 - 06.12 01:40 TRT SPOR YILDIZ: Beşiktaş - Nilüfer B.
 - 06.12 03:00 S SPORT 2: Moto GP - Moto 2
 - 06.12 06:00 beIN SPORTS 4: Nacional - Benfica
 - 06.12 07:00 beIN SPORTS 2: A. Keçiörengücü - Kayserispor
+- 06.12 07:45 beIN SPORTS 4: Santa Clara - Porto
 - 06.12 08:00 beIN SPORTS 3: Leeds - Ipswich
 - 06.12 08:45 beIN SPORTS 2: Manisa FK - Bandırmaspor
+- 06.12 09:00 beIN SPORTS 1: Başakşehir FK - Fenerbahçe
+- 06.12 09:45 beIN SPORTS 3: Nott'm Forest - Brighton
+- 06.12 09:55 tabii spor: Dover Athletic - Leicester City
 - 06.12 10:30 beIN SPORTS 2: İstanbulspor - Ümraniyespor
+- 06.12 11:30 TRT SPOR YILDIZ: Danimarka - Türkiye
+- 06.12 11:30 beIN SPORTS 3: Brentford - Man City
+- 06.12 11:50 tabii spor: Barrow Afc - Kidderminster Harriers
+- 06.12 13:15 beIN SPORTS 3: Chelsea - Liverpool
 - 06.12 13:30 tabii spor: Wimborne Town - Bradford City
 - 06.12 13:30 TRT SPOR: Kayserispor - Bodrum FK
+- 06.12 15:00 beIN SPORTS 3: Bournemouth - Hull City
 - 06.12 15:15 tabii spor: Salisbury - Blackpool
 - 06.12 16:00 TRT SPOR: Muğlaspor - Antalyaspor
 - 06.12 16:30 TRT SPOR YILDIZ: İlbank - Manisa B.
@@ -67,48 +66,26 @@ beIN: 4 kanal, 15 sayfa ok, 1 hata, 213 program
 - 06.12 19:00 beIN SPORTS 2: Bursaspor - Boluspor
 - 06.12 20:30 tabii spor: Plymouth Parkway - Barnet
 - 06.12 21:45 beIN SPORTS 2: Kayserispor - Bodrum FK
+- 07.12 00:15 TRT SPOR YILDIZ: Ziraat Bankkart - Halkbank
 - 07.12 01:00 S SPORT: Kansas - Missouri
 - 07.12 02:00 S SPORT 2: Milan - Parma
 - 07.12 02:00 TRT SPOR: Salisbury - Blackpool
 - 07.12 03:45 TRT SPOR: AFC Fylde - Luton Town
 - 07.12 04:00 S SPORT 2: Kansas - Missouri
 - 07.12 05:30 TRT SPOR: C. Alexandra - P. Argyle
+- 07.12 09:55 tabii spor: Fa Cup 2. Tur Futbol Karşılaşması Salisbury - Blackpool
 - 07.12 14:55 TRT SPOR YILDIZ: İstanbul G. - Spor Toto
+- 07.12 17:00 tabii spor: Fa Cup 2. Tur Futbol Karşılaşması Afc Fylde - Luton Town
 - 07.12 17:00 TRT SPOR: Iğdır FK - Sivasspor
 - 07.12 18:20 TRT SPOR YILDIZ: Türkiye - İspanya
+- 07.12 19:05 tabii spor: Fa Cup 2. Tur Futbol Karşılaşması Plymouth Parkway - Barnet
 - 07.12 20:00 TRT SPOR: E. Erokspor - Pendikspor
+- 07.12 20:45 tabii spor: Fa Cup 2. Tur Futbol Karşılaşmasıcrewe Alexandra - Plymouth Argyle
+- 07.12 22:30 tabii spor: Fa Cup 2. Tur Futbol Karşılaşmasıguıseley - Notts County
+- 08.12 02:00 TRT SPOR: Guiseley - Notts County
 
 ## ESPN maçları (önümüzdeki 48 saat)
-- 05.12 19:00 Istanbul Basaksehir - Fenerbahce → beIN SPORTS 1
-- 05.12 18:00 AFC Bournemouth - Hull City → beIN SPORTS 2
-- 05.12 18:00 Aston Villa - Crystal Palace → —
-- 05.12 18:00 Leeds United - Ipswich Town → —
-- 05.12 19:35 Manchester United - Coventry City → beIN SPORTS 3
-- 05.12 20:30 Nottingham Forest - Brighton & Hove Albion → beIN SPORTS 3
-- 05.12 23:00 Brentford - Manchester City → beIN SPORTS 3
-- 05.12 18:15 Rayo Vallecano - Levante → S SPORT
-- 05.12 20:30 Villarreal - Real Sociedad → S SPORT
-- 05.12 23:00 Barcelona - Celta Vigo → S SPORT
-- 05.12 20:00 Frosinone - Internazionale → S SPORT 2
-- 05.12 22:45 Napoli - Lecce → S SPORT 2
-- 05.12 17:30 1. FC Union Berlin - Hamburg SV → —
-- 05.12 17:30 Bayer Leverkusen - Borussia Mönchengladbach → —
-- 05.12 17:30 FC Augsburg - FC Cologne → —
-- 05.12 17:30 RB Leipzig - Mainz → —
-- 05.12 17:30 SC Freiburg - TSG Hoffenheim → —
-- 05.12 20:30 Eintracht Frankfurt - Werder Bremen → —
-- 05.12 19:15 Lille - AJ Auxerre → beIN SPORTS 4
-- 05.12 22:45 AS Monaco - Angers → beIN SPORTS 4
-- 05.12 22:45 Lens - Le Havre AC → —
-- 05.12 22:45 Paris FC - Le Mans → —
-- 05.12 22:45 Strasbourg - Lorient → —
-- 05.12 18:30 C.D. Nacional - Benfica → —
-- 05.12 21:00 Santa Clara - FC Porto → beIN SPORTS 2
 - 05.12 23:30 Braga - Arouca → —
-- 05.12 18:30 Willem II - Feyenoord Rotterdam → —
-- 05.12 20:45 Sparta Rotterdam - NEC Nijmegen → —
-- 05.12 22:00 AZ Alkmaar - PSV Eindhoven → —
-- 05.12 23:00 Fortuna Sittard - PEC Zwolle → —
 - 06.12 13:30 Erzurum BB - Kocaelispor → beIN SPORTS 2
 - 06.12 16:00 Besiktas - Samsunspor → beIN SPORTS 1
 - 06.12 16:00 Genclerbirligi - Eyupspor → beIN SPORTS 2
@@ -138,6 +115,10 @@ beIN: 4 kanal, 15 sayfa ok, 1 hata, 213 program
 - 06.12 16:30 Go Ahead Eagles - FC Twente → —
 - 06.12 18:45 ADO Den Haag - Excelsior → —
 - 07.12 20:00 Kasimpasa - Goztepe → —
+- 07.12 23:00 Sevilla - Málaga → S SPORT
+- 07.12 20:30 Venezia - Sassuolo → S SPORT 2
+- 07.12 22:45 Fiorentina - Cagliari → S SPORT 2
+- 07.12 23:15 Alverca - Moreirense → —
 - 06.12 03:30 Detroit Pistons - Boston Celtics → —
 - 06.12 06:00 Portland Trail Blazers - Memphis Grizzlies → —
 - 06.12 23:30 Houston Rockets - Phoenix Suns → S SPORT 2

@@ -1,6 +1,6 @@
-# Rapor 2026-12-04 23:50 UTC
+# Rapor 2026-12-05 07:29 UTC
 
-ESPN maç: 110 · EPG program: 682 · eşleşen maç: 56
+ESPN maç: 110 · EPG program: 652 · eşleşen maç: 57
 
 ## Çekim
 ```
@@ -8,49 +8,40 @@ ch_dsmart deneme 1: 0/2 kanal, 0 program
 ch_dsmart deneme 2: 0/2 kanal, 0 program
 ch_dsmart deneme 3: 0/2 kanal, 0 program
 --- ch_dsmart son log:
-[info]   [3/6] dsmart.com.tr (tr) - SporSmart.tr - Dec 6, 2026 (0 programs)
+[info]   [3/6] dsmart.com.tr (tr) - SporSmart.tr - Dec 7, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [4/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 4, 2026 (0 programs)
+[info]   [4/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 5, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [5/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 5, 2026 (0 programs)
+[info]   [5/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 6, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 6, 2026 (0 programs)
+[info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 7, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 454 program
+ch_tvplus deneme 1: 9/9 kanal, 441 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
-beIN: 4 kanal, 16 sayfa ok, 0 hata, 230 program
+beIN: 4 kanal, 15 sayfa ok, 1 hata, 213 program
 ```
 
 ## Kanal başına program
-- S SPORT: 52
-- S SPORT 2: 51
-- SPORTS TV: 36
-- TRT 1: 43
-- TRT SPOR: 58
-- TRT SPOR YILDIZ: 112
-- TV8: 32
+- S SPORT: 50
+- S SPORT 2: 49
+- SPORTS TV: 38
+- TRT 1: 42
+- TRT SPOR: 55
+- TRT SPOR YILDIZ: 108
+- TV8: 31
 - TV8,5: 42
 - beIN SPORTS 1: 53
 - beIN SPORTS 2: 60
 - beIN SPORTS 3: 50
-- beIN SPORTS 4: 67
-- tabii spor: 26
+- beIN SPORTS 4: 50
+- tabii spor: 24
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 05.12 01:00 S SPORT 2: Zalgiris Kaunas - Dubai Basket
-- 05.12 02:00 TRT SPOR: Wimborne Town - Bradford City
-- 05.12 03:20 TRT SPOR YILDIZ: Eczacıbaşı P. - Turan Tovuz
-- 05.12 03:45 TRT SPOR: Inter - Genoa
-- 05.12 05:30 TRT SPOR: Como - Cremonese
-- 05.12 07:00 beIN SPORTS 3: Bournemouth - Brighton
-- 05.12 07:15 TRT SPOR: Juventus - Sassuolo
-- 05.12 07:15 TRT SPOR YILDIZ: Beşiktaş - Nilüfer B.
-- 05.12 07:15 beIN SPORTS 4: Sporting CP - Maritimo
 - 05.12 07:45 beIN SPORTS 2: Sivasspor - Bodrum FK
 - 05.12 08:45 beIN SPORTS 3: Brentford - Arsenal
-- 05.12 09:00 beIN SPORTS 4: Toulouse - PSG
+- 05.12 09:02 beIN SPORTS 4: Toulouse - PSG
 - 05.12 09:45 beIN SPORTS 2: Vanspor FK - Bursaspor
 - 05.12 10:30 beIN SPORTS 3: Newcastle - Man Utd
 - 05.12 11:45 beIN SPORTS 2: Muğlaspor - Mardin 1969
@@ -69,6 +60,7 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 230 program
 - 05.12 20:29 beIN SPORTS 2: Sporting CP - Maritimo
 - 05.12 20:50 TRT SPOR YILDIZ: Danimarka - Türkiye
 - 05.12 23:00 tabii spor: Barrow Afc - Kidderminster Harriers
+- 06.12 01:40 TRT SPOR YILDIZ: Beşiktaş - Nilüfer B.
 - 06.12 03:00 S SPORT 2: Moto GP - Moto 2
 - 06.12 08:30 beIN SPORTS 2: Manisa FK - Bandırmaspor
 - 06.12 10:15 beIN SPORTS 2: İstanbulspor - Ümraniyespor
@@ -86,6 +78,9 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 230 program
 - 07.12 01:00 S SPORT: Kansas - Missouri
 - 07.12 02:00 S SPORT 2: Milan - Parma
 - 07.12 02:00 TRT SPOR: Salisbury - Blackpool
+- 07.12 03:45 TRT SPOR: AFC Fylde - Luton Town
+- 07.12 04:00 S SPORT 2: Kansas - Missouri
+- 07.12 05:30 TRT SPOR: C. Alexandra - P. Argyle
 
 ## ESPN maçları (önümüzdeki 48 saat)
 - 05.12 13:30 Konyaspor - Gaziantep FK → beIN SPORTS 1
@@ -151,11 +146,12 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 230 program
 - 06.12 16:30 Ajax Amsterdam - FC Utrecht → —
 - 06.12 16:30 Go Ahead Eagles - FC Twente → —
 - 06.12 18:45 ADO Den Haag - Excelsior → —
-- 05.12 03:00 Atlanta Hawks - Philadelphia 76ers → —
-- 05.12 05:30 Dallas Mavericks - San Antonio Spurs → —
 - 06.12 03:30 Detroit Pistons - Boston Celtics → —
 - 06.12 06:00 Portland Trail Blazers - Memphis Grizzlies → —
 - 06.12 23:30 Houston Rockets - Phoenix Suns → S SPORT 2
 - 07.12 01:00 Utah Jazz - Milwaukee Bucks → —
 - 07.12 02:00 Cleveland Cavaliers - Orlando Magic → —
 - 07.12 02:00 New York Knicks - Washington Wizards → —
+- 07.12 03:00 Minnesota Timberwolves - LA Clippers → —
+- 07.12 03:00 Oklahoma City Thunder - Los Angeles Lakers → —
+- 07.12 05:00 Denver Nuggets - Sacramento Kings → —

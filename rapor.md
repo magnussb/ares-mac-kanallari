@@ -1,6 +1,6 @@
-# Rapor 2026-12-05 07:29 UTC
+# Rapor 2026-12-05 17:05 UTC
 
-ESPN maç: 110 · EPG program: 652 · eşleşen maç: 57
+ESPN maç: 112 · EPG program: 617 · eşleşen maç: 56
 
 ## Çekim
 ```
@@ -16,7 +16,7 @@ ch_dsmart deneme 3: 0/2 kanal, 0 program
 [info]     ERR: Request failed with status code 403
 [info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 7, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 441 program
+ch_tvplus deneme 1: 9/9 kanal, 406 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
@@ -24,48 +24,40 @@ beIN: 4 kanal, 15 sayfa ok, 1 hata, 213 program
 ```
 
 ## Kanal başına program
-- S SPORT: 50
-- S SPORT 2: 49
-- SPORTS TV: 38
-- TRT 1: 42
-- TRT SPOR: 55
-- TRT SPOR YILDIZ: 108
-- TV8: 31
+- S SPORT: 43
+- S SPORT 2: 42
+- SPORTS TV: 42
+- TRT 1: 43
+- TRT SPOR: 48
+- TRT SPOR YILDIZ: 94
+- TV8: 35
 - TV8,5: 42
-- beIN SPORTS 1: 53
-- beIN SPORTS 2: 60
-- beIN SPORTS 3: 50
-- beIN SPORTS 4: 50
-- tabii spor: 24
+- beIN SPORTS 1: 37
+- beIN SPORTS 2: 59
+- beIN SPORTS 3: 51
+- beIN SPORTS 4: 66
+- tabii spor: 15
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 05.12 07:45 beIN SPORTS 2: Sivasspor - Bodrum FK
-- 05.12 08:45 beIN SPORTS 3: Brentford - Arsenal
-- 05.12 09:02 beIN SPORTS 4: Toulouse - PSG
-- 05.12 09:45 beIN SPORTS 2: Vanspor FK - Bursaspor
-- 05.12 10:30 beIN SPORTS 3: Newcastle - Man Utd
-- 05.12 11:45 beIN SPORTS 2: Muğlaspor - Mardin 1969
-- 05.12 12:15 beIN SPORTS 3: Tottenham - Fulham
-- 05.12 13:45 beIN SPORTS 2: Pendikspor - Igdır FK
-- 05.12 15:40 tabii spor: Türkiye Extreme Kupası - İstanbul
-- 05.12 16:00 tabii spor: Wimborne Town - Bradford City
-- 05.12 16:00 TRT SPOR: Manisa - Bandırma Spor
-- 05.12 16:45 beIN SPORTS 2: Kasımpaşa - Göztepe
 - 05.12 17:15 beIN SPORTS 2: Başakşehir - Fenerbahçe
-- 05.12 18:05 tabii spor: Galatasaray - Aston Villa
+- 05.12 18:00 beIN SPORTS 3: Man Utd - Coventry
 - 05.12 18:30 TRT SPOR YILDIZ: Ziraat Bankkart - Halkbank
 - 05.12 19:00 TRT SPOR: İstanbulspor - Ümraniyespor
 - 05.12 20:00 beIN SPORTS 2: Toulouse - PSG
 - 05.12 20:15 tabii spor: Dover Athletic - Leicester City
 - 05.12 20:29 beIN SPORTS 2: Sporting CP - Maritimo
 - 05.12 20:50 TRT SPOR YILDIZ: Danimarka - Türkiye
+- 05.12 21:15 beIN SPORTS 4: Toulouse - PSG
 - 05.12 23:00 tabii spor: Barrow Afc - Kidderminster Harriers
 - 06.12 01:40 TRT SPOR YILDIZ: Beşiktaş - Nilüfer B.
 - 06.12 03:00 S SPORT 2: Moto GP - Moto 2
-- 06.12 08:30 beIN SPORTS 2: Manisa FK - Bandırmaspor
-- 06.12 10:15 beIN SPORTS 2: İstanbulspor - Ümraniyespor
+- 06.12 06:00 beIN SPORTS 4: Nacional - Benfica
+- 06.12 07:00 beIN SPORTS 2: A. Keçiörengücü - Kayserispor
+- 06.12 08:00 beIN SPORTS 3: Leeds - Ipswich
+- 06.12 08:45 beIN SPORTS 2: Manisa FK - Bandırmaspor
+- 06.12 10:30 beIN SPORTS 2: İstanbulspor - Ümraniyespor
+- 06.12 13:30 tabii spor: Wimborne Town - Bradford City
 - 06.12 13:30 TRT SPOR: Kayserispor - Bodrum FK
-- 06.12 15:00 beIN SPORTS 3: Aston Villa - C. Palace
 - 06.12 15:15 tabii spor: Salisbury - Blackpool
 - 06.12 16:00 TRT SPOR: Muğlaspor - Antalyaspor
 - 06.12 16:30 TRT SPOR YILDIZ: İlbank - Manisa B.
@@ -81,23 +73,22 @@ beIN: 4 kanal, 15 sayfa ok, 1 hata, 213 program
 - 07.12 03:45 TRT SPOR: AFC Fylde - Luton Town
 - 07.12 04:00 S SPORT 2: Kansas - Missouri
 - 07.12 05:30 TRT SPOR: C. Alexandra - P. Argyle
+- 07.12 14:55 TRT SPOR YILDIZ: İstanbul G. - Spor Toto
+- 07.12 17:00 TRT SPOR: Iğdır FK - Sivasspor
+- 07.12 18:20 TRT SPOR YILDIZ: Türkiye - İspanya
+- 07.12 20:00 TRT SPOR: E. Erokspor - Pendikspor
 
 ## ESPN maçları (önümüzdeki 48 saat)
-- 05.12 13:30 Konyaspor - Gaziantep FK → beIN SPORTS 1
-- 05.12 16:00 Amed SFK - Alanyaspor → beIN SPORTS 1
 - 05.12 19:00 Istanbul Basaksehir - Fenerbahce → beIN SPORTS 1
-- 05.12 15:30 Chelsea - Liverpool → beIN SPORTS 3
 - 05.12 18:00 AFC Bournemouth - Hull City → beIN SPORTS 2
 - 05.12 18:00 Aston Villa - Crystal Palace → —
 - 05.12 18:00 Leeds United - Ipswich Town → —
-- 05.12 18:00 Manchester United - Coventry City → beIN SPORTS 3
+- 05.12 19:35 Manchester United - Coventry City → beIN SPORTS 3
 - 05.12 20:30 Nottingham Forest - Brighton & Hove Albion → beIN SPORTS 3
 - 05.12 23:00 Brentford - Manchester City → beIN SPORTS 3
-- 05.12 16:00 Racing Santander - Deportivo → S SPORT
 - 05.12 18:15 Rayo Vallecano - Levante → S SPORT
 - 05.12 20:30 Villarreal - Real Sociedad → S SPORT
 - 05.12 23:00 Barcelona - Celta Vigo → S SPORT
-- 05.12 17:00 Monza - Como → S SPORT 2
 - 05.12 20:00 Frosinone - Internazionale → S SPORT 2
 - 05.12 22:45 Napoli - Lecce → S SPORT 2
 - 05.12 17:30 1. FC Union Berlin - Hamburg SV → —
@@ -146,6 +137,7 @@ beIN: 4 kanal, 15 sayfa ok, 1 hata, 213 program
 - 06.12 16:30 Ajax Amsterdam - FC Utrecht → —
 - 06.12 16:30 Go Ahead Eagles - FC Twente → —
 - 06.12 18:45 ADO Den Haag - Excelsior → —
+- 07.12 20:00 Kasimpasa - Goztepe → —
 - 06.12 03:30 Detroit Pistons - Boston Celtics → —
 - 06.12 06:00 Portland Trail Blazers - Memphis Grizzlies → —
 - 06.12 23:30 Houston Rockets - Phoenix Suns → S SPORT 2

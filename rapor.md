@@ -1,6 +1,6 @@
-# Rapor 2026-12-05 23:08 UTC
+# Rapor 2026-12-06 03:55 UTC
 
-ESPN maç: 119 · EPG program: 604 · eşleşen maç: 60
+ESPN maç: 119 · EPG program: 591 · eşleşen maç: 60
 
 ## Çekim
 ```
@@ -8,15 +8,15 @@ ch_dsmart deneme 1: 0/2 kanal, 0 program
 ch_dsmart deneme 2: 0/2 kanal, 0 program
 ch_dsmart deneme 3: 0/2 kanal, 0 program
 --- ch_dsmart son log:
-[info]   [3/6] dsmart.com.tr (tr) - SporSmart.tr - Dec 7, 2026 (0 programs)
+[info]   [3/6] dsmart.com.tr (tr) - SporSmart.tr - Dec 8, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [4/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 5, 2026 (0 programs)
+[info]   [4/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 6, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [5/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 6, 2026 (0 programs)
+[info]   [5/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 7, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 7, 2026 (0 programs)
+[info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 8, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 392 program
+ch_tvplus deneme 1: 9/9 kanal, 379 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
@@ -24,14 +24,14 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 212 program
 ```
 
 ## Kanal başına program
-- S SPORT: 37
-- S SPORT 2: 37
+- S SPORT: 35
+- S SPORT 2: 35
 - SPORTS TV: 42
 - TRT 1: 43
-- TRT SPOR: 44
-- TRT SPOR YILDIZ: 82
+- TRT SPOR: 41
+- TRT SPOR YILDIZ: 75
 - TV8: 35
-- TV8,5: 42
+- TV8,5: 43
 - beIN SPORTS 1: 58
 - beIN SPORTS 2: 52
 - beIN SPORTS 3: 48
@@ -39,8 +39,6 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 212 program
 - tabii spor: 30
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 06.12 01:40 TRT SPOR YILDIZ: Beşiktaş - Nilüfer B.
-- 06.12 03:00 S SPORT 2: Moto GP - Moto 2
 - 06.12 06:00 beIN SPORTS 4: Nacional - Benfica
 - 06.12 07:00 beIN SPORTS 2: A. Keçiörengücü - Kayserispor
 - 06.12 07:45 beIN SPORTS 4: Santa Clara - Porto
@@ -85,7 +83,6 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 212 program
 - 08.12 02:00 TRT SPOR: Guiseley - Notts County
 
 ## ESPN maçları (önümüzdeki 48 saat)
-- 05.12 23:30 Braga - Arouca → —
 - 06.12 13:30 Erzurum BB - Kocaelispor → beIN SPORTS 2
 - 06.12 16:00 Besiktas - Samsunspor → beIN SPORTS 1
 - 06.12 16:00 Genclerbirligi - Eyupspor → beIN SPORTS 2
@@ -119,7 +116,6 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 212 program
 - 07.12 20:30 Venezia - Sassuolo → S SPORT 2
 - 07.12 22:45 Fiorentina - Cagliari → S SPORT 2
 - 07.12 23:15 Alverca - Moreirense → —
-- 06.12 03:30 Detroit Pistons - Boston Celtics → —
 - 06.12 06:00 Portland Trail Blazers - Memphis Grizzlies → —
 - 06.12 23:30 Houston Rockets - Phoenix Suns → S SPORT 2
 - 07.12 01:00 Utah Jazz - Milwaukee Bucks → —
@@ -128,3 +124,7 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 212 program
 - 07.12 03:00 Minnesota Timberwolves - LA Clippers → —
 - 07.12 03:00 Oklahoma City Thunder - Los Angeles Lakers → —
 - 07.12 05:00 Denver Nuggets - Sacramento Kings → —
+- 08.12 03:00 Indiana Pacers - Miami Heat → S SPORT
+- 08.12 03:30 Toronto Raptors - Charlotte Hornets → —
+- 08.12 04:00 Chicago Bulls - Brooklyn Nets → —
+- 08.12 04:00 New Orleans Pelicans - Golden State Warriors → —

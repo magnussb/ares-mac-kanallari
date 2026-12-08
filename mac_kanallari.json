@@ -1,66 +1,30 @@
 {
- "guncellendi": "2026-12-07T15:03:49Z",
+ "guncellendi": "2026-12-08T04:16:57Z",
  "kaynak": "ESPN fikstür + beIN SPORTS / TV+ / D-Smart yayın akışı",
  "maclar": {
-  "401875006": [
-   "S SPORT 2"
-  ],
   "401875011": [
-   "S SPORT 2"
-  ],
-  "401875017": [
-   "S SPORT 2"
-  ],
-  "401875029": [
    "S SPORT 2"
   ],
   "401875107": [
    "S SPORT 2"
   ],
-  "401876383": [
-   "beIN SPORTS 3"
-  ],
-  "401878748": [
-   "beIN SPORTS 3"
-  ],
-  "401879209": [
-   "beIN SPORTS 3"
+  "401876375": [
+   "beIN SPORTS 4"
   ],
   "401882778": [
    "S SPORT"
   ],
-  "401882781": [
-   "S SPORT"
-  ],
-  "401882782": [
-   "S SPORT"
-  ],
-  "401882784": [
-   "S SPORT"
-  ],
-  "401882785": [
-   "S SPORT"
-  ],
-  "401888229": [
-   "beIN SPORTS 2"
-  ],
-  "401888230": [
-   "beIN SPORTS 1"
-  ],
-  "401888233": [
-   "beIN SPORTS 2"
-  ],
   "401888235": [
    "beIN SPORTS 1"
   ],
-  "401888366": [
+  "401888364": [
    "beIN SPORTS 1"
   ],
   "401915281": [
-   "tabii"
+   "TRT 1"
   ],
   "401915282": [
-   "tabii"
+   "tabii spor"
   ],
   "401915283": [
    "tabii"
@@ -93,7 +57,7 @@
    "tabii"
   ],
   "401915367": [
-   "tabii"
+   "tabii spor"
   ],
   "401915368": [
    "tabii"
@@ -132,7 +96,7 @@
    "tabii"
   ],
   "401915492": [
-   "tabii"
+   "TRT 1"
   ],
   "401915493": [
    "tabii"
@@ -204,7 +168,7 @@
    "tabii"
   ],
   "401915796": [
-   "tabii"
+   "TRT 1"
   ],
   "401915797": [
    "tabii"
@@ -218,11 +182,14 @@
   "401915800": [
    "tabii"
   ],
-  "401937096": [
-   "S SPORT 2"
-  ],
   "401937103": [
    "S SPORT"
+  ],
+  "U2026_136": [
+   "TRT SPOR YILDIZ"
+  ],
+  "U2026_139": [
+   "TRT SPOR YILDIZ"
   ],
   "U2026_142": [
    "TRT SPOR"

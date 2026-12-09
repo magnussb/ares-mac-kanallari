@@ -1,6 +1,6 @@
-# Rapor 2026-12-09 02:31 UTC
+# Rapor 2026-12-09 16:25 UTC
 
-ESPN maç: 142 · EPG program: 649 · eşleşen maç: 79
+ESPN maç: 141 · EPG program: 561 · eşleşen maç: 81
 
 ## Çekim
 ```
@@ -16,55 +16,29 @@ ch_dsmart deneme 3: 0/2 kanal, 0 program
 [info]     ERR: Request failed with status code 403
 [info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 11, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 452 program
+ch_tvplus deneme 1: 9/9 kanal, 364 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
-beIN: 4 kanal, 16 sayfa ok, 0 hata, 199 program
+beIN: 4 kanal, 16 sayfa ok, 0 hata, 201 program
 ```
 
 ## Kanal başına program
-- S SPORT: 54
-- S SPORT 2: 56
-- SPORTS TV: 56
-- TRT 1: 43
-- TRT SPOR: 55
-- TRT SPOR YILDIZ: 77
-- TV8: 39
-- TV8,5: 42
+- S SPORT: 55
+- S SPORT 2: 55
+- SPORTS TV: 36
+- TRT 1: 41
+- TRT SPOR: 38
+- TRT SPOR YILDIZ: 45
+- TV8: 37
+- TV8,5: 35
 - beIN SPORTS 1: 63
-- beIN SPORTS 2: 46
+- beIN SPORTS 2: 48
 - beIN SPORTS 3: 48
 - beIN SPORTS 4: 42
-- tabii spor: 28
+- tabii spor: 18
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 09.12 05:15 beIN SPORTS 4: Monaco - Angers
-- 09.12 07:00 beIN SPORTS 3: Tottenham - Arsenal
-- 09.12 07:00 beIN SPORTS 4: Paris FC - Le Mans
-- 09.12 07:15 TRT SPOR YILDIZ: Bahçeşehir K - Balkan B.
-- 09.12 07:30 beIN SPORTS 2: E. Erokspor - Pendikspor
-- 09.12 08:45 beIN SPORTS 3: Chelsea - Liverpool
-- 09.12 08:45 beIN SPORTS 4: Lens - Le Havre
-- 09.12 09:15 beIN SPORTS 2: F. Karagümrük - Vanspor FK
-- 09.12 09:55 tabii spor: Villarreal - Sabah
-- 09.12 10:00 beIN SPORTS 1: Erzurumspor FK - Kocaelispor
-- 09.12 10:30 beIN SPORTS 3: Bournemouth - Hull City
-- 09.12 10:30 beIN SPORTS 4: Strasbourg - Lorient
-- 09.12 11:00 beIN SPORTS 2: Manisa FK - Bandırmaspor
-- 09.12 12:00 tabii spor: Barcelona - Manchester City
-- 09.12 12:15 beIN SPORTS 3: Man Utd - Coventry
-- 09.12 12:15 beIN SPORTS 4: Santa Clara - Porto
-- 09.12 12:45 beIN SPORTS 2: İstanbulspor - Ümraniyespor
-- 09.12 14:00 beIN SPORTS 3: Nott'm Forest - Brighton
-- 09.12 14:02 beIN SPORTS 4: Montpellier - Nantes
-- 09.12 14:31 beIN SPORTS 2: Kayserispor - Bodrum FK
-- 09.12 14:45 TRT SPOR YILDIZ: Galatasaray - Panathinaikos
-- 09.12 14:55 tabii spor: Viking - Feyenoord
-- 09.12 15:45 beIN SPORTS 3: Brentford - Man City
-- 09.12 15:45 beIN SPORTS 4: Troyes - Lyon
-- 09.12 16:15 beIN SPORTS 2: Batman P. - A. Keçiörengücü
-- 09.12 16:55 tabii spor: Aston Villa - PSG
 - 09.12 17:00 beIN SPORTS 1: Beşiktaş - Samsunspor
 - 09.12 17:30 beIN SPORTS 3: Newcastle - Sunderland
 - 09.12 17:30 beIN SPORTS 4: Rennes - Brest
@@ -75,33 +49,55 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 199 program
 - 09.12 19:45 beIN SPORTS 2: Bursaspor - Boluspor
 - 09.12 20:00 S SPORT: Moto GP - Moto 2
 - 09.12 20:00 beIN SPORTS 4: Palmeiras - Deportivo Toluca
+- 09.12 21:15 beIN SPORTS 3: Tottenham - Arsenal
 - 09.12 21:30 beIN SPORTS 2: Igdır FK - Sivasspor
-- 09.12 22:01 beIN SPORTS 4: Toulouse - PSG
+- 09.12 22:00 beIN SPORTS 4: Toulouse - PSG
 - 09.12 22:15 beIN SPORTS 1: Gaziantep FK - Beşiktaş
-- 09.12 22:35 beIN SPORTS 1: Rizespor - Başakşehir
+- 09.12 22:34 beIN SPORTS 1: Rizespor - Başakşehir
 - 09.12 23:00 S SPORT 2: Castellon - Eibar
 - 09.12 23:00 beIN SPORTS 1: Göztepe - Konyaspor
+- 09.12 23:15 beIN SPORTS 2: E. Erokspor - Pendikspor
 - 09.12 23:30 beIN SPORTS 1: Alanyaspor - Samsunspor
+- 10.12 01:55 TRT SPOR YILDIZ: Galatasaray - Panathinaikos
 - 10.12 02:00 TRT SPOR: Lask - Fenerbahçe
-- 10.12 05:15 beIN SPORTS 4: Nacional - Benfica
-- 10.12 07:15 TRT SPOR YILDIZ: Kadınlar Basketbol Cumhurbaşkanlığı Kupası Fenerbahçe Tarfin - Galatasaray Çağdaş Faktoring
-- 10.12 08:45 beIN SPORTS 4: Sporting CP - Maritimo
+- 10.12 07:00 beIN SPORTS 3: Chelsea - Liverpool
+- 10.12 07:00 beIN SPORTS 4: Marseille - Nice
+- 10.12 07:15 TRT SPOR YILDIZ: Fenerbahçe - Galatasaray
+- 10.12 08:00 beIN SPORTS 2: Manisa FK - Bandırmaspor
+- 10.12 08:45 beIN SPORTS 3: Bournemouth - Hull City
+- 10.12 09:15 beIN SPORTS 1: T. Konyaspor - Gaziantep FK
+- 10.12 09:45 beIN SPORTS 2: İstanbulspor - Ümraniyespor
 - 10.12 09:55 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıfeyenoord - Porto
-- 10.12 10:15 beIN SPORTS 1: T. Konyaspor - Gaziantep FK
-- 10.12 10:30 beIN SPORTS 4: Marseille - Nice
+- 10.12 10:30 beIN SPORTS 3: Man Utd - Coventry
+- 10.12 10:30 beIN SPORTS 4: Lille - Auxerre
+- 10.12 11:00 beIN SPORTS 1: Amedspor - C. Alanyaspor
+- 10.12 11:30 beIN SPORTS 2: Kayserispor - Bodrum FK
 - 10.12 12:15 beIN SPORTS 3: Aston Villa - C. Palace
 - 10.12 12:20 tabii spor: Galatasaray - Aston Villa , Uefa Şampiyonlar Ligi Grup Maçları
+- 10.12 13:15 beIN SPORTS 2: Batman P. - A. Keçiörengücü
+- 10.12 14:00 beIN SPORTS 1: Galatasaray - Ç. Rizespor
 - 10.12 14:00 beIN SPORTS 3: Leeds - Ipswich
-- 10.12 14:00 beIN SPORTS 4: Lille - Auxerre
-- 10.12 14:30 beIN SPORTS 1: Trabzonspor - A. Çorum FK
+- 10.12 14:00 beIN SPORTS 4: Nacional - Benfica
+- 10.12 14:55 TRT SPOR YILDIZ: Ziraat B. - Montpellier
 - 10.12 15:30 TRT SPOR: Ümraniyespor - Boluspor
-- 10.12 16:15 beIN SPORTS 1: Galatasaray - Ç. Rizespor
+- 10.12 15:30 beIN SPORTS 2: Ümraniyespor - Boluspor
+- 10.12 15:45 beIN SPORTS 1: Trabzonspor - A. Çorum FK
+- 10.12 15:45 beIN SPORTS 3: Nott'm Forest - Brighton
+- 10.12 15:45 beIN SPORTS 4: Monaco - Angers
 - 10.12 16:30 tabii spor: İtalya Kupasıson 16 Turu Futbol Karşılaşmasıınter - Genoa
+- 10.12 17:25 TRT SPOR YILDIZ: Trabzonspor - Vilnius Rytas
+- 10.12 17:30 beIN SPORTS 3: Brentford - Man City
+- 10.12 17:30 beIN SPORTS 4: Paris FC - Le Mans
+- 10.12 19:15 beIN SPORTS 4: Lens - Le Havre
 - 10.12 20:00 beIN SPORTS 1: Fenerbahçe - Trabzonspor
 - 10.12 20:35 tabii spor: İtalya Kupasıson 16 Turu Futbol Karşılaşmasıcomo - Cremonese
-- 10.12 22:00 beIN SPORTS 2: Mardin 1969 - Sarıyer
 - 11.12 00:30 S SPORT: Valencia Basket - Kızılyıldız
 - 11.12 03:45 TRT SPOR: B. Leverkusen - Beşiktaş
+- 11.12 05:15 beIN SPORTS 4: Santa Clara - Porto
+- 11.12 10:45 beIN SPORTS 1: Kasımpaşa - Göztepe
+- 11.12 15:00 beIN SPORTS 1: Başakşehir FK - Fenerbahçe
+- 11.12 15:45 beIN SPORTS 2: Mardin 1969 - Sarıyer
+- 11.12 19:15 beIN SPORTS 4: Strasbourg - Lorient
 
 ## ESPN maçları (önümüzdeki 48 saat)
 - 09.12 20:45 Real Betis - Como → tabii
@@ -151,8 +147,6 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 199 program
 - 10.12 23:00 Heart of Midlothian - Borac Banja Luka → tabii
 - 10.12 23:00 Mjällby AIF - Pafos → tabii
 - 10.12 23:00 Sint-Truidense - Ajax Amsterdam → tabii
-- 09.12 03:00 Atlanta Hawks - Boston Celtics → —
-- 09.12 05:30 Memphis Grizzlies - San Antonio Spurs → —
 - 11.12 03:00 Charlotte Hornets - New York Knicks → —
 - 11.12 03:00 Orlando Magic - Chicago Bulls → —
 - 11.12 03:00 Washington Wizards - Indiana Pacers → —
@@ -162,6 +156,11 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 199 program
 - 11.12 04:00 Milwaukee Bucks - Toronto Raptors → —
 - 11.12 04:00 Dallas Mavericks - Portland Trail Blazers → —
 - 11.12 05:00 Phoenix Suns - Oklahoma City Thunder → —
+- 11.12 06:00 Golden State Warriors - Denver Nuggets → —
+- 11.12 06:00 Los Angeles Lakers - Utah Jazz → —
+- 11.12 06:00 Sacramento Kings - Minnesota Timberwolves → —
+- 11.12 06:30 LA Clippers - Houston Rockets → —
+- 11.12 19:00 Dubai - Besiktas → S SPORT
 - 10.12 22:45 Paris - Real → S SPORT 2
 - 10.12 22:30 Valencia - Crvena → —
 - 10.12 22:30 Milan - Bayern → —

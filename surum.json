@@ -1,12 +1,18 @@
 {
   "android": {
-    "build": 30,
-    "name": "1.3.25",
-    "url": "https://github.com/magnussb/ares-mac-kanallari/releases/download/v1.3.25/Ares.apk",
-    "size": 73998766,
-    "notes": "• Donma düzeltildi: liste ya da rehber arka planda güncellenirken kanal açınca görüntünün donması (ses sürerken) ve uygulamanın yanıt vermemesi giderildi\n• Menüdeki takılmalar azaltıldı (arka planda liste güncellenirken)\n• Kanal geçişinde her kanal yeni çözücüyle açılıyor (RAW kanallarda geçişte görüntü bozulmasına karşı)\n• Yeni: renk teması seçimi (Ayarlar > Görünüm > Tema): Antrasit, Gece, Lacivert, Zümrüt, Bordo\n• Kapanma kayıtları: uygulama güncellemesi artık \"beklenmedik kapandı\" diye yazılmıyor"
+    "build": 48,
+    "name": "1.3.27",
+    "url": "https://github.com/magnussb/ares-mac-kanallari/releases/download/v1.3.27/Ares.apk",
+    "size": 76501695,
+    "notes": "• TV: sade kanal bilgi bandı (teknik bilgiler menüde \"Yayın bilgisi\"nde), iki sütunlu Ayarlar, sol menüde \"Listeyi yenile\"\n• Daha hızlı kanal geçişi\n• Rehber: birden çok rehber kaynağı, rehberi kanala elle eşleştirme, saat kaydırma, rehber güncelleme durumu Ayarlar'da\n• Film / Dizi: büyük görselli üst alan, tüm listelerde arama, \"Liste halinde\" görünüm, sezonlarda bölüm sayısı\n• M3U listelerinde geriden izleme, kanal numarası ve kanala özel User-Agent\n• Yeni ayarlar: kontrollerin gizlenme süresi, zaplama gecikmesi, açılışta son kanal, arayüz şeffaflığı, arama geçmişi\n• Odak, klavye, PiP ve donma düzeltmeleri"
   },
   "history": [
+    {
+      "name": "1.3.27",
+      "build": 48,
+      "date": "2026-12-12",
+      "notes": "• TV: sade kanal bilgi bandı (teknik bilgiler menüde \"Yayın bilgisi\"nde), iki sütunlu Ayarlar, sol menüde \"Listeyi yenile\"\n• Daha hızlı kanal geçişi\n• Rehber: birden çok rehber kaynağı, rehberi kanala elle eşleştirme, saat kaydırma, rehber güncelleme durumu Ayarlar'da\n• Film / Dizi: büyük görselli üst alan, tüm listelerde arama, \"Liste halinde\" görünüm, sezonlarda bölüm sayısı\n• M3U listelerinde geriden izleme, kanal numarası ve kanala özel User-Agent\n• Yeni ayarlar: kontrollerin gizlenme süresi, zaplama gecikmesi, açılışta son kanal, arayüz şeffaflığı, arama geçmişi\n• Odak, klavye, PiP ve donma düzeltmeleri"
+    },
     {
       "name": "1.3.25",
       "build": 30,

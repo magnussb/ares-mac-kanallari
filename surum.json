@@ -2,7 +2,7 @@
   "android": {
     "build": 53,
     "name": "1.3.29",
-    "url": "https://github.com/magnussb/ares-mac-kanallari/releases/download/v1.3.29/Ares.apk",
+    "url": "https://rsplayer.duckdns.org/uygulama/Ares-1.3.29-53.apk",
     "size": 76616315,
     "notes": "• TV canlı yayın: OK ile sade bilgi bandı (kanal, şimdi / sonra, saat)\n• Bilgi bandında Yukarı: ayrıntılı bant (kalite, bitrate ve zaman çubuğu)\n• Bilgi bandında Aşağı: menü ve son izlenen kanallar\n• Geri sarma zaman çubuğundan: Sol / Sağ ile sar, basılı tutunca hızlanır, OK ile duraklat\n• Kalite rozeti ve teknik değerler Görünüm ayarlarına göre gösterilir"
   },

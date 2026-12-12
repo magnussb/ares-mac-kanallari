@@ -1,12 +1,18 @@
 {
   "android": {
-    "build": 50,
-    "name": "1.3.28",
-    "url": "https://github.com/magnussb/ares-mac-kanallari/releases/download/v1.3.28/Ares.apk",
-    "size": 76599931,
-    "notes": "• Ayarlar: Hakkında'da MAC adresi, cihaz anahtarı ve Telegram kanalı en üstte\n• Hesap ve Cihazlar: eşleştirme QR kodu doğrudan görünüyor\n• Listeler & Hesaplar'da MAC adresi ve cihaz anahtarı (ilk kurulum için)\n• Altyazı boyutu ve konumu tek satır; ayar ayrı pencerede\n• Yeni temalar: Mor, Petrol, Kehribar\n• Görünüm: FHD / 4K rozetini ve çözünürlük, FPS, bitrate değerlerini gizleme seçenekleri\n• 2560×1440 yayınlar artık QHD olarak görünüyor\n• Görüntü gelince yükleniyor simgesi hemen kalkıyor, kısa takılmalarda yanıp sönmüyor"
+    "build": 53,
+    "name": "1.3.29",
+    "url": "https://github.com/magnussb/ares-mac-kanallari/releases/download/v1.3.29/Ares.apk",
+    "size": 76616315,
+    "notes": "• TV canlı yayın: OK ile sade bilgi bandı (kanal, şimdi / sonra, saat)\n• Bilgi bandında Yukarı: ayrıntılı bant (kalite, bitrate ve zaman çubuğu)\n• Bilgi bandında Aşağı: menü ve son izlenen kanallar\n• Geri sarma zaman çubuğundan: Sol / Sağ ile sar, basılı tutunca hızlanır, OK ile duraklat\n• Kalite rozeti ve teknik değerler Görünüm ayarlarına göre gösterilir"
   },
   "history": [
+    {
+      "name": "1.3.29",
+      "build": 53,
+      "date": "2026-12-12",
+      "notes": "• TV canlı yayın: OK ile sade bilgi bandı (kanal, şimdi / sonra, saat)\n• Bilgi bandında Yukarı: ayrıntılı bant (kalite, bitrate ve zaman çubuğu)\n• Bilgi bandında Aşağı: menü ve son izlenen kanallar\n• Geri sarma zaman çubuğundan: Sol / Sağ ile sar, basılı tutunca hızlanır, OK ile duraklat\n• Kalite rozeti ve teknik değerler Görünüm ayarlarına göre gösterilir"
+    },
     {
       "name": "1.3.28",
       "build": 50,

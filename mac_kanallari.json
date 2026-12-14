@@ -1,87 +1,36 @@
 {
- "guncellendi": "2026-12-14T05:00:30Z",
+ "guncellendi": "2026-12-14T22:20:29Z",
  "kaynak": "ESPN fikstür + beIN SPORTS / TV+ / D-Smart yayın akışı",
  "maclar": {
-  "401874761": [
-   "S SPORT 2"
-  ],
-  "401874766": [
-   "S SPORT 2"
-  ],
   "401874783": [
-   "S SPORT 2"
-  ],
-  "401875007": [
-   "S SPORT 2"
-  ],
-  "401875028": [
    "S SPORT 2"
   ],
   "401875032": [
    "S SPORT 2"
   ],
-  "401876368": [
-   "beIN SPORTS 2"
-  ],
-  "401876369": [
-   "beIN SPORTS 4"
-  ],
-  "401878745": [
-   "beIN SPORTS 4"
-  ],
-  "401878746": [
-   "beIN SPORTS 3"
-  ],
   "401879205": [
    "beIN SPORTS 3"
   ],
-  "401879207": [
-   "beIN SPORTS 3"
-  ],
-  "401879208": [
-   "beIN SPORTS 3"
-  ],
-  "401882768": [
-   "S SPORT"
-  ],
-  "401882769": [
-   "S SPORT"
-  ],
   "401882772": [
-   "S SPORT"
-  ],
-  "401882774": [
-   "S SPORT"
-  ],
-  "401882776": [
    "S SPORT"
   ],
   "401885368": [
    "beIN SPORTS 4"
   ],
-  "401885369": [
-   "beIN SPORTS 4"
-  ],
-  "401888222": [
-   "beIN SPORTS 2"
-  ],
-  "401888223": [
-   "beIN SPORTS 1"
-  ],
-  "401888225": [
-   "beIN SPORTS 2"
-  ],
   "401888228": [
    "beIN SPORTS 1",
    "beIN SPORTS 2"
-  ],
-  "401910101": [
-   "S SPORT"
   ],
   "401910111": [
    "S SPORT"
   ],
   "401910115": [
+   "S SPORT"
+  ],
+  "401910117": [
+   "S SPORT"
+  ],
+  "401910129": [
    "S SPORT"
   ],
   "401915613": [
@@ -112,7 +61,7 @@
    "tabii"
   ],
   "401915622": [
-   "tabii"
+   "TRT 1"
   ],
   "401915623": [
    "tabii"
@@ -144,11 +93,26 @@
   "E2026_165": [
    "S SPORT 2"
   ],
+  "E2026_167": [
+   "S SPORT"
+  ],
   "E2026_169": [
+   "S SPORT 2"
+  ],
+  "E2026_173": [
+   "S SPORT"
+  ],
+  "E2026_174": [
    "S SPORT 2"
   ],
   "U2026_150": [
    "TRT SPOR"
+  ],
+  "U2026_154": [
+   "TRT SPOR YILDIZ"
+  ],
+  "U2026_159": [
+   "TRT SPOR YILDIZ"
   ],
   "f1:401839143": [
    "beIN SPORTS 4"

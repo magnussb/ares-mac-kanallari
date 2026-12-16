@@ -1,8 +1,14 @@
 {
- "guncellendi": "2026-12-16T08:00:23Z",
+ "guncellendi": "2026-12-16T18:52:52Z",
  "kaynak": "ESPN fikstür + beIN SPORTS / TV+ / D-Smart yayın akışı",
  "maclar": {
+  "401874973": [
+   "S SPORT 2"
+  ],
   "401874996": [
+   "S SPORT 2"
+  ],
+  "401875044": [
    "S SPORT 2"
   ],
   "401879199": [
@@ -16,6 +22,15 @@
   ],
   "401879203": [
    "beIN SPORTS 3"
+  ],
+  "401882757": [
+   "S SPORT"
+  ],
+  "401882758": [
+   "S SPORT"
+  ],
+  "401882760": [
+   "S SPORT"
   ],
   "401888216": [
    "beIN SPORTS 1"
@@ -106,9 +121,6 @@
   ],
   "E2026_167": [
    "S SPORT"
-  ],
-  "E2026_169": [
-   "S SPORT 2"
   ],
   "E2026_173": [
    "S SPORT"

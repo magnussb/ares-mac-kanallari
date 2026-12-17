@@ -1,6 +1,6 @@
-# Rapor 2026-12-17 00:54 UTC
+# Rapor 2026-12-17 07:07 UTC
 
-ESPN maç: 142 · EPG program: 696 · eşleşen maç: 56
+ESPN maç: 142 · EPG program: 676 · eşleşen maç: 56
 
 ## Çekim
 ```
@@ -16,7 +16,7 @@ ch_dsmart deneme 3: 0/2 kanal, 0 program
 [info]     ERR: Request failed with status code 403
 [info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 19, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 480 program
+ch_tvplus deneme 1: 9/9 kanal, 461 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
@@ -24,24 +24,21 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 218 program
 ```
 
 ## Kanal başına program
-- S SPORT: 55
-- S SPORT 2: 55
+- S SPORT: 56
+- S SPORT 2: 54
 - SPORTS TV: 36
 - TRT 1: 41
-- TRT SPOR: 76
-- TRT SPOR YILDIZ: 117
-- TV8: 37
-- TV8,5: 31
+- TRT SPOR: 69
+- TRT SPOR YILDIZ: 109
+- TV8: 38
+- TV8,5: 27
 - beIN SPORTS 1: 51
 - beIN SPORTS 2: 59
 - beIN SPORTS 3: 52
 - beIN SPORTS 4: 56
-- tabii spor: 30
+- tabii spor: 28
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 17.12 05:31 beIN SPORTS 4: Lyon - Marseille
-- 17.12 07:00 beIN SPORTS 3: Hull City - Tottenham
-- 17.12 07:15 TRT SPOR YILDIZ: Türk Telekom - U.R. Venice
 - 17.12 07:15 beIN SPORTS 4: PSG - Paris FC
 - 17.12 08:00 beIN SPORTS 2: Antalyaspor - Manisa FK
 - 17.12 08:45 beIN SPORTS 3: Liverpool - Leeds
@@ -85,12 +82,14 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 218 program
 - 17.12 22:25 TRT SPOR YILDIZ: Vero Volley - Fenerbahçe M.
 - 17.12 22:45 beIN SPORTS 1: Beşiktaş - Rizespor
 - 18.12 00:30 S SPORT: Asvel - Dubai Basket
+- 18.12 02:55 TRT SPOR YILDIZ: Türk Telekom - U.R. Venice
 - 18.12 05:15 beIN SPORTS 4: Le Havre - Le Mans
 - 18.12 07:15 TRT SPOR YILDIZ: Vakıfbank - Uni Opole
 - 18.12 09:00 beIN SPORTS 1: C. Alanyaspor - Samsunspor
 - 18.12 09:55 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasımanchester Unıted - Leıpzıg
 - 18.12 11:20 TRT SPOR YILDIZ: Petlas Türkiye Offroad Ş. - Samsun
 - 18.12 12:00 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasınapoli - Club Brugge
+- 18.12 12:15 beIN SPORTS 4: Lyon - Marseille
 - 18.12 14:00 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıs.bratıslava - Shakhtar Donetsk
 - 18.12 14:00 beIN SPORTS 4: Auxerre - Toulouse
 - 18.12 15:00 beIN SPORTS 2: Ümraniyespor - Batman P.
@@ -98,6 +97,7 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 218 program
 - 18.12 16:15 beIN SPORTS 1: Gaziantep FK - Beşiktaş
 - 18.12 16:15 beIN SPORTS 4: Palmeiras - Deportivo Toluca
 - 18.12 17:45 beIN SPORTS 3: C. Palace - Man Utd
+- 18.12 19:30 beIN SPORTS 3: Hull City - Tottenham
 - 18.12 20:00 TRT SPOR: Bursaspor - Ümraniyespor
 - 18.12 20:00 beIN SPORTS 4: Nice - Toulouse
 - 18.12 20:40 tabii spor: Trabzonspor - Jablonec , Uefa Konferans Ligi Grup Maçları
@@ -111,6 +111,7 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 218 program
 - 19.12 00:30 S SPORT: Bayern Münih - Panathinaikos
 - 19.12 01:00 S SPORT 2: Frosinone - Lazio
 - 19.12 03:00 S SPORT 2: Barcelona - Virtus Bologna
+- 19.12 06:45 beIN SPORTS 4: Stade Bordelais - Lorient
 
 ## ESPN maçları (önümüzdeki 48 saat)
 - 17.12 23:00 Ajax Amsterdam - Getafe → tabii
@@ -137,19 +138,6 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 218 program
 - 18.12 22:45 Lecce - Internazionale → S SPORT 2
 - 18.12 22:30 Bayern Munich - Werder Bremen → —
 - 18.12 22:00 Telstar - Willem II → —
-- 17.12 03:00 Boston Celtics - Washington Wizards → S SPORT
-- 17.12 03:00 Charlotte Hornets - LA Clippers → —
-- 17.12 03:00 Detroit Pistons - Phoenix Suns → —
-- 17.12 03:00 Indiana Pacers - Golden State Warriors → —
-- 17.12 03:00 Orlando Magic - Cleveland Cavaliers → —
-- 17.12 03:30 Brooklyn Nets - Dallas Mavericks → —
-- 17.12 03:30 Toronto Raptors - San Antonio Spurs → —
-- 17.12 04:00 Chicago Bulls - Utah Jazz → —
-- 17.12 04:00 Memphis Grizzlies - Miami Heat → —
-- 17.12 04:00 New Orleans Pelicans - New York Knicks → —
-- 17.12 04:00 Oklahoma City Thunder - Sacramento Kings → —
-- 17.12 04:30 Houston Rockets - Milwaukee Bucks → —
-- 17.12 05:30 Minnesota Timberwolves - Los Angeles Lakers → S SPORT
 - 18.12 03:00 Indiana Pacers - Portland Trail Blazers → —
 - 18.12 03:00 Philadelphia 76ers - Dallas Mavericks → —
 - 18.12 05:00 Denver Nuggets - Atlanta Hawks → S SPORT
@@ -159,6 +147,12 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 218 program
 - 19.12 03:30 Boston Celtics - Utah Jazz → —
 - 19.12 03:30 Brooklyn Nets - Orlando Magic → —
 - 19.12 03:30 Detroit Pistons - Cleveland Cavaliers → —
+- 19.12 04:00 Miami Heat - LA Clippers → —
+- 19.12 04:00 Memphis Grizzlies - Houston Rockets → —
+- 19.12 04:00 Milwaukee Bucks - Phoenix Suns → —
+- 19.12 04:00 Minnesota Timberwolves - Los Angeles Lakers → —
+- 19.12 04:00 New Orleans Pelicans - Sacramento Kings → —
+- 19.12 04:00 San Antonio Spurs - Chicago Bulls → —
 - 18.12 22:45 Barca - Virtus → —
 - 18.12 22:30 Baskonia - Paris → —
 - 18.12 22:30 Crvena - Besiktas → —

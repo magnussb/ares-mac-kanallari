@@ -2,7 +2,7 @@
   "android": {
     "build": 55,
     "name": "1.3.30",
-    "url": "https://github.com/magnussb/ares-mac-kanallari/releases/download/v1.3.30/Ares.apk",
+    "url": "https://api.rsplayer.app/uygulama/Ares-1.3.30-55.apk",
     "size": 76649079,
     "notes": "• Yeni sunucu adresi (api.rsplayer.app): daha hızlı ve kesintisiz bağlantı\n• Hesap senkronu anlık: bir cihazda eklenen favori diğerlerine hemen gelir\n• Daha az internet ve pil kullanımı: arka planda gereksiz sorgu yok\n• Liste ekle: rsplayer.app/giris QR'ı ve adresi, telefonda Tarayıcıda aç\n• Kurulum ekranında Yükledim, yenile düğmesi\n• Kalite rozeti ve teknik bilgi her bilgi bandında (Görünüm ayarına göre)\n• Güncelleme indirmesi GitHub'a ulaşılamazsa kendi sunucumuzdan"
   },

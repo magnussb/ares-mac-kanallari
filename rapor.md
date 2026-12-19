@@ -1,6 +1,6 @@
-# Rapor 2026-12-18 21:53 UTC
+# Rapor 2026-12-19 01:12 UTC
 
-ESPN maç: 124 · EPG program: 622 · eşleşen maç: 40
+ESPN maç: 124 · EPG program: 684 · eşleşen maç: 41
 
 ## Çekim
 ```
@@ -8,15 +8,15 @@ ch_dsmart deneme 1: 0/2 kanal, 0 program
 ch_dsmart deneme 2: 0/2 kanal, 0 program
 ch_dsmart deneme 3: 0/2 kanal, 0 program
 --- ch_dsmart son log:
-[info]   [3/6] dsmart.com.tr (tr) - SporSmart.tr - Dec 20, 2026 (0 programs)
+[info]   [3/6] dsmart.com.tr (tr) - SporSmart.tr - Dec 21, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [4/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 18, 2026 (0 programs)
+[info]   [4/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 19, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [5/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 19, 2026 (0 programs)
+[info]   [5/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 20, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 20, 2026 (0 programs)
+[info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 21, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 413 program
+ch_tvplus deneme 1: 9/9 kanal, 472 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
@@ -24,24 +24,21 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 214 program
 ```
 
 ## Kanal başına program
-- S SPORT: 56
-- S SPORT 2: 52
+- S SPORT: 57
+- S SPORT 2: 50
 - SPORTS TV: 36
-- TRT 1: 36
-- TRT SPOR: 45
-- TRT SPOR YILDIZ: 115
-- TV8: 36
-- TV8,5: 15
+- TRT 1: 38
+- TRT SPOR: 61
+- TRT SPOR YILDIZ: 113
+- TV8: 40
+- TV8,5: 42
 - beIN SPORTS 1: 49
 - beIN SPORTS 2: 55
 - beIN SPORTS 3: 54
 - beIN SPORTS 4: 56
-- tabii spor: 17
+- tabii spor: 33
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 19.12 00:30 S SPORT: Bayern Münih - Panathinaikos
-- 19.12 01:00 S SPORT 2: Frosinone - Lazio
-- 19.12 02:00 TRT SPOR: Bursaspor - Ümraniyespor
 - 19.12 02:50 TRT SPOR YILDIZ: Vakıfbank - Uni Opole
 - 19.12 03:00 S SPORT 2: Barcelona - Virtus Bologna
 - 19.12 06:15 beIN SPORTS 4: US Oberlauterbach - Strasbourg
@@ -60,37 +57,41 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 214 program
 - 19.12 15:55 beIN SPORTS 2: E. Erokspor - Bandırmaspor
 - 19.12 16:00 TRT SPOR: Kayserispor - Boluspor
 - 19.12 16:00 TRT SPOR YILDIZ: Alanya B. - Halkbank
-- 19.12 16:15 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıreal Betıs - Como
+- 19.12 16:15 tabii spor: Real Betis - Como
 - 19.12 17:00 beIN SPORTS 4: Stade Bordelais - Lorient
-- 19.12 18:20 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasılıverpool - Porto
+- 19.12 18:20 tabii spor: Liverpool - Porto
 - 19.12 18:25 TRT SPOR YILDIZ: İstanbul G. - Nilüfer B.
 - 19.12 18:55 beIN SPORTS 2: F. Karagümrük - Bodrum FK
 - 19.12 19:00 TRT SPOR: Fatih Karagümrük - Bodrum
 - 19.12 19:00 beIN SPORTS 4: Leeds - Fulham
-- 19.12 20:25 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıaek - Galatasaray
+- 19.12 20:25 tabii spor: AEK - Galatasaray
 - 19.12 21:00 beIN SPORTS 4: Lannion - Le Mans
-- 19.12 22:20 tabii spor: Lask - Fenerbahçe , Uefa Şampiyonlar Ligi Grup Maçları
+- 19.12 22:20 tabii spor: Lask - Fenerbahçe
 - 19.12 22:25 beIN SPORTS 2: Beşiktaş - Rizespor
 - 19.12 22:55 beIN SPORTS 2: Trabzonspor - Kocaelispor
 - 20.12 05:00 S SPORT 2: Moto Gp - Moto 2
+- 20.12 09:55 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıborussıa Dortmund - Inter
 - 20.12 11:30 beIN SPORTS 4: Saint-Pierre Milizac - PSG
+- 20.12 12:00 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıpsv Eındhoven - Atletıco Madrıd
 - 20.12 12:15 beIN SPORTS 3: Bournemouth - Coventry
 - 20.12 13:00 TRT SPOR YILDIZ: Beşiktaş - Vakıfbank
 - 20.12 13:30 TRT SPOR: İstanbulspor - Sivasspor
 - 20.12 13:30 beIN SPORTS 2: İstanbulspor - Sivasspor
 - 20.12 14:00 beIN SPORTS 3: Leeds - Fulham
+- 20.12 14:05 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıstuttgart - Lılle
 - 20.12 16:00 TRT SPOR: A.H. Iğdır - Van Spor
 - 20.12 16:00 beIN SPORTS 2: Igdır FK - Vanspor FK
+- 20.12 16:15 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasılens - Bodo/glımt
+- 20.12 18:20 tabii spor: Lask - Fenerbahçe , Uefa Şampiyonlar Ligi Grup Maçları
 - 20.12 18:55 TRT SPOR YILDIZ: Galatasaray - THY
 - 20.12 19:00 TRT SPOR: Muğlaspor - Keçiörengücü
 - 20.12 19:00 beIN SPORTS 2: Muğlaspor - A. Keçiörengücü
 - 20.12 19:30 beIN SPORTS 4: Riviera FC - Monaco
+- 20.12 20:30 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıaek - Galatasaray
 - 20.12 23:00 beIN SPORTS 4: Lens - US Reipertswiller
+- 21.12 02:00 S SPORT 2: Atalanta - Napoli
 
 ## ESPN maçları (önümüzdeki 48 saat)
-- 18.12 22:45 Lecce - Internazionale → S SPORT 2
-- 18.12 22:30 Bayern Munich - Werder Bremen → —
-- 18.12 22:00 Telstar - Willem II → —
 - 19.12 13:30 Konyaspor - Eyupspor → beIN SPORTS 1
 - 19.12 16:00 Istanbul Basaksehir - Erzurum BB → beIN SPORTS 1
 - 19.12 19:00 Galatasaray - Alanyaspor → beIN SPORTS 1, beIN SPORTS 2
@@ -163,7 +164,9 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 214 program
 - 20.12 23:00 Brooklyn Nets - Washington Wizards → —
 - 20.12 23:30 Toronto Raptors - Houston Rockets → S SPORT 2
 - 21.12 00:00 Memphis Grizzlies - Phoenix Suns → —
-- 18.12 22:45 Barca - Virtus → —
-- 18.12 22:30 Baskonia - Paris → —
-- 18.12 22:30 Crvena - Besiktas → —
-- 18.12 22:00 Bayern - Panathinaikos → —
+- 21.12 02:00 Cleveland Cavaliers - Utah Jazz → —
+- 21.12 02:00 Miami Heat - Sacramento Kings → S SPORT
+- 21.12 03:00 Atlanta Hawks - Oklahoma City Thunder → —
+- 21.12 03:00 New Orleans Pelicans - San Antonio Spurs → —
+- 21.12 04:00 Boston Celtics - Detroit Pistons → —
+- 21.12 04:00 Milwaukee Bucks - Golden State Warriors → —

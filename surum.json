@@ -1,197 +1,203 @@
 {
-  "android": {
-    "build": 53,
-    "name": "1.3.29",
-    "url": "https://rsplayer.duckdns.org/uygulama/Ares-1.3.29-53.apk",
-    "size": 76616315,
-    "notes": "• TV canlı yayın: OK ile sade bilgi bandı (kanal, şimdi / sonra, saat)\n• Bilgi bandında Yukarı: ayrıntılı bant (kalite, bitrate ve zaman çubuğu)\n• Bilgi bandında Aşağı: menü ve son izlenen kanallar\n• Geri sarma zaman çubuğundan: Sol / Sağ ile sar, basılı tutunca hızlanır, OK ile duraklat\n• Kalite rozeti ve teknik değerler Görünüm ayarlarına göre gösterilir"
-  },
-  "history": [
-    {
-      "name": "1.3.29",
-      "build": 53,
-      "date": "2026-12-12",
-      "notes": "• TV canlı yayın: OK ile sade bilgi bandı (kanal, şimdi / sonra, saat)\n• Bilgi bandında Yukarı: ayrıntılı bant (kalite, bitrate ve zaman çubuğu)\n• Bilgi bandında Aşağı: menü ve son izlenen kanallar\n• Geri sarma zaman çubuğundan: Sol / Sağ ile sar, basılı tutunca hızlanır, OK ile duraklat\n• Kalite rozeti ve teknik değerler Görünüm ayarlarına göre gösterilir"
+    "android": {
+        "build": 55,
+        "name": "1.3.30",
+        "url": "https://github.com/magnussb/ares-mac-kanallari/releases/download/v1.3.30/Ares.apk",
+        "size": 76649079,
+        "notes": "• Yeni sunucu adresi (api.rsplayer.app): daha hızlı ve kesintisiz bağlantı\n• Hesap senkronu anlık: bir cihazda eklenen favori diğerlerine hemen gelir\n• Daha az internet ve pil kullanımı: arka planda gereksiz sorgu yok\n• Liste ekle: rsplayer.app/giris QR'ı ve adresi, telefonda Tarayıcıda aç\n• Kurulum ekranında Yükledim, yenile düğmesi\n• Kalite rozeti ve teknik bilgi her bilgi bandında (Görünüm ayarına göre)\n• Güncelleme indirmesi GitHub'a ulaşılamazsa kendi sunucumuzdan"
     },
-    {
-      "name": "1.3.28",
-      "build": 50,
-      "date": "2026-12-12",
-      "notes": "• Ayarlar: Hakkında'da MAC adresi, cihaz anahtarı ve Telegram kanalı en üstte\n• Hesap ve Cihazlar: eşleştirme QR kodu doğrudan görünüyor\n• Listeler & Hesaplar'da MAC adresi ve cihaz anahtarı (ilk kurulum için)\n• Altyazı boyutu ve konumu tek satır; ayar ayrı pencerede\n• Yeni temalar: Mor, Petrol, Kehribar\n• Görünüm: FHD / 4K rozetini ve çözünürlük, FPS, bitrate değerlerini gizleme seçenekleri\n• 2560×1440 yayınlar artık QHD olarak görünüyor\n• Görüntü gelince yükleniyor simgesi hemen kalkıyor, kısa takılmalarda yanıp sönmüyor"
-    },
-    {
-      "name": "1.3.27",
-      "build": 48,
-      "date": "2026-12-12",
-      "notes": "• TV: sade kanal bilgi bandı (teknik bilgiler menüde \"Yayın bilgisi\"nde), iki sütunlu Ayarlar, sol menüde \"Listeyi yenile\"\n• Daha hızlı kanal geçişi\n• Rehber: birden çok rehber kaynağı, rehberi kanala elle eşleştirme, saat kaydırma, rehber güncelleme durumu Ayarlar'da\n• Film / Dizi: büyük görselli üst alan, tüm listelerde arama, \"Liste halinde\" görünüm, sezonlarda bölüm sayısı\n• M3U listelerinde geriden izleme, kanal numarası ve kanala özel User-Agent\n• Yeni ayarlar: kontrollerin gizlenme süresi, zaplama gecikmesi, açılışta son kanal, arayüz şeffaflığı, arama geçmişi\n• Odak, klavye, PiP ve donma düzeltmeleri"
-    },
-    {
-      "name": "1.3.25",
-      "build": 30,
-      "date": "2026-11-08",
-      "notes": "• Donma düzeltildi: liste ya da rehber arka planda güncellenirken kanal açınca görüntünün donması (ses sürerken) ve uygulamanın yanıt vermemesi giderildi\n• Menüdeki takılmalar azaltıldı (arka planda liste güncellenirken)\n• Kanal geçişinde her kanal yeni çözücüyle açılıyor (RAW kanallarda geçişte görüntü bozulmasına karşı)\n• Yeni: renk teması seçimi (Ayarlar > Görünüm > Tema): Antrasit, Gece, Lacivert, Zümrüt, Bordo\n• Kapanma kayıtları: uygulama güncellemesi artık \"beklenmedik kapandı\" diye yazılmıyor"
-    },
-    {
-      "name": "1.3.24",
-      "build": 29,
-      "date": "2026-11-02",
-      "notes": "• TV: sol menü gizlendi; Geri tuşuyla ya da en solda Sol ile açılıyor, içerik tüm ekranı kullanıyor\n• TV: buket ve kanal listeleri genişledi, uzun adlar odaktayken kayarak okunuyor\n• TV oynatıcı: kanal adı, çözünürlük, FPS ve bitrate alttaki bilgi alanında; kanal değişince de orada görünüyor\n• TV: kanal geçişinde siyahtan sonra eski kanalın görüntüsünün gelmesi için düzeltme\n• TV: oynatıcı bilgi alanı ve kanal paneli daha az şeffaf; film ve dizide Rehber kalktı\n• TV: İzle / Tam ekran düğmesinden Sol, kanal az olsa da kanal listesine gidiyor\n• Yeni renkler: antrasit siyah ve kırık beyaz\n• Liste silme düzeltildi: TV'de Sil'e kumandayla ulaşılıyor, liste güncellenirken de siliniyor\n• Yeni: Tüm listeleri güncelle düğmesi (Hesap Yönetimi ve Ayarlar > Listeler)"
-    },
-    {
-      "name": "1.3.23",
-      "build": 28,
-      "date": "2026-11-01",
-      "notes": "• TV: odaktaki kartların köşeleri düzeldi, halka tam görünüyor, altında kare köşe kalmıyor\n• TV: ana ekran şeritlerinde kenarda yarım kart kalmıyor, kaydırınca hep tam kartlar görünüyor\n• TV: buket listesine geçerken odak aynı hizadaki bukete uğramadan doğrudan seçili bukete gidiyor\n• TV: Canlı TV'de İzle / Tam ekran / Favori düğmelerinden Sol, aynı hizadaki kanala değil seçili kanala gidiyor"
-    },
-    {
-      "name": "1.3.22",
-      "build": 27,
-      "date": "2026-11-01",
-      "notes": "• TV: Canlı TV, film ve dizide buketin üzerinde gezinirken sağda o buket hemen açılıyor; OK ya da Sağ listenin ilk kanalına / ilk filmine iniyor\n• TV: kanal açıkken Geri artık ana menüye değil buket listesine dönüyor\n• TV sarma: film, dizi ve canlı yayında imleç basıldıkça toplu ilerliyor, basılı tutunca hızlanıyor; bırakınca tek seferde sarıyor (her basışta yayın yeniden açılmıyor)\n• TV: sarma bitene kadar zaman çubuğu kapanmıyor\n• TV: kanal değişince üstte kanal adı ve yayın bilgisi (çözünürlük, fps, bitrate) görünüyor\n• TV: oynatıcıda düğmelerden Aşağı, son açılan kanalların en baştakine gidiyor\n• TV çoklu ekran: Sol/Sağ ile ses o pencereye geçiyor. OK büyütür, uzun OK menü açar (kanal değiştir, büyüt, kapat). Kanal seçerken Aşağı listenin başına iniyor\n• TV: Ana ekran tuşuyla çıkınca ses arkada çalmıyor; canlı yayın durur, film duraklar, uygulamaya dönünce sürer"
-    },
-    {
-      "name": "1.3.21",
-      "build": 26,
-      "date": "2026-10-30",
-      "notes": "• TV: görüntü artık ekrana doğrudan çiziliyor (SurfaceView). 4K kanallardaki yeşil ekran / renkli şerit sorunu giderildi; HDR yayınlarda TV HDR'a geçiyor. Önizleme ve çoklu ekran eskisi gibi\n• Kanal değişince eski kanalın görüntüsü donuk kalmıyor: yeni kanalın ilk karesine kadar ekran siyah\n• mpv motoru seçiliyken 4K/RAW açarken uygulamanın donup kapanması (yanıt vermiyor) giderildi\n• Film/dizide kumanda: oynat düğmesinden Yukarı ile zaman çubuğuna geliniyor; Sol/Sağ 10 sn sarar, OK duraklatır (canlı yayında 30 sn)\n• Harici oynatıcı: Ayarlar'da hangi uygulamayla açılacağı yazıyor; yüklü oynatıcı yoksa söylüyor ve dahili oynatıcıyla sürüyor. Oynatıcı menüsüne \"Harici oynatıcıda aç\" eklendi\n• Ayarlar > Oynatıcı > Görüntü çıkışı (TV, ExoPlayer): Yüzey (HDR, önerilir) / Doku (eski yol)\n• Kapanma kayıtları: TV beklemeden sonra yeniden başlama artık \"çökme değil\" diye açıklanıyor"
-    },
-    {
-      "name": "1.3.20",
-      "build": 25,
-      "date": "2026-10-24",
-      "notes": "• TV Rehber: bir programa OK basınca odak alttaki düğmelere geçiyor; \"Baştan izle\" / \"Geriden izle\"ye kumandayla ulaşılıyor, Geri ile kapanıyor\n• Oynatıcıdaki Rehber: programın üzerine gelince \"Baştan izle\" / \"Geriden izle\" yazıyor\n• Canlı yayında geri sarma: arşivi olan kanallarda geri tuşu yayını arşivden o ana götürüyor; geriden izlerken ileri/geri sarma çalışıyor\n• 4K kanallarda \"kare kare\" akma için görüntü artık cihazın donanım çözücüsüyle çözülüyor\n• Yayın bilgisinde hangi çözücünün çalıştığı yazıyor (HW / SW)"
-    },
-    {
-      "name": "1.3.19",
-      "build": 24,
-      "date": "2026-10-23",
-      "notes": "• TV: oynatıcı baştan yazıldı (ExoPlayer, görüntü doğrudan ekrana). RAW / 4K kanallarda donma ve geç açılma için; artık motor değiştirmiyor, \"mpv ile açılacak\" yazıp takılma ve görüntünün donması giderildi\n• Kutunun çözemediği sesler (AC3, E-AC3, MP2, DTS) artık çalıyor\n• Kanal değişince eski kanalın görüntüsü yeni kanalın sesiyle kalmıyor\n• Bir kanalın sesi ya da görüntüsü cihazda çözülemezse ekranda kısa uyarı çıkıyor\n• Yayın bilgisinde gerçek kare hızı ve atlanan kare sayısı (takılma olursa fotoğrafını gönderin)\n• Ayarlar > Oynatıcı > Oynatma motoru: TV'de ExoPlayer önerilir, istenirse mpv; telefonda mpv varsayılan\n• Ayarlar > Hakkında > Açık kaynak lisansları"
-    },
-    {
-      "name": "1.3.18",
-      "build": 23,
-      "date": "2026-10-22",
-      "notes": "• Sol grup listesinde bütün oynatma listeleri: her liste ▾ ile açılıp kapanır, başka listenin grubuna girince uygulama Ayarlar'a gitmeden o listeye geçer (Canlı TV, Filmler, Diziler; telefonda grup çekmecesi)\n• TV: RAW / 4K / UHD kanallar ExoPlayer ile açılıyor (TiviMate gibi doğrudan ekrana çizer; geç açılma ve donma azalır), diğer kanallar mpv ile. Ayarlar > Oynatıcı > Oynatma motoru'ndan değiştirilebilir\n• RAW kanallardaki çizgi çizgi görüntü (taraklanma) kendiliğinden düzeltiliyor\n• TV: kumanda uyuyup uyanınca ya da HDMI/HDR değişince uygulamanın kapanıp yeniden açılması giderildi\n• Uygulama beklenmedik kapanırsa nedeni kaydediliyor: Ayarlar > Hakkında > Kapanma kayıtları (destek için fotoğrafını gönderin)\n• Oynatıcıda ses düğmesi yerine Menü düğmesi: ses, altyazı, hız, en-boy (uzun OK ile açılan menü)\n• TV: Liste ekle ekranında imleç QR kartındaki bağlantıya gitmiyor, doğrudan forma geçiyor"
-    },
-    {
-      "name": "1.3.17",
-      "build": 22,
-      "date": "2026-10-21",
-      "notes": "• Uygulama 1.3.15 sürümündeki haline geri döndü: 1.3.16 ile gelen değişiklikler sorun çıkardığı için kaldırıldı\n• Oynatma motoru yine mpv (1.3.15'teki gibi). ExoPlayer yalnız TV'de, Ayarlar > Oynatıcı > Oynatma motoru'ndan elle seçilir; telefonda her zaman mpv\n• Kanal listesi ve Liste ekle ekranı 1.3.15'teki gibi"
-    },
-    {
-      "name": "1.3.16",
-      "build": 21,
-      "date": "2026-10-20",
-      "notes": "• Oynatma motoru artık varsayılan olarak ExoPlayer (TV ve telefon): görüntü TiviMate gibi doğrudan ekrana çizilir, 4K/RAW yayınlarda donma azalır. ExoPlayer'ın açamadığı yayın kendiliğinden mpv ile açılır (kısa uyarı çıkar). Ayarlar > Oynatıcı > Oynatma motoru'ndan mpv'ye dönülebilir\n• Radyo kanalları: kapak görseli video sayılmıyor, ExoPlayer ile geçiş daha hızlı\n• Kanal listesinde kanal adı ile sol kenar arasındaki boşluk daraltıldı (TV ve telefon)\n• Liste ekle: ad verme penceresi kapanırken oluşan hata giderildi"
-    },
-    {
-      "name": "1.3.15",
-      "build": 20,
-      "date": "2026-10-20",
-      "notes": "• Film/dizi duraklatılmışken Geri tuşu artık oynatıcıdan çıkıyor (kontroller açık kalıp çıkış engellenmiyordu)\n• Film/dizide Yukarı/Aşağı bölüm değiştirmiyor; bölüm geçişi alt çubuktaki ◀◀ ▶▶ düğmelerinde\n• TV'de oynatıcının üst satırındaki ulaşılamayan ikonlar kaldırıldı; menü/rehber alt çubukta ve kumanda tuşlarında (uzun OK = menü)\n• Ayarlar > İçerik Ayarları > \"Geçmişi temizle\": son izlenen kanallar ve film/dizi kaldığın yerler silinir (telefon + TV)\n• Radyo kanalları: kapak görseli video sayılıp geçişi bekletmiyor (TV'de kanal değişimi daha hızlı)\n• Ses parçası değiştirince altyazı seçimi değişmiyor\n• Kumanda: kanal panelinde ilk Sol yalnız kanal listesini açıyor, ikinci Sol grupları getiriyor; gruplarda Sol listenin başına (öbür listeler) gidiyor, baştayken kapatıyor\n• TV'de kanal satırlarında 5 haneli numara kalktı, kanal ve grup adları aynı boyda (14) — uzun adlar sığıyor; panel daha şeffaf ve geniş\n• Oynatıcıda OK → Aşağı: Rehber + son izlenen 6 kanal (Filmler/Diziler/Ayarlar kısayolları yerine); Yeşil tuş bir önceki kanal\n• Canlı yayın tamponuna 1 sn seçeneği eklendi\n• Ayarlar > Oynatıcı > \"Taraklanma giderme (deinterlace)\" (TV): 50i kanallarda tarak izi için; kopyalı/yazılım çözücüde çalışır, ExoPlayer motoru donanımda kendisi giderir\n• Hesap ve Cihazlar'da cihaz anahtarı da gösteriliyor (kopyalanabilir)\n• Film/dizi: kategori paneli geniş ve yazı küçük, başlık kesilmiyor; Canlı TV'de arama kutusu dar\n• Mavi düğmelerde (İzle, QR ile bağla, Güncelle…) odak artık belli: açık halka + TV'de hafif büyüme"
-    },
-    {
-      "name": "1.3.14",
-      "build": 19,
-      "date": "2026-10-19",
-      "notes": "• Kumanda altyapısı yenilendi (TiviMate düzeni): her ekran için tuş → eylem tablosu; kısa ve uzun basış ayrı; farklı kumandaların OK/Geri/P± kodları tek tuşa iniyor\n• Ayarlar > Kumanda: Canlı yayın, Kontroller, Kanal listesi, Rehber ve Menü için her tuşa (kısa/uzun) eylem atanabiliyor; \"Varsayılanlara dön\"\n• Oynatıcıda uzun OK menüyü açıyor; Menü/Bilgi/Rehber tuşları, Kırmızı = favori, Yeşil = önceki kanal, Sarı = rehber, Mavi = gruplar\n• Kanal listesi ve gruplar indeks tabanlı: odak binlerce kanalda kaybolmuyor; grup imleci gezince kanallar anında değişiyor; P+/P− sayfa atlar; uzun OK kanal menüsü\n• Hızlı zaplama: art arda Yukarı/Aşağı'da yalnız son kanal açılıyor (sağlayıcı bağlantı limiti ve çözücü yorulmuyor)\n• Ana sayfada Geri: \"Çıkmak için tekrar Geri'ye basın\" — yanlışlıkla çıkış yok\n• Dizi ekranında sezona gelmek bölümleri anında getiriyor; Aşağı o sezonda kalınan bölüme, ilk bölümden Yukarı seçili sezona dönüyor\n• Numara ile kanal: 1,5 sn bekleyince ya da OK ile açılır"
-    },
-    {
-      "name": "1.3.13",
-      "build": 18,
-      "date": "2026-10-19",
-      "notes": "• Kumanda: kanal paneli (Sol) açılınca odak oynayan kanalda; kanal sütununda Sağ paneli kapatmıyor, Sol gruplara geçiyor, gruplarda Sol kapatıyor; odak panelin dışına kaçmıyor\n• Kanal değiştirince (Yukarı/Aşağı, CH±) alt bar çıkmıyor; kanal adı kısa rozetle gösteriliyor. Kontroller yalnız OK ile açılıyor\n• Kontroller gizliyken görünmeyen düğmeler odak almıyor (OK'a basınca Ayarlar açılıyordu)\n• Ses/altyazı/hız/en-boy menüsü telefon ve Windows'ta da aynı (TiviMate düzeni); seçince menü açık kalıyor, işaret yeni seçime geçiyor; Sol bir üst kademe, Sağ açar\n• Spor > Puan durumu: averaj gibi uzun değerler kırpılmıyor (+16, +1 görünüyordu) — telefon, TV, Windows"
-    },
-    {
-      "name": "1.3.12",
-      "build": 17,
-      "date": "2026-10-18",
-      "notes": "• Oynatıcıda ses/altyazı menüsü TiviMate gibi: Ses › Altyazı › Oynatma hızı › En-boy oranı ›; açılınca odak menüde, parçalar numaralı (Ses 1 · tur)\n• Alt çubukta \"Ses ve altyazı\" düğmesi: ikinci sese tek adımda geç\n• Kumandada Yukarı artık bir sonraki kanal, Aşağı bir önceki (CH+/CH- gibi)\n• Oynatıcıda OK'tan sonra Aşağı: Rehber, Filmler, Diziler, Ayarlar kısayolları\n• Ayarlar > Oynatıcı > Video çözücü: Donanım (doğrudan) / Donanım (kopyalı) / Yazılım — bozuk ya da takılan görüntüde değiştir\n• Yayın bilgisinde çözücü (HW/SW) görünüyor; 4K sinemaskop içerik artık \"4K\" olarak etiketleniyor\n• TV'de mpv'ye daha az soru soruluyor; 4K film daha hızlı açılıyor\n• \"Liste güncellendi\" bildirimi Ayarlar > İçerik Ayarları'ndan kapatılabiliyor\n• Windows'ta TV modu denerken Esc = Geri\n• Ayarlar'da kumandayla açılan grubun içine giriliyor (Hesap Yönetimi, Liste ekle, listedeki Yenile/Sil); Profil kartı ve liste satırı yerine içindeki düğmeler odaklanıyor"
-    },
-    {
-      "name": "1.3.11",
-      "build": 16,
-      "date": "2026-10-18",
-      "notes": "• Android TV: menü artık solda dikey (telefon yatayındaki gibi); ekran yüksekliği içeriğe kaldı\n• Oynatıcıda Sol tuşu: TiviMate gibi yan panel — solda bütün listeler ve gruplar, sağda kanallar; yayından çıkmadan liste/grup değiştir\n• Film ve dizilerde satırda 6 küçük afiş, iki tam satır; satır değişince ızgara sayfa sayfa kayar, odak çerçevesi yalnız afişte\n• Film/dizi sayfasında İzle ve bölümler üstte; Canlı TV yazıları bir tık küçüldü\n• TV ana sayfası yeniden düzenlendi: favori kanallar üstte, bilgi kanalı küçük ve yanında bugünün maçları\n• Liste ekle: TV'de QR/MAC kartı ile giriş yan yana; Enter bir sonraki alana geçer; şifre açık görünür; ad verilmediyse sorar (artık sunucu adı liste adı olmuyor)\n• Güncelleme penceresi TV'de ekrana sığıyor, notlar kumandayla kayıyor\n• TV'de kanal açılışında 2 sn tampon: ilk saniyelerdeki takılma azalır"
-    },
-    {
-      "name": "1.3.10",
-      "build": 15,
-      "date": "2026-10-18",
-      "notes": "• Android TV: canlı yayın ve filmler akıcı (donanım çözücü görüntüyü doğrudan çiziyor, 4K dahil); gerekirse Ayarlar > Oynatıcı'dan kapatılır\n• TV kutusunda bellek kullanımı azaldı (uygulamanın kendiliğinden kapanmasına karşı)\n• Kumanda: oynatıcıda sağ üstteki ses/altyazı düğmelerine Yukarı ile ulaşılıyor; Sol tuşu kanal listesini açıyor\n• Canlı TV'de OK doğrudan tam ekran; üzerinde durduğun kanalın programı sağ panelde\n• Filmler ve Diziler'de satırda 5 afiş; film/dizi sayfasında İzle düğmesi ve bölümler en üstte\n• Hesap Yönetimi ve Kategori yönetimi kumandayla kullanılabiliyor (▲ ▼ ile sıralama)\n• Menüler TV'de ortada pencere olarak açılıyor; bilgi kanalı görseli küçüldü\n• Harici oynatıcı (VLC) TV'de seçim penceresi olmadan doğrudan açılıyor"
-    },
-    {
-      "name": "1.3.9",
-      "build": 14,
-      "date": "2026-10-18",
-      "notes": "• Kanal grupları yine soldan kaydırınca solda açılıyor\n• Liste eklerken alan adı artık \"Kısa kod ya da sunucu adresi (DNS)\": bayinin verdiği kodu buraya yaz\n• Ayarlar > Hakkında > Sürüm geçmişi: hangi sürümde neler geldiğini gör\n• Yeni sürüm çıkınca bildirim geliyor, ana ekranda \"Güncelle\" kartı çıkıyor\n• Güncelleme her açılışta ve uygulamaya dönünce kontrol ediliyor\n• 32 bit Android TV kutularına da kuruluyor\n• Bayin liste bitiş tarihini görüp tek tıkla hatırlatma gönderebiliyor"
-    },
-    {
-      "name": "1.3.8",
-      "build": 13,
-      "date": "2026-10-18",
-      "notes": "• Liste ekle ekranında QR, MAC, cihaz anahtarı ve site en üstte; ekranın fotoğrafını bayine gönderebilirsin\n• Gönderilen liste 10 saniyede bir kendiliğinden kontrol ediliyor\n• Bayinin kurduğu liste ve eşleştirme, uygulama açıksa anında geliyor\n• Canlı TV, Filmler ve Diziler'de son açtığın gruplar üstte yuvarlak kısayol (Netflix, Disney…)\n• Yapıştır düğmesi: M3U linki, sunucu adresi ya da kod tek dokunuşla\n• Android TV kutuları destekleniyor: kumandayla gezinme, üst menü (Ayarlar > Oynatıcı > Arayüz)\n• Spor ekranında daha çok maç görünüyor"
-    },
-    {
-      "name": "1.3.7",
-      "build": 12,
-      "date": "2026-10-17",
-      "notes": "• Arama çok hızlandı, donma yok: yazdıkça sonuç geliyor\n• Kelimenin içinde geçenler ve Türkçe karaktersiz yazım da bulunuyor (askin → Aşkın)\n• Film ve dizi adları afişin altında, kolay okunuyor\n• Tümü'nde de her film ve dizinin hangi grupta olduğu yazıyor\n• Gruplar alttan açılıyor: sağ alttaki düğme, ☰ ya da sağa kaydır; tek elle rahat kullanım\n• Canlı TV, Filmler ve Diziler aynı düzende\n• Geri sarma, hata veren kanalı yeniden açma ve numarayla kanal geçişi düzeltildi"
-    },
-    {
-      "name": "1.3.6",
-      "build": 11,
-      "date": "2026-10-17",
-      "notes": "• Bayi bildirimleri artık telefona anında düşüyor (15-30 dk beklemek yok)\n• Bildirime dokununca liste yenilenip açılıyor\n• Aynı bildirim iki kez gelmiyor"
-    },
-    {
-      "name": "1.3.5",
-      "build": 10,
-      "date": "2026-10-17",
-      "notes": "• Giriş ekranında QR kod, MAC adresi ve cihaz anahtarı: QR'ı okut, siteden listeni kur, uygulamaya kendiliğinden gelsin\n• Bayi müşterinin cihazlarını MAC ile eşleştirebiliyor (senkron)\n• Bayi koduyla eklenen listeler de cihazlar arasında eşleniyor\n• Açılış ekranında logo düzgün\n• Ayarlar'da Listeler & Hesaplar kapalı geliyor"
-    },
-    {
-      "name": "1.3.4",
-      "build": 9,
-      "date": "2026-10-17",
-      "notes": "• Bayi bildirimleri artık iki türlü: uygulama içi (ana ekranda pencere) ve telefon bildirimi (uygulama kapalıyken de)\n• Arama yazma bitince başlıyor; takılma yok\n• Abonelik bitişi uyarısı (7 gün kala ve son gün)"
-    },
-    {
-      "name": "1.3.3",
-      "build": 8,
-      "date": "2026-10-17",
-      "notes": "• Arama artık yazma bitince başlıyor (klavyedeki Ara tuşuyla hemen); takılma yok\n• Abonelik bitişi uyarısı: 7 gün kala ve son gün telefon bildirimi, son haftada açılışta uyarı\n• Uyarıdan bayine tek dokunuşla ulaşma (WhatsApp / Telegram / site)"
-    },
-    {
-      "name": "1.3.2",
-      "build": 7,
-      "date": "2026-10-17",
-      "notes": "• Hatırlatıcı bildirimi uygulama her açıldığında tekrar gelmiyor\n• Ayarlar'ın en altında: Bayilik Sistemi Bildirimleri (bayi iletişim bilgileri ve son 5 bildirim)\n• Bayinin Telegram / WhatsApp / sitesine tek dokunuşla ulaşma\n• Kodla liste eklenince cihaz bayi panelinde hemen görünüyor"
-    },
-    {
-      "name": "1.3.0",
-      "build": 5,
-      "date": "2026-10-17",
-      "notes": "• Hatırlatıcı: maç ve programlar başlamadan 5 dk önce bildirim (programda her hafta seçeneği)\n• Takım takibi: takip ettiğin takımın maçları kendiliğinden hatırlatılır\n• Bayi sistemi: MAC adresiyle liste kurulumu, bayi bildirimleri, ana ekranda bilgi kanalı\n• Kodla eklenen listelerde sunucu adresi gizli\n• Son eklenen film/dizilerde kategori adı\n• Güncelleme kontrolü artık anında"
-    },
-    {
-      "name": "1.2.0",
-      "build": 4,
-      "date": "2026-10-16",
-      "notes": "• Arama çok daha hızlı; tüm listelerde arama\n• Profiller artık cihazlar arasında eşleniyor\n• Film/Dizi: Son izlenenler klasörü\n• Ekran boyutu: Esnet\n• Kaydırarak kanal değişiminde liste açılmıyor\n• Sadece Wi-Fi'de güncelleme seçeneği\n• Xtream eklerken adres yerine kod (ör. 1111)\n• Yatay ekranda Spor ve menü düzeltmeleri"
-    },
-    {
-      "name": "1.1.1",
-      "build": 3,
-      "date": "2026-10-15",
-      "notes": "• Uygulama artık yeni Ares sunucusuna bağlanıyor (eski bilgisayar adresi otomatik değişir)\n• Profiller, Spor sekmesi ve puan durumları\n• Uygulama içi güncelleme"
-    },
-    {
-      "name": "1.1.0",
-      "build": 2,
-      "date": "2026-10-15",
-      "notes": "• Profiller: herkese ayrı favori, buffer, altyazı ve buket ayarı; çocuk profili ve PIN\n• Spor sekmesi: futbol, basketbol, F1, tenis; puan durumları ve gerçek yayın kanalları\n• Yeni logo\n• Uygulama içi güncelleme"
-    }
-  ]
+    "history": [
+        {
+            "name": "1.3.30",
+            "build": 55,
+            "date": "2026-12-19",
+            "notes": "• Yeni sunucu adresi (api.rsplayer.app): daha hızlı ve kesintisiz bağlantı\n• Hesap senkronu anlık: bir cihazda eklenen favori diğerlerine hemen gelir\n• Daha az internet ve pil kullanımı: arka planda gereksiz sorgu yok\n• Liste ekle: rsplayer.app/giris QR'ı ve adresi, telefonda Tarayıcıda aç\n• Kurulum ekranında Yükledim, yenile düğmesi\n• Kalite rozeti ve teknik bilgi her bilgi bandında (Görünüm ayarına göre)\n• Güncelleme indirmesi GitHub'a ulaşılamazsa kendi sunucumuzdan"
+        },
+        {
+            "name": "1.3.29",
+            "build": 53,
+            "date": "2026-12-12",
+            "notes": "• TV canlı yayın: OK ile sade bilgi bandı (kanal, şimdi / sonra, saat)\n• Bilgi bandında Yukarı: ayrıntılı bant (kalite, bitrate ve zaman çubuğu)\n• Bilgi bandında Aşağı: menü ve son izlenen kanallar\n• Geri sarma zaman çubuğundan: Sol / Sağ ile sar, basılı tutunca hızlanır, OK ile duraklat\n• Kalite rozeti ve teknik değerler Görünüm ayarlarına göre gösterilir"
+        },
+        {
+            "name": "1.3.28",
+            "build": 50,
+            "date": "2026-12-12",
+            "notes": "• Ayarlar: Hakkında'da MAC adresi, cihaz anahtarı ve Telegram kanalı en üstte\n• Hesap ve Cihazlar: eşleştirme QR kodu doğrudan görünüyor\n• Listeler & Hesaplar'da MAC adresi ve cihaz anahtarı (ilk kurulum için)\n• Altyazı boyutu ve konumu tek satır; ayar ayrı pencerede\n• Yeni temalar: Mor, Petrol, Kehribar\n• Görünüm: FHD / 4K rozetini ve çözünürlük, FPS, bitrate değerlerini gizleme seçenekleri\n• 2560×1440 yayınlar artık QHD olarak görünüyor\n• Görüntü gelince yükleniyor simgesi hemen kalkıyor, kısa takılmalarda yanıp sönmüyor"
+        },
+        {
+            "name": "1.3.27",
+            "build": 48,
+            "date": "2026-12-12",
+            "notes": "• TV: sade kanal bilgi bandı (teknik bilgiler menüde \"Yayın bilgisi\"nde), iki sütunlu Ayarlar, sol menüde \"Listeyi yenile\"\n• Daha hızlı kanal geçişi\n• Rehber: birden çok rehber kaynağı, rehberi kanala elle eşleştirme, saat kaydırma, rehber güncelleme durumu Ayarlar'da\n• Film / Dizi: büyük görselli üst alan, tüm listelerde arama, \"Liste halinde\" görünüm, sezonlarda bölüm sayısı\n• M3U listelerinde geriden izleme, kanal numarası ve kanala özel User-Agent\n• Yeni ayarlar: kontrollerin gizlenme süresi, zaplama gecikmesi, açılışta son kanal, arayüz şeffaflığı, arama geçmişi\n• Odak, klavye, PiP ve donma düzeltmeleri"
+        },
+        {
+            "name": "1.3.25",
+            "build": 30,
+            "date": "2026-11-08",
+            "notes": "• Donma düzeltildi: liste ya da rehber arka planda güncellenirken kanal açınca görüntünün donması (ses sürerken) ve uygulamanın yanıt vermemesi giderildi\n• Menüdeki takılmalar azaltıldı (arka planda liste güncellenirken)\n• Kanal geçişinde her kanal yeni çözücüyle açılıyor (RAW kanallarda geçişte görüntü bozulmasına karşı)\n• Yeni: renk teması seçimi (Ayarlar > Görünüm > Tema): Antrasit, Gece, Lacivert, Zümrüt, Bordo\n• Kapanma kayıtları: uygulama güncellemesi artık \"beklenmedik kapandı\" diye yazılmıyor"
+        },
+        {
+            "name": "1.3.24",
+            "build": 29,
+            "date": "2026-11-02",
+            "notes": "• TV: sol menü gizlendi; Geri tuşuyla ya da en solda Sol ile açılıyor, içerik tüm ekranı kullanıyor\n• TV: buket ve kanal listeleri genişledi, uzun adlar odaktayken kayarak okunuyor\n• TV oynatıcı: kanal adı, çözünürlük, FPS ve bitrate alttaki bilgi alanında; kanal değişince de orada görünüyor\n• TV: kanal geçişinde siyahtan sonra eski kanalın görüntüsünün gelmesi için düzeltme\n• TV: oynatıcı bilgi alanı ve kanal paneli daha az şeffaf; film ve dizide Rehber kalktı\n• TV: İzle / Tam ekran düğmesinden Sol, kanal az olsa da kanal listesine gidiyor\n• Yeni renkler: antrasit siyah ve kırık beyaz\n• Liste silme düzeltildi: TV'de Sil'e kumandayla ulaşılıyor, liste güncellenirken de siliniyor\n• Yeni: Tüm listeleri güncelle düğmesi (Hesap Yönetimi ve Ayarlar > Listeler)"
+        },
+        {
+            "name": "1.3.23",
+            "build": 28,
+            "date": "2026-11-01",
+            "notes": "• TV: odaktaki kartların köşeleri düzeldi, halka tam görünüyor, altında kare köşe kalmıyor\n• TV: ana ekran şeritlerinde kenarda yarım kart kalmıyor, kaydırınca hep tam kartlar görünüyor\n• TV: buket listesine geçerken odak aynı hizadaki bukete uğramadan doğrudan seçili bukete gidiyor\n• TV: Canlı TV'de İzle / Tam ekran / Favori düğmelerinden Sol, aynı hizadaki kanala değil seçili kanala gidiyor"
+        },
+        {
+            "name": "1.3.22",
+            "build": 27,
+            "date": "2026-11-01",
+            "notes": "• TV: Canlı TV, film ve dizide buketin üzerinde gezinirken sağda o buket hemen açılıyor; OK ya da Sağ listenin ilk kanalına / ilk filmine iniyor\n• TV: kanal açıkken Geri artık ana menüye değil buket listesine dönüyor\n• TV sarma: film, dizi ve canlı yayında imleç basıldıkça toplu ilerliyor, basılı tutunca hızlanıyor; bırakınca tek seferde sarıyor (her basışta yayın yeniden açılmıyor)\n• TV: sarma bitene kadar zaman çubuğu kapanmıyor\n• TV: kanal değişince üstte kanal adı ve yayın bilgisi (çözünürlük, fps, bitrate) görünüyor\n• TV: oynatıcıda düğmelerden Aşağı, son açılan kanalların en baştakine gidiyor\n• TV çoklu ekran: Sol/Sağ ile ses o pencereye geçiyor. OK büyütür, uzun OK menü açar (kanal değiştir, büyüt, kapat). Kanal seçerken Aşağı listenin başına iniyor\n• TV: Ana ekran tuşuyla çıkınca ses arkada çalmıyor; canlı yayın durur, film duraklar, uygulamaya dönünce sürer"
+        },
+        {
+            "name": "1.3.21",
+            "build": 26,
+            "date": "2026-10-30",
+            "notes": "• TV: görüntü artık ekrana doğrudan çiziliyor (SurfaceView). 4K kanallardaki yeşil ekran / renkli şerit sorunu giderildi; HDR yayınlarda TV HDR'a geçiyor. Önizleme ve çoklu ekran eskisi gibi\n• Kanal değişince eski kanalın görüntüsü donuk kalmıyor: yeni kanalın ilk karesine kadar ekran siyah\n• mpv motoru seçiliyken 4K/RAW açarken uygulamanın donup kapanması (yanıt vermiyor) giderildi\n• Film/dizide kumanda: oynat düğmesinden Yukarı ile zaman çubuğuna geliniyor; Sol/Sağ 10 sn sarar, OK duraklatır (canlı yayında 30 sn)\n• Harici oynatıcı: Ayarlar'da hangi uygulamayla açılacağı yazıyor; yüklü oynatıcı yoksa söylüyor ve dahili oynatıcıyla sürüyor. Oynatıcı menüsüne \"Harici oynatıcıda aç\" eklendi\n• Ayarlar > Oynatıcı > Görüntü çıkışı (TV, ExoPlayer): Yüzey (HDR, önerilir) / Doku (eski yol)\n• Kapanma kayıtları: TV beklemeden sonra yeniden başlama artık \"çökme değil\" diye açıklanıyor"
+        },
+        {
+            "name": "1.3.20",
+            "build": 25,
+            "date": "2026-10-24",
+            "notes": "• TV Rehber: bir programa OK basınca odak alttaki düğmelere geçiyor; \"Baştan izle\" / \"Geriden izle\"ye kumandayla ulaşılıyor, Geri ile kapanıyor\n• Oynatıcıdaki Rehber: programın üzerine gelince \"Baştan izle\" / \"Geriden izle\" yazıyor\n• Canlı yayında geri sarma: arşivi olan kanallarda geri tuşu yayını arşivden o ana götürüyor; geriden izlerken ileri/geri sarma çalışıyor\n• 4K kanallarda \"kare kare\" akma için görüntü artık cihazın donanım çözücüsüyle çözülüyor\n• Yayın bilgisinde hangi çözücünün çalıştığı yazıyor (HW / SW)"
+        },
+        {
+            "name": "1.3.19",
+            "build": 24,
+            "date": "2026-10-23",
+            "notes": "• TV: oynatıcı baştan yazıldı (ExoPlayer, görüntü doğrudan ekrana). RAW / 4K kanallarda donma ve geç açılma için; artık motor değiştirmiyor, \"mpv ile açılacak\" yazıp takılma ve görüntünün donması giderildi\n• Kutunun çözemediği sesler (AC3, E-AC3, MP2, DTS) artık çalıyor\n• Kanal değişince eski kanalın görüntüsü yeni kanalın sesiyle kalmıyor\n• Bir kanalın sesi ya da görüntüsü cihazda çözülemezse ekranda kısa uyarı çıkıyor\n• Yayın bilgisinde gerçek kare hızı ve atlanan kare sayısı (takılma olursa fotoğrafını gönderin)\n• Ayarlar > Oynatıcı > Oynatma motoru: TV'de ExoPlayer önerilir, istenirse mpv; telefonda mpv varsayılan\n• Ayarlar > Hakkında > Açık kaynak lisansları"
+        },
+        {
+            "name": "1.3.18",
+            "build": 23,
+            "date": "2026-10-22",
+            "notes": "• Sol grup listesinde bütün oynatma listeleri: her liste ▾ ile açılıp kapanır, başka listenin grubuna girince uygulama Ayarlar'a gitmeden o listeye geçer (Canlı TV, Filmler, Diziler; telefonda grup çekmecesi)\n• TV: RAW / 4K / UHD kanallar ExoPlayer ile açılıyor (TiviMate gibi doğrudan ekrana çizer; geç açılma ve donma azalır), diğer kanallar mpv ile. Ayarlar > Oynatıcı > Oynatma motoru'ndan değiştirilebilir\n• RAW kanallardaki çizgi çizgi görüntü (taraklanma) kendiliğinden düzeltiliyor\n• TV: kumanda uyuyup uyanınca ya da HDMI/HDR değişince uygulamanın kapanıp yeniden açılması giderildi\n• Uygulama beklenmedik kapanırsa nedeni kaydediliyor: Ayarlar > Hakkında > Kapanma kayıtları (destek için fotoğrafını gönderin)\n• Oynatıcıda ses düğmesi yerine Menü düğmesi: ses, altyazı, hız, en-boy (uzun OK ile açılan menü)\n• TV: Liste ekle ekranında imleç QR kartındaki bağlantıya gitmiyor, doğrudan forma geçiyor"
+        },
+        {
+            "name": "1.3.17",
+            "build": 22,
+            "date": "2026-10-21",
+            "notes": "• Uygulama 1.3.15 sürümündeki haline geri döndü: 1.3.16 ile gelen değişiklikler sorun çıkardığı için kaldırıldı\n• Oynatma motoru yine mpv (1.3.15'teki gibi). ExoPlayer yalnız TV'de, Ayarlar > Oynatıcı > Oynatma motoru'ndan elle seçilir; telefonda her zaman mpv\n• Kanal listesi ve Liste ekle ekranı 1.3.15'teki gibi"
+        },
+        {
+            "name": "1.3.16",
+            "build": 21,
+            "date": "2026-10-20",
+            "notes": "• Oynatma motoru artık varsayılan olarak ExoPlayer (TV ve telefon): görüntü TiviMate gibi doğrudan ekrana çizilir, 4K/RAW yayınlarda donma azalır. ExoPlayer'ın açamadığı yayın kendiliğinden mpv ile açılır (kısa uyarı çıkar). Ayarlar > Oynatıcı > Oynatma motoru'ndan mpv'ye dönülebilir\n• Radyo kanalları: kapak görseli video sayılmıyor, ExoPlayer ile geçiş daha hızlı\n• Kanal listesinde kanal adı ile sol kenar arasındaki boşluk daraltıldı (TV ve telefon)\n• Liste ekle: ad verme penceresi kapanırken oluşan hata giderildi"
+        },
+        {
+            "name": "1.3.15",
+            "build": 20,
+            "date": "2026-10-20",
+            "notes": "• Film/dizi duraklatılmışken Geri tuşu artık oynatıcıdan çıkıyor (kontroller açık kalıp çıkış engellenmiyordu)\n• Film/dizide Yukarı/Aşağı bölüm değiştirmiyor; bölüm geçişi alt çubuktaki ◀◀ ▶▶ düğmelerinde\n• TV'de oynatıcının üst satırındaki ulaşılamayan ikonlar kaldırıldı; menü/rehber alt çubukta ve kumanda tuşlarında (uzun OK = menü)\n• Ayarlar > İçerik Ayarları > \"Geçmişi temizle\": son izlenen kanallar ve film/dizi kaldığın yerler silinir (telefon + TV)\n• Radyo kanalları: kapak görseli video sayılıp geçişi bekletmiyor (TV'de kanal değişimi daha hızlı)\n• Ses parçası değiştirince altyazı seçimi değişmiyor\n• Kumanda: kanal panelinde ilk Sol yalnız kanal listesini açıyor, ikinci Sol grupları getiriyor; gruplarda Sol listenin başına (öbür listeler) gidiyor, baştayken kapatıyor\n• TV'de kanal satırlarında 5 haneli numara kalktı, kanal ve grup adları aynı boyda (14) — uzun adlar sığıyor; panel daha şeffaf ve geniş\n• Oynatıcıda OK → Aşağı: Rehber + son izlenen 6 kanal (Filmler/Diziler/Ayarlar kısayolları yerine); Yeşil tuş bir önceki kanal\n• Canlı yayın tamponuna 1 sn seçeneği eklendi\n• Ayarlar > Oynatıcı > \"Taraklanma giderme (deinterlace)\" (TV): 50i kanallarda tarak izi için; kopyalı/yazılım çözücüde çalışır, ExoPlayer motoru donanımda kendisi giderir\n• Hesap ve Cihazlar'da cihaz anahtarı da gösteriliyor (kopyalanabilir)\n• Film/dizi: kategori paneli geniş ve yazı küçük, başlık kesilmiyor; Canlı TV'de arama kutusu dar\n• Mavi düğmelerde (İzle, QR ile bağla, Güncelle…) odak artık belli: açık halka + TV'de hafif büyüme"
+        },
+        {
+            "name": "1.3.14",
+            "build": 19,
+            "date": "2026-10-19",
+            "notes": "• Kumanda altyapısı yenilendi (TiviMate düzeni): her ekran için tuş → eylem tablosu; kısa ve uzun basış ayrı; farklı kumandaların OK/Geri/P± kodları tek tuşa iniyor\n• Ayarlar > Kumanda: Canlı yayın, Kontroller, Kanal listesi, Rehber ve Menü için her tuşa (kısa/uzun) eylem atanabiliyor; \"Varsayılanlara dön\"\n• Oynatıcıda uzun OK menüyü açıyor; Menü/Bilgi/Rehber tuşları, Kırmızı = favori, Yeşil = önceki kanal, Sarı = rehber, Mavi = gruplar\n• Kanal listesi ve gruplar indeks tabanlı: odak binlerce kanalda kaybolmuyor; grup imleci gezince kanallar anında değişiyor; P+/P− sayfa atlar; uzun OK kanal menüsü\n• Hızlı zaplama: art arda Yukarı/Aşağı'da yalnız son kanal açılıyor (sağlayıcı bağlantı limiti ve çözücü yorulmuyor)\n• Ana sayfada Geri: \"Çıkmak için tekrar Geri'ye basın\" — yanlışlıkla çıkış yok\n• Dizi ekranında sezona gelmek bölümleri anında getiriyor; Aşağı o sezonda kalınan bölüme, ilk bölümden Yukarı seçili sezona dönüyor\n• Numara ile kanal: 1,5 sn bekleyince ya da OK ile açılır"
+        },
+        {
+            "name": "1.3.13",
+            "build": 18,
+            "date": "2026-10-19",
+            "notes": "• Kumanda: kanal paneli (Sol) açılınca odak oynayan kanalda; kanal sütununda Sağ paneli kapatmıyor, Sol gruplara geçiyor, gruplarda Sol kapatıyor; odak panelin dışına kaçmıyor\n• Kanal değiştirince (Yukarı/Aşağı, CH±) alt bar çıkmıyor; kanal adı kısa rozetle gösteriliyor. Kontroller yalnız OK ile açılıyor\n• Kontroller gizliyken görünmeyen düğmeler odak almıyor (OK'a basınca Ayarlar açılıyordu)\n• Ses/altyazı/hız/en-boy menüsü telefon ve Windows'ta da aynı (TiviMate düzeni); seçince menü açık kalıyor, işaret yeni seçime geçiyor; Sol bir üst kademe, Sağ açar\n• Spor > Puan durumu: averaj gibi uzun değerler kırpılmıyor (+16, +1 görünüyordu) — telefon, TV, Windows"
+        },
+        {
+            "name": "1.3.12",
+            "build": 17,
+            "date": "2026-10-18",
+            "notes": "• Oynatıcıda ses/altyazı menüsü TiviMate gibi: Ses › Altyazı › Oynatma hızı › En-boy oranı ›; açılınca odak menüde, parçalar numaralı (Ses 1 · tur)\n• Alt çubukta \"Ses ve altyazı\" düğmesi: ikinci sese tek adımda geç\n• Kumandada Yukarı artık bir sonraki kanal, Aşağı bir önceki (CH+/CH- gibi)\n• Oynatıcıda OK'tan sonra Aşağı: Rehber, Filmler, Diziler, Ayarlar kısayolları\n• Ayarlar > Oynatıcı > Video çözücü: Donanım (doğrudan) / Donanım (kopyalı) / Yazılım — bozuk ya da takılan görüntüde değiştir\n• Yayın bilgisinde çözücü (HW/SW) görünüyor; 4K sinemaskop içerik artık \"4K\" olarak etiketleniyor\n• TV'de mpv'ye daha az soru soruluyor; 4K film daha hızlı açılıyor\n• \"Liste güncellendi\" bildirimi Ayarlar > İçerik Ayarları'ndan kapatılabiliyor\n• Windows'ta TV modu denerken Esc = Geri\n• Ayarlar'da kumandayla açılan grubun içine giriliyor (Hesap Yönetimi, Liste ekle, listedeki Yenile/Sil); Profil kartı ve liste satırı yerine içindeki düğmeler odaklanıyor"
+        },
+        {
+            "name": "1.3.11",
+            "build": 16,
+            "date": "2026-10-18",
+            "notes": "• Android TV: menü artık solda dikey (telefon yatayındaki gibi); ekran yüksekliği içeriğe kaldı\n• Oynatıcıda Sol tuşu: TiviMate gibi yan panel — solda bütün listeler ve gruplar, sağda kanallar; yayından çıkmadan liste/grup değiştir\n• Film ve dizilerde satırda 6 küçük afiş, iki tam satır; satır değişince ızgara sayfa sayfa kayar, odak çerçevesi yalnız afişte\n• Film/dizi sayfasında İzle ve bölümler üstte; Canlı TV yazıları bir tık küçüldü\n• TV ana sayfası yeniden düzenlendi: favori kanallar üstte, bilgi kanalı küçük ve yanında bugünün maçları\n• Liste ekle: TV'de QR/MAC kartı ile giriş yan yana; Enter bir sonraki alana geçer; şifre açık görünür; ad verilmediyse sorar (artık sunucu adı liste adı olmuyor)\n• Güncelleme penceresi TV'de ekrana sığıyor, notlar kumandayla kayıyor\n• TV'de kanal açılışında 2 sn tampon: ilk saniyelerdeki takılma azalır"
+        },
+        {
+            "name": "1.3.10",
+            "build": 15,
+            "date": "2026-10-18",
+            "notes": "• Android TV: canlı yayın ve filmler akıcı (donanım çözücü görüntüyü doğrudan çiziyor, 4K dahil); gerekirse Ayarlar > Oynatıcı'dan kapatılır\n• TV kutusunda bellek kullanımı azaldı (uygulamanın kendiliğinden kapanmasına karşı)\n• Kumanda: oynatıcıda sağ üstteki ses/altyazı düğmelerine Yukarı ile ulaşılıyor; Sol tuşu kanal listesini açıyor\n• Canlı TV'de OK doğrudan tam ekran; üzerinde durduğun kanalın programı sağ panelde\n• Filmler ve Diziler'de satırda 5 afiş; film/dizi sayfasında İzle düğmesi ve bölümler en üstte\n• Hesap Yönetimi ve Kategori yönetimi kumandayla kullanılabiliyor (▲ ▼ ile sıralama)\n• Menüler TV'de ortada pencere olarak açılıyor; bilgi kanalı görseli küçüldü\n• Harici oynatıcı (VLC) TV'de seçim penceresi olmadan doğrudan açılıyor"
+        },
+        {
+            "name": "1.3.9",
+            "build": 14,
+            "date": "2026-10-18",
+            "notes": "• Kanal grupları yine soldan kaydırınca solda açılıyor\n• Liste eklerken alan adı artık \"Kısa kod ya da sunucu adresi (DNS)\": bayinin verdiği kodu buraya yaz\n• Ayarlar > Hakkında > Sürüm geçmişi: hangi sürümde neler geldiğini gör\n• Yeni sürüm çıkınca bildirim geliyor, ana ekranda \"Güncelle\" kartı çıkıyor\n• Güncelleme her açılışta ve uygulamaya dönünce kontrol ediliyor\n• 32 bit Android TV kutularına da kuruluyor\n• Bayin liste bitiş tarihini görüp tek tıkla hatırlatma gönderebiliyor"
+        },
+        {
+            "name": "1.3.8",
+            "build": 13,
+            "date": "2026-10-18",
+            "notes": "• Liste ekle ekranında QR, MAC, cihaz anahtarı ve site en üstte; ekranın fotoğrafını bayine gönderebilirsin\n• Gönderilen liste 10 saniyede bir kendiliğinden kontrol ediliyor\n• Bayinin kurduğu liste ve eşleştirme, uygulama açıksa anında geliyor\n• Canlı TV, Filmler ve Diziler'de son açtığın gruplar üstte yuvarlak kısayol (Netflix, Disney…)\n• Yapıştır düğmesi: M3U linki, sunucu adresi ya da kod tek dokunuşla\n• Android TV kutuları destekleniyor: kumandayla gezinme, üst menü (Ayarlar > Oynatıcı > Arayüz)\n• Spor ekranında daha çok maç görünüyor"
+        },
+        {
+            "name": "1.3.7",
+            "build": 12,
+            "date": "2026-10-17",
+            "notes": "• Arama çok hızlandı, donma yok: yazdıkça sonuç geliyor\n• Kelimenin içinde geçenler ve Türkçe karaktersiz yazım da bulunuyor (askin → Aşkın)\n• Film ve dizi adları afişin altında, kolay okunuyor\n• Tümü'nde de her film ve dizinin hangi grupta olduğu yazıyor\n• Gruplar alttan açılıyor: sağ alttaki düğme, ☰ ya da sağa kaydır; tek elle rahat kullanım\n• Canlı TV, Filmler ve Diziler aynı düzende\n• Geri sarma, hata veren kanalı yeniden açma ve numarayla kanal geçişi düzeltildi"
+        },
+        {
+            "name": "1.3.6",
+            "build": 11,
+            "date": "2026-10-17",
+            "notes": "• Bayi bildirimleri artık telefona anında düşüyor (15-30 dk beklemek yok)\n• Bildirime dokununca liste yenilenip açılıyor\n• Aynı bildirim iki kez gelmiyor"
+        },
+        {
+            "name": "1.3.5",
+            "build": 10,
+            "date": "2026-10-17",
+            "notes": "• Giriş ekranında QR kod, MAC adresi ve cihaz anahtarı: QR'ı okut, siteden listeni kur, uygulamaya kendiliğinden gelsin\n• Bayi müşterinin cihazlarını MAC ile eşleştirebiliyor (senkron)\n• Bayi koduyla eklenen listeler de cihazlar arasında eşleniyor\n• Açılış ekranında logo düzgün\n• Ayarlar'da Listeler & Hesaplar kapalı geliyor"
+        },
+        {
+            "name": "1.3.4",
+            "build": 9,
+            "date": "2026-10-17",
+            "notes": "• Bayi bildirimleri artık iki türlü: uygulama içi (ana ekranda pencere) ve telefon bildirimi (uygulama kapalıyken de)\n• Arama yazma bitince başlıyor; takılma yok\n• Abonelik bitişi uyarısı (7 gün kala ve son gün)"
+        },
+        {
+            "name": "1.3.3",
+            "build": 8,
+            "date": "2026-10-17",
+            "notes": "• Arama artık yazma bitince başlıyor (klavyedeki Ara tuşuyla hemen); takılma yok\n• Abonelik bitişi uyarısı: 7 gün kala ve son gün telefon bildirimi, son haftada açılışta uyarı\n• Uyarıdan bayine tek dokunuşla ulaşma (WhatsApp / Telegram / site)"
+        },
+        {
+            "name": "1.3.2",
+            "build": 7,
+            "date": "2026-10-17",
+            "notes": "• Hatırlatıcı bildirimi uygulama her açıldığında tekrar gelmiyor\n• Ayarlar'ın en altında: Bayilik Sistemi Bildirimleri (bayi iletişim bilgileri ve son 5 bildirim)\n• Bayinin Telegram / WhatsApp / sitesine tek dokunuşla ulaşma\n• Kodla liste eklenince cihaz bayi panelinde hemen görünüyor"
+        },
+        {
+            "name": "1.3.0",
+            "build": 5,
+            "date": "2026-10-17",
+            "notes": "• Hatırlatıcı: maç ve programlar başlamadan 5 dk önce bildirim (programda her hafta seçeneği)\n• Takım takibi: takip ettiğin takımın maçları kendiliğinden hatırlatılır\n• Bayi sistemi: MAC adresiyle liste kurulumu, bayi bildirimleri, ana ekranda bilgi kanalı\n• Kodla eklenen listelerde sunucu adresi gizli\n• Son eklenen film/dizilerde kategori adı\n• Güncelleme kontrolü artık anında"
+        },
+        {
+            "name": "1.2.0",
+            "build": 4,
+            "date": "2026-10-16",
+            "notes": "• Arama çok daha hızlı; tüm listelerde arama\n• Profiller artık cihazlar arasında eşleniyor\n• Film/Dizi: Son izlenenler klasörü\n• Ekran boyutu: Esnet\n• Kaydırarak kanal değişiminde liste açılmıyor\n• Sadece Wi-Fi'de güncelleme seçeneği\n• Xtream eklerken adres yerine kod (ör. 1111)\n• Yatay ekranda Spor ve menü düzeltmeleri"
+        },
+        {
+            "name": "1.1.1",
+            "build": 3,
+            "date": "2026-10-15",
+            "notes": "• Uygulama artık yeni Ares sunucusuna bağlanıyor (eski bilgisayar adresi otomatik değişir)\n• Profiller, Spor sekmesi ve puan durumları\n• Uygulama içi güncelleme"
+        },
+        {
+            "name": "1.1.0",
+            "build": 2,
+            "date": "2026-10-15",
+            "notes": "• Profiller: herkese ayrı favori, buffer, altyazı ve buket ayarı; çocuk profili ve PIN\n• Spor sekmesi: futbol, basketbol, F1, tenis; puan durumları ve gerçek yayın kanalları\n• Yeni logo\n• Uygulama içi güncelleme"
+        }
+    ]
 }

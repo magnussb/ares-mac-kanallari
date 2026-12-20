@@ -1,6 +1,6 @@
-# Rapor 2026-12-20 06:07 UTC
+# Rapor 2026-12-20 12:01 UTC
 
-ESPN maç: 128 · EPG program: 569 · eşleşen maç: 38
+ESPN maç: 128 · EPG program: 570 · eşleşen maç: 38
 
 ## Çekim
 ```
@@ -24,37 +24,26 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 207 program
 ```
 
 ## Kanal başına program
-- S SPORT: 34
-- S SPORT 2: 31
-- SPORTS TV: 42
+- S SPORT: 30
+- S SPORT 2: 27
+- SPORTS TV: 49
 - TRT 1: 41
-- TRT SPOR: 38
-- TRT SPOR YILDIZ: 76
+- TRT SPOR: 34
+- TRT SPOR YILDIZ: 71
 - TV8: 40
-- TV8,5: 43
+- TV8,5: 42
 - beIN SPORTS 1: 55
 - beIN SPORTS 2: 51
 - beIN SPORTS 3: 46
 - beIN SPORTS 4: 55
-- tabii spor: 17
+- tabii spor: 29
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 20.12 07:00 beIN SPORTS 2: F. Karagümrük - Bodrum FK
-- 20.12 07:03 beIN SPORTS 3: Liverpool - Tottenham
-- 20.12 07:45 beIN SPORTS 4: Nice - Toulouse
-- 20.12 08:45 beIN SPORTS 2: Batman P. - Antalyaspor
-- 20.12 08:46 beIN SPORTS 3: Brentford - Newcastle
-- 20.12 09:30 beIN SPORTS 4: US Oberlauterbach - Strasbourg
-- 20.12 09:55 tabii spor: Borussia Dortmund - Inter
-- 20.12 10:31 beIN SPORTS 2: E. Erokspor - Bandırmaspor
-- 20.12 10:31 beIN SPORTS 3: Man City - Hull City
-- 20.12 11:15 beIN SPORTS 4: Stade Bordelais - Lorient
-- 20.12 12:00 tabii spor: Psv Eindhoven - Atletico Madrid
 - 20.12 12:17 beIN SPORTS 3: Bournemouth - Coventry
-- 20.12 13:00 TRT SPOR YILDIZ: Beşiktaş - Vakıfbank
 - 20.12 13:00 beIN SPORTS 4: Lannion - Le Mans
 - 20.12 13:30 TRT SPOR: İstanbulspor - Sivasspor
 - 20.12 13:30 beIN SPORTS 2: İstanbulspor - Sivasspor
+- 20.12 14:00 beIN SPORTS 3: Liverpool - Tottenham
 - 20.12 14:05 tabii spor: Stuttgart - Lille
 - 20.12 15:00 beIN SPORTS 4: Saint-Pierre Milizac - PSG
 - 20.12 16:00 TRT SPOR: A.H. Iğdır - Van Spor
@@ -70,8 +59,13 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 207 program
 - 21.12 01:35 TRT SPOR YILDIZ: İstanbul G. - Nilüfer B.
 - 21.12 02:00 S SPORT 2: Atalanta - Napoli
 - 21.12 05:00 S SPORT 2: Moto 3 - Moto GP
+- 21.12 09:15 TRT SPOR YILDIZ: Beşiktaş - Vakıfbank
+- 21.12 09:55 tabii spor: Kızılyıldız - Trabzonspor
 - 21.12 17:00 TRT SPOR: Mardin 1969 Spor - Pendikspor
+- 21.12 18:10 tabii spor: Villareal - Sabah
 - 21.12 20:00 TRT SPOR: Manisa - SMS Grup Sarıyer
+- 21.12 20:15 tabii spor: Barcelona - Manchester City
+- 21.12 21:55 tabii spor: S. Bratislava - Shakhtar Donetsk
 
 ## ESPN maçları (önümüzdeki 48 saat)
 - 20.12 13:30 Genclerbirligi - Çorum FK → beIN SPORTS 1

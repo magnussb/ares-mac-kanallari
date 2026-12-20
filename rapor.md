@@ -1,6 +1,6 @@
-# Rapor 2026-12-20 12:01 UTC
+# Rapor 2026-12-20 17:13 UTC
 
-ESPN maç: 128 · EPG program: 570 · eşleşen maç: 38
+ESPN maç: 128 · EPG program: 535 · eşleşen maç: 38
 
 ## Çekim
 ```
@@ -16,45 +16,36 @@ ch_dsmart deneme 3: 0/2 kanal, 0 program
 [info]     ERR: Request failed with status code 403
 [info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 22, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 368 program
+ch_tvplus deneme 1: 9/9 kanal, 341 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
-beIN: 4 kanal, 16 sayfa ok, 0 hata, 207 program
+beIN: 4 kanal, 15 sayfa ok, 1 hata, 199 program
 ```
 
 ## Kanal başına program
-- S SPORT: 30
-- S SPORT 2: 27
-- SPORTS TV: 49
+- S SPORT: 27
+- S SPORT 2: 23
+- SPORTS TV: 48
 - TRT 1: 41
-- TRT SPOR: 34
-- TRT SPOR YILDIZ: 71
-- TV8: 40
+- TRT SPOR: 30
+- TRT SPOR YILDIZ: 60
+- TV8: 41
 - TV8,5: 42
 - beIN SPORTS 1: 55
-- beIN SPORTS 2: 51
-- beIN SPORTS 3: 46
+- beIN SPORTS 2: 42
+- beIN SPORTS 3: 47
 - beIN SPORTS 4: 55
-- tabii spor: 29
+- tabii spor: 24
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 20.12 12:17 beIN SPORTS 3: Bournemouth - Coventry
-- 20.12 13:00 beIN SPORTS 4: Lannion - Le Mans
-- 20.12 13:30 TRT SPOR: İstanbulspor - Sivasspor
-- 20.12 13:30 beIN SPORTS 2: İstanbulspor - Sivasspor
-- 20.12 14:00 beIN SPORTS 3: Liverpool - Tottenham
-- 20.12 14:05 tabii spor: Stuttgart - Lille
-- 20.12 15:00 beIN SPORTS 4: Saint-Pierre Milizac - PSG
-- 20.12 16:00 TRT SPOR: A.H. Iğdır - Van Spor
-- 20.12 16:00 beIN SPORTS 2: Igdır FK - Vanspor FK
-- 20.12 16:15 tabii spor: Lens - Bodo Glimt
-- 20.12 18:20 tabii spor: Lask - Fenerbahçe
 - 20.12 18:55 TRT SPOR YILDIZ: Galatasaray - THY
 - 20.12 19:00 TRT SPOR: Muğlaspor - Keçiörengücü
-- 20.12 19:00 beIN SPORTS 2: Muğlaspor - A. Keçiörengücü
+- 20.12 19:01 beIN SPORTS 2: Muğlaspor - A. Keçiörengücü
 - 20.12 19:30 beIN SPORTS 4: Riviera FC - Monaco
 - 20.12 20:30 tabii spor: AEK - Galatasaray
+- 20.12 21:02 beIN SPORTS 2: İstanbulspor - Sivasspor
+- 20.12 22:46 beIN SPORTS 2: Igdır FK - Vanspor FK
 - 20.12 23:00 beIN SPORTS 4: Lens - US Reipertswiller
 - 21.12 01:35 TRT SPOR YILDIZ: İstanbul G. - Nilüfer B.
 - 21.12 02:00 S SPORT 2: Atalanta - Napoli
@@ -68,21 +59,12 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 207 program
 - 21.12 21:55 tabii spor: S. Bratislava - Shakhtar Donetsk
 
 ## ESPN maçları (önümüzdeki 48 saat)
-- 20.12 13:30 Genclerbirligi - Çorum FK → beIN SPORTS 1
-- 20.12 16:00 Samsunspor - Gaziantep FK → beIN SPORTS 1
 - 20.12 19:00 Besiktas - Caykur Rizespor → beIN SPORTS 1, beIN SPORTS 2
-- 20.12 17:00 Brighton & Hove Albion - Ipswich Town → beIN SPORTS 3
-- 20.12 17:00 Nottingham Forest - Everton → beIN SPORTS 4
-- 20.12 17:00 Sunderland - Crystal Palace → —
 - 20.12 19:30 Arsenal - Manchester United → beIN SPORTS 3
-- 20.12 16:00 Rayo Vallecano - Málaga → S SPORT
 - 20.12 18:15 Celta Vigo - Atlético Madrid → S SPORT
 - 20.12 20:30 Alavés - Elche → —
 - 20.12 20:30 Getafe - Levante → S SPORT
 - 20.12 23:00 Deportivo - Real Madrid → S SPORT
-- 20.12 14:30 Fiorentina - Bologna → S SPORT 2
-- 20.12 17:00 Torino - Cagliari → S SPORT 2
-- 20.12 17:00 Venezia - Monza → —
 - 20.12 20:00 Genoa - Udinese → S SPORT 2
 - 20.12 22:45 Atalanta - Napoli → —
 - 20.12 17:30 SC Freiburg - VfB Stuttgart → —
@@ -91,9 +73,6 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 207 program
 - 20.12 18:30 C.D. Nacional - Moreirense → —
 - 20.12 21:00 Estrela - Maritimo → —
 - 20.12 23:30 Santa Clara - Vitória de Guimaraes → —
-- 20.12 14:15 NEC Nijmegen - ADO Den Haag → —
-- 20.12 16:30 Feyenoord Rotterdam - FC Twente → —
-- 20.12 16:30 SC Cambuur - FC Groningen → —
 - 20.12 18:45 Go Ahead Eagles - Ajax Amsterdam → —
 - 20.12 22:00 PSV Eindhoven - PEC Zwolle → —
 - 21.12 20:00 Trabzonspor - Kocaelispor → —
@@ -121,3 +100,7 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 207 program
 - 22.12 04:00 San Antonio Spurs - Milwaukee Bucks → —
 - 22.12 06:00 Los Angeles Lakers - Indiana Pacers → —
 - 22.12 06:30 LA Clippers - Denver Nuggets → —
+- 22.12 20:00 Besiktas - Fenerbahce → —
+- 22.12 20:00 Lietkabelis - Balkan → —
+- 22.12 20:00 Neptunas - Buducnost → —
+- 22.12 19:00 Bahcesehir - BOSNA → —

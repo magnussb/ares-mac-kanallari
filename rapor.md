@@ -1,6 +1,6 @@
-# Rapor 2026-12-20 00:47 UTC
+# Rapor 2026-12-20 06:07 UTC
 
-ESPN maç: 128 · EPG program: 592 · eşleşen maç: 38
+ESPN maç: 128 · EPG program: 569 · eşleşen maç: 38
 
 ## Çekim
 ```
@@ -16,7 +16,7 @@ ch_dsmart deneme 3: 0/2 kanal, 0 program
 [info]     ERR: Request failed with status code 403
 [info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 22, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 388 program
+ch_tvplus deneme 1: 9/9 kanal, 368 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
@@ -24,14 +24,14 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 207 program
 ```
 
 ## Kanal başına program
-- S SPORT: 39
-- S SPORT 2: 35
+- S SPORT: 34
+- S SPORT 2: 31
 - SPORTS TV: 42
-- TRT 1: 40
-- TRT SPOR: 44
-- TRT SPOR YILDIZ: 86
+- TRT 1: 41
+- TRT SPOR: 38
+- TRT SPOR YILDIZ: 76
 - TV8: 40
-- TV8,5: 42
+- TV8,5: 43
 - beIN SPORTS 1: 55
 - beIN SPORTS 2: 51
 - beIN SPORTS 3: 46
@@ -39,10 +39,8 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 207 program
 - tabii spor: 17
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 20.12 05:00 S SPORT 2: Moto Gp - Moto 2
 - 20.12 07:00 beIN SPORTS 2: F. Karagümrük - Bodrum FK
 - 20.12 07:03 beIN SPORTS 3: Liverpool - Tottenham
-- 20.12 07:15 TRT SPOR YILDIZ: İstanbul G. - Nilüfer B.
 - 20.12 07:45 beIN SPORTS 4: Nice - Toulouse
 - 20.12 08:45 beIN SPORTS 2: Batman P. - Antalyaspor
 - 20.12 08:46 beIN SPORTS 3: Brentford - Newcastle
@@ -69,6 +67,7 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 207 program
 - 20.12 19:30 beIN SPORTS 4: Riviera FC - Monaco
 - 20.12 20:30 tabii spor: AEK - Galatasaray
 - 20.12 23:00 beIN SPORTS 4: Lens - US Reipertswiller
+- 21.12 01:35 TRT SPOR YILDIZ: İstanbul G. - Nilüfer B.
 - 21.12 02:00 S SPORT 2: Atalanta - Napoli
 - 21.12 05:00 S SPORT 2: Moto 3 - Moto GP
 - 21.12 17:00 TRT SPOR: Mardin 1969 Spor - Pendikspor
@@ -108,10 +107,6 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 207 program
 - 21.12 23:00 Athletic Club - Real Betis → S SPORT
 - 21.12 21:45 Rio Ave - Benfica → —
 - 21.12 23:45 FC Famalicao - FC Porto → —
-- 20.12 02:00 Charlotte Hornets - Portland Trail Blazers → S SPORT
-- 20.12 03:00 Atlanta Hawks - Orlando Magic → —
-- 20.12 04:00 Dallas Mavericks - Chicago Bulls → —
-- 20.12 05:00 Denver Nuggets - Los Angeles Lakers → —
 - 20.12 23:00 Brooklyn Nets - Washington Wizards → —
 - 20.12 23:30 Toronto Raptors - Houston Rockets → S SPORT 2
 - 21.12 00:00 Memphis Grizzlies - Phoenix Suns → —
@@ -127,3 +122,8 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 207 program
 - 22.12 03:00 Orlando Magic - Sacramento Kings → —
 - 22.12 03:30 Brooklyn Nets - Portland Trail Blazers → —
 - 22.12 03:30 Miami Heat - Chicago Bulls → —
+- 22.12 04:00 Minnesota Timberwolves - Phoenix Suns → —
+- 22.12 04:00 New Orleans Pelicans - Memphis Grizzlies → —
+- 22.12 04:00 San Antonio Spurs - Milwaukee Bucks → —
+- 22.12 06:00 Los Angeles Lakers - Indiana Pacers → —
+- 22.12 06:30 LA Clippers - Denver Nuggets → —

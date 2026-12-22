@@ -1,6 +1,6 @@
-# Rapor 2026-12-22 16:40 UTC
+# Rapor 2026-12-22 21:54 UTC
 
-ESPN maç: 66 · EPG program: 563 · eşleşen maç: 20
+ESPN maç: 66 · EPG program: 543 · eşleşen maç: 21
 
 ## Çekim
 ```
@@ -16,86 +16,85 @@ ch_dsmart deneme 3: 0/2 kanal, 0 program
 [info]     ERR: Request failed with status code 403
 [info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 24, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 385 program
+ch_tvplus deneme 1: 9/9 kanal, 366 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
-beIN: 4 kanal, 16 sayfa ok, 0 hata, 182 program
+beIN: 4 kanal, 16 sayfa ok, 0 hata, 183 program
 ```
 
 ## Kanal başına program
-- S SPORT: 53
+- S SPORT: 50
 - S SPORT 2: 52
 - SPORTS TV: 36
 - TRT 1: 42
-- TRT SPOR: 34
-- TRT SPOR YILDIZ: 58
+- TRT SPOR: 31
+- TRT SPOR YILDIZ: 51
 - TV8: 39
 - TV8,5: 42
-- beIN SPORTS 1: 51
-- beIN SPORTS 2: 40
-- beIN SPORTS 3: 42
-- beIN SPORTS 4: 49
-- tabii spor: 25
+- beIN SPORTS 1: 45
+- beIN SPORTS 2: 41
+- beIN SPORTS 3: 47
+- beIN SPORTS 4: 50
+- tabii spor: 17
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 22.12 16:47 beIN SPORTS 3: Chelsea - Aston Villa
-- 22.12 17:30 beIN SPORTS 2: Mardin 1969 - Pendikspor
-- 22.12 17:45 beIN SPORTS 4: Paris FC - Sochaux
-- 22.12 18:34 beIN SPORTS 3: Brentford - Newcastle
-- 22.12 19:15 beIN SPORTS 2: Manisa FK - Sarıyer
-- 22.12 20:15 tabii spor: Anderlecht - Hoffenheim
-- 22.12 20:15 beIN SPORTS 4: Rio Ave - Benfica
-- 22.12 20:20 beIN SPORTS 3: Man City - Hull City
-- 22.12 21:00 TRT SPOR YILDIZ: Nanterre 92 - Trabzonspor
-- 22.12 21:00 beIN SPORTS 2: Bursaspor - Ümraniyespor
-- 22.12 22:00 beIN SPORTS 1: Galatasaray - C. Alanyaspor
-- 22.12 22:00 beIN SPORTS 4: Famalicao - Porto
-- 22.12 22:05 beIN SPORTS 3: Leeds - Fulham
-- 22.12 22:20 tabii spor: AEK - Galatasaray
-- 22.12 22:45 beIN SPORTS 2: Batman P. - Antalyaspor
 - 22.12 23:00 TRT SPOR: Inter - Lazio
+- 23.12 00:00 S SPORT 2: Beşiktaş Fuzul - Fenerbahçe Tarfin
 - 23.12 01:45 TRT SPOR YILDIZ: Beşiktaş - Vakıfbank
 - 23.12 05:05 TRT SPOR YILDIZ: Petlas Türkiye Offroad Ş. - Düzce
-- 23.12 07:00 beIN SPORTS 4: US Castanet - Marsilya
+- 23.12 05:30 beIN SPORTS 4: Paris FC - Sochaux
 - 23.12 07:01 beIN SPORTS 3: Arsenal - Man Utd
+- 23.12 07:11 beIN SPORTS 4: US Castanet - Marsilya
 - 23.12 07:30 beIN SPORTS 2: Igdır FK - Vanspor FK
-- 23.12 08:45 beIN SPORTS 4: Sable FC - Rennes
+- 23.12 08:45 TRT SPOR YILDIZ: Bahçeşehir K. - Bosna Bh T.
+- 23.12 08:45 beIN SPORTS 3: Chelsea - Aston Villa
+- 23.12 08:48 beIN SPORTS 4: Sable FC - Rennes
 - 23.12 09:15 beIN SPORTS 2: Muğlaspor - A. Keçiörengücü
-- 23.12 09:55 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıvıllareal - Sabah
+- 23.12 09:55 tabii spor: Villareal - Sabah
 - 23.12 10:00 beIN SPORTS 1: Gençlerbirliği - A. Çorum FK
 - 23.12 10:30 beIN SPORTS 4: Riviera FC - Monaco
+- 23.12 10:33 beIN SPORTS 3: Brentford - Newcastle
+- 23.12 11:00 beIN SPORTS 2: Mardin 1969 - Pendikspor
 - 23.12 12:15 beIN SPORTS 4: Lens - US Reipertswiller
-- 23.12 13:25 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıbarcelona - Manchester Cıty
+- 23.12 12:18 beIN SPORTS 3: Man City - Hull City
+- 23.12 12:45 beIN SPORTS 2: Manisa FK - Sarıyer
+- 23.12 13:25 tabii spor: Barcelona - Manchester City
 - 23.12 14:00 beIN SPORTS 4: Nice - Toulouse
+- 23.12 14:03 beIN SPORTS 3: Leeds - Fulham
+- 23.12 14:30 beIN SPORTS 2: Bursaspor - Ümraniyespor
+- 23.12 15:05 tabii spor: Kızılyıldız - Trabzonspor
 - 23.12 15:45 beIN SPORTS 4: Stade Bordelais - Lorient
 - 23.12 15:51 beIN SPORTS 3: Bournemouth - Coventry
 - 23.12 16:00 beIN SPORTS 1: Samsunspor - Gaziantep FK
-- 23.12 16:40 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıvıkıng - Feyenoord
+- 23.12 16:15 beIN SPORTS 2: Batman P. - Antalyaspor
 - 23.12 17:30 beIN SPORTS 4: US Oberlauterbach - Strasbourg
 - 23.12 17:34 beIN SPORTS 3: Liverpool - Tottenham
 - 23.12 18:00 beIN SPORTS 2: E. Erokspor - Bandırmaspor
-- 23.12 18:40 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıaston Vılla - Psg
+- 23.12 18:35 tabii spor: Viking - Feyenoord
 - 23.12 19:15 beIN SPORTS 4: Lannion - Le Mans
 - 23.12 19:16 beIN SPORTS 3: Brighton - Ipswich
 - 23.12 19:45 beIN SPORTS 2: Kayserispor - Boluspor
 - 23.12 20:00 TRT SPOR: Galatasaray M.T. - Cibona
+- 23.12 20:15 tabii spor: Aston Villa - Psg
 - 23.12 20:30 beIN SPORTS 1: Kasımpaşa - Fenerbahçe
-- 23.12 20:50 tabii spor: İtalya Kupasıson 16 Turu Futbol Karşılaşmasıbologna - Palermo
 - 23.12 21:00 beIN SPORTS 3: Nott'm Forest - Everton
+- 23.12 21:00 beIN SPORTS 4: Sporting CP - Estoril
 - 23.12 21:30 beIN SPORTS 2: F. Karagümrük - Bodrum FK
+- 23.12 22:15 tabii spor: Inter - Lazio
 - 23.12 22:15 beIN SPORTS 1: Beşiktaş - Ç. Rizespor
-- 23.12 23:00 tabii spor: Kadınlar Şampiyonlar Ligi Futbol Karşılaşması ınter - Arsenal
 - 23.12 23:15 beIN SPORTS 2: İstanbulspor - Sivasspor
 - 24.12 00:30 S SPORT: Olimpia Milano - Paris Basket
+- 24.12 01:55 TRT SPOR YILDIZ: Nanterre 92 - Trabzonspor
 - 24.12 10:15 beIN SPORTS 1: Amedspor - Göztepe
 - 24.12 15:30 beIN SPORTS 1: T. Konyaspor - Eyüpspor
 - 24.12 17:15 beIN SPORTS 1: Başakşehir FK - Erzurumspor FK
 - 24.12 18:00 beIN SPORTS 3: Sunderland - C. Palace
 - 24.12 19:15 beIN SPORTS 4: Saint-Pierre Milizac - PSG
+- 24.12 21:00 beIN SPORTS 4: Valenciennes - Lille
+- 24.12 22:00 beIN SPORTS 1: Trabzonspor - Kocaelispor
 
 ## ESPN maçları (önümüzdeki 48 saat)
-- 22.12 21:45 Braga - Académico de Viseu → —
 - 22.12 23:45 Sporting CP - Estoril → beIN SPORTS 4
 - 23.12 03:00 Washington Wizards - Toronto Raptors → —
 - 23.12 04:00 Oklahoma City Thunder - Detroit Pistons → —
@@ -123,8 +122,6 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 182 program
 - 22.12 22:30 Virtus - Real → —
 - 22.12 22:00 Bayern - Olympiacos → S SPORT 2
 - 22.12 22:00 ASVEL - Barca → —
-- 22.12 21:45 Hapoel - Partizan → —
-- 22.12 20:00 Besiktas - Fenerbahce → S SPORT
 - 23.12 23:00 La Laguna Tenerife - Skyliners → —
 - 23.12 22:30 London - Cluj → —
 - 23.12 22:00 Reyer Venice - Maxima Roma → —
@@ -135,9 +132,3 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 182 program
 - 23.12 19:30 Siauliai  - Turk Telekom → TRT SPOR YILDIZ
 - 22.12 23:00 Roma - Manresa → —
 - 22.12 22:30 Burgos - Derthona → —
-- 22.12 21:00 Trento - Bourg → —
-- 22.12 21:00 Slask - Chemnitz → —
-- 22.12 21:00 Aris -  Rostock → —
-- 22.12 20:00 Lietkabelis - Balkan → —
-- 22.12 20:00 Neptunas - Buducnost → —
-- 22.12 19:00 Bahcesehir - BOSNA → TRT SPOR

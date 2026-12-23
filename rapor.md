@@ -1,6 +1,6 @@
-# Rapor 2026-12-22 21:54 UTC
+# Rapor 2026-12-23 02:09 UTC
 
-ESPN maç: 66 · EPG program: 543 · eşleşen maç: 21
+ESPN maç: 66 · EPG program: 674 · eşleşen maç: 22
 
 ## Çekim
 ```
@@ -8,15 +8,15 @@ ch_dsmart deneme 1: 0/2 kanal, 0 program
 ch_dsmart deneme 2: 0/2 kanal, 0 program
 ch_dsmart deneme 3: 0/2 kanal, 0 program
 --- ch_dsmart son log:
-[info]   [3/6] dsmart.com.tr (tr) - SporSmart.tr - Dec 24, 2026 (0 programs)
+[info]   [3/6] dsmart.com.tr (tr) - SporSmart.tr - Dec 25, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [4/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 22, 2026 (0 programs)
+[info]   [4/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 23, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [5/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 23, 2026 (0 programs)
+[info]   [5/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 24, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 24, 2026 (0 programs)
+[info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 25, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 366 program
+ch_tvplus deneme 1: 9/9 kanal, 492 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
@@ -24,24 +24,21 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 183 program
 ```
 
 ## Kanal başına program
-- S SPORT: 50
+- S SPORT: 52
 - S SPORT 2: 52
 - SPORTS TV: 36
 - TRT 1: 42
-- TRT SPOR: 31
-- TRT SPOR YILDIZ: 51
+- TRT SPOR: 77
+- TRT SPOR YILDIZ: 118
 - TV8: 39
 - TV8,5: 42
 - beIN SPORTS 1: 45
 - beIN SPORTS 2: 41
 - beIN SPORTS 3: 47
 - beIN SPORTS 4: 50
-- tabii spor: 17
+- tabii spor: 33
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 22.12 23:00 TRT SPOR: Inter - Lazio
-- 23.12 00:00 S SPORT 2: Beşiktaş Fuzul - Fenerbahçe Tarfin
-- 23.12 01:45 TRT SPOR YILDIZ: Beşiktaş - Vakıfbank
 - 23.12 05:05 TRT SPOR YILDIZ: Petlas Türkiye Offroad Ş. - Düzce
 - 23.12 05:30 beIN SPORTS 4: Paris FC - Sochaux
 - 23.12 07:01 beIN SPORTS 3: Arsenal - Man Utd
@@ -86,16 +83,23 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 183 program
 - 23.12 23:15 beIN SPORTS 2: İstanbulspor - Sivasspor
 - 24.12 00:30 S SPORT: Olimpia Milano - Paris Basket
 - 24.12 01:55 TRT SPOR YILDIZ: Nanterre 92 - Trabzonspor
+- 24.12 09:55 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıbayern Munıh - Slavıa Prag
 - 24.12 10:15 beIN SPORTS 1: Amedspor - Göztepe
+- 24.12 12:50 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıroma - Sportıng Cp
+- 24.12 14:40 TRT SPOR YILDIZ: Galatasaray M.T. - Cibona
+- 24.12 14:45 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıaek - Galatasaray
 - 24.12 15:30 beIN SPORTS 1: T. Konyaspor - Eyüpspor
+- 24.12 16:55 tabii spor: İtalya Kupasıson 16 Turu Futbol Karşılaşmasınapoli - Fıorentına
 - 24.12 17:15 beIN SPORTS 1: Başakşehir FK - Erzurumspor FK
 - 24.12 18:00 beIN SPORTS 3: Sunderland - C. Palace
 - 24.12 19:15 beIN SPORTS 4: Saint-Pierre Milizac - PSG
+- 24.12 19:35 tabii spor: Lask - Fenerbahçe , Uefa Şampiyonlar Ligi Grup Maçları
 - 24.12 21:00 beIN SPORTS 4: Valenciennes - Lille
+- 24.12 21:20 tabii spor: Trabzonspor - Jablonec , Uefa Konferans Ligi Grup Maçları
 - 24.12 22:00 beIN SPORTS 1: Trabzonspor - Kocaelispor
+- 24.12 23:00 tabii spor: Uefa Avrupa Konferans Ligi Futbol Karşılaşmasımonaco - Lıncoln Red Imps
 
 ## ESPN maçları (önümüzdeki 48 saat)
-- 22.12 23:45 Sporting CP - Estoril → beIN SPORTS 4
 - 23.12 03:00 Washington Wizards - Toronto Raptors → —
 - 23.12 04:00 Oklahoma City Thunder - Detroit Pistons → —
 - 23.12 06:30 Golden State Warriors - Dallas Mavericks → S SPORT
@@ -119,9 +123,6 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 183 program
 - 23.12 22:00 Crvena - Baskonia → —
 - 23.12 21:00 Zalgiris - Valencia → S SPORT 2
 - 23.12 19:00 Dubai - Panathinaikos → S SPORT
-- 22.12 22:30 Virtus - Real → —
-- 22.12 22:00 Bayern - Olympiacos → S SPORT 2
-- 22.12 22:00 ASVEL - Barca → —
 - 23.12 23:00 La Laguna Tenerife - Skyliners → —
 - 23.12 22:30 London - Cluj → —
 - 23.12 22:00 Reyer Venice - Maxima Roma → —
@@ -130,5 +131,3 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 183 program
 - 23.12 20:00 Tofas - Napoli → —
 - 23.12 20:00 Riga Zelli - Jerusalem → —
 - 23.12 19:30 Siauliai  - Turk Telekom → TRT SPOR YILDIZ
-- 22.12 23:00 Roma - Manresa → —
-- 22.12 22:30 Burgos - Derthona → —

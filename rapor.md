@@ -1,6 +1,6 @@
-# Rapor 2026-12-23 22:50 UTC
+# Rapor 2026-12-24 03:10 UTC
 
-ESPN maç: 65 · EPG program: 637 · eşleşen maç: 21
+ESPN maç: 65 · EPG program: 630 · eşleşen maç: 21
 
 ## Çekim
 ```
@@ -8,15 +8,15 @@ ch_dsmart deneme 1: 0/2 kanal, 0 program
 ch_dsmart deneme 2: 0/2 kanal, 0 program
 ch_dsmart deneme 3: 0/2 kanal, 0 program
 --- ch_dsmart son log:
-[info]   [3/6] dsmart.com.tr (tr) - SporSmart.tr - Dec 25, 2026 (0 programs)
+[info]   [3/6] dsmart.com.tr (tr) - SporSmart.tr - Dec 26, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [4/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 23, 2026 (0 programs)
+[info]   [4/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 24, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [5/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 24, 2026 (0 programs)
+[info]   [5/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 25, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 25, 2026 (0 programs)
+[info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 26, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 458 program
+ch_tvplus deneme 1: 9/9 kanal, 452 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
@@ -27,21 +27,18 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 180 program
 - S SPORT: 52
 - S SPORT 2: 53
 - SPORTS TV: 36
-- TRT 1: 40
-- TRT SPOR: 61
-- TRT SPOR YILDIZ: 113
+- TRT 1: 39
+- TRT SPOR: 57
+- TRT SPOR YILDIZ: 114
 - TV8: 38
-- TV8,5: 32
+- TV8,5: 30
 - beIN SPORTS 1: 40
 - beIN SPORTS 2: 40
 - beIN SPORTS 3: 50
 - beIN SPORTS 4: 50
-- tabii spor: 32
+- tabii spor: 31
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 24.12 00:30 S SPORT: Olimpia Milano - Paris Basket
-- 24.12 01:55 TRT SPOR YILDIZ: Nanterre 92 - Trabzonspor
-- 24.12 04:10 TRT SPOR YILDIZ: Bahçeşehir K. - Bosna Bh T.
 - 24.12 05:30 beIN SPORTS 4: Paris FC - Sochaux
 - 24.12 07:03 beIN SPORTS 3: Man City - Hull City
 - 24.12 07:15 beIN SPORTS 4: US Castanet - Marsilya
@@ -111,9 +108,6 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 180 program
 - 25.12 23:15 beIN SPORTS 1: Gaziantep FK - Beşiktaş
 
 ## ESPN maçları (önümüzdeki 48 saat)
-- 24.12 03:00 Atlanta Hawks - Detroit Pistons → —
-- 24.12 03:00 Orlando Magic - Charlotte Hornets → —
-- 24.12 03:00 Washington Wizards - Cleveland Cavaliers → —
 - 24.12 03:30 Boston Celtics - Portland Trail Blazers → —
 - 24.12 03:30 Brooklyn Nets - San Antonio Spurs → —
 - 24.12 03:30 Miami Heat - Chicago Bulls → —
@@ -129,4 +123,4 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 180 program
 - 25.12 20:00 New York Knicks - San Antonio Spurs → S SPORT
 - 25.12 22:30 Boston Celtics - Miami Heat → S SPORT
 - 26.12 01:00 Los Angeles Lakers - Philadelphia 76ers → S SPORT
-- 23.12 23:00 La Laguna Tenerife - Skyliners → —
+- 26.12 04:00 Minnesota Timberwolves - Oklahoma City Thunder → —

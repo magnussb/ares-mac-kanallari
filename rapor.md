@@ -1,6 +1,6 @@
-# Rapor 2026-12-25 05:45 UTC
+# Rapor 2026-12-25 13:34 UTC
 
-ESPN maç: 44 · EPG program: 591 · eşleşen maç: 18
+ESPN maç: 44 · EPG program: 544 · eşleşen maç: 18
 
 ## Çekim
 ```
@@ -16,73 +16,60 @@ ch_dsmart deneme 3: 0/2 kanal, 0 program
 [info]     ERR: Request failed with status code 403
 [info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 27, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 405 program
+ch_tvplus deneme 1: 9/9 kanal, 361 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
-beIN: 4 kanal, 16 sayfa ok, 0 hata, 190 program
+beIN: 4 kanal, 15 sayfa ok, 1 hata, 188 program
 ```
 
 ## Kanal başına program
-- S SPORT: 47
-- S SPORT 2: 48
-- SPORTS TV: 36
-- TRT 1: 37
-- TRT SPOR: 69
-- TRT SPOR YILDIZ: 74
+- S SPORT: 41
+- S SPORT 2: 41
+- SPORTS TV: 35
+- TRT 1: 36
+- TRT SPOR: 60
+- TRT SPOR YILDIZ: 65
 - TV8: 35
-- TV8,5: 24
+- TV8,5: 20
 - beIN SPORTS 1: 38
 - beIN SPORTS 2: 44
-- beIN SPORTS 3: 51
-- beIN SPORTS 4: 57
-- tabii spor: 31
+- beIN SPORTS 3: 55
+- beIN SPORTS 4: 51
+- tabii spor: 23
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 25.12 07:00 beIN SPORTS 2: Bodrum FK - Igdır FK
-- 25.12 07:02 beIN SPORTS 3: Liverpool - Tottenham
-- 25.12 07:15 beIN SPORTS 4: Sable FC - Rennes
-- 25.12 08:45 beIN SPORTS 2: Bandırmaspor - Kayserispor
-- 25.12 08:45 beIN SPORTS 3: Brighton - Ipswich
-- 25.12 09:00 beIN SPORTS 1: Ç. Rizespor - Başakşehir FK
-- 25.12 09:00 beIN SPORTS 4: Riviera FC - Monaco
-- 25.12 09:55 tabii spor: Kauono Zalgiris - Freiburg
-- 25.12 10:30 beIN SPORTS 2: Boluspor - İstanbulspor
-- 25.12 10:30 beIN SPORTS 3: Nott'm Forest - Everton
-- 25.12 10:45 beIN SPORTS 1: Göztepe - T. Konyaspor
-- 25.12 10:45 beIN SPORTS 4: Lens - US Reipertswiller
-- 25.12 12:05 tabii spor: Ajax - Getafe
-- 25.12 12:15 beIN SPORTS 2: Ümraniyespor - Batman P.
-- 25.12 12:15 beIN SPORTS 3: Sunderland - C. Palace
-- 25.12 12:30 beIN SPORTS 4: Nice - Toulouse
 - 25.12 14:00 beIN SPORTS 2: Sarıyer - Bursaspor
-- 25.12 14:01 beIN SPORTS 3: Arsenal - Man Utd
-- 25.12 14:10 tabii spor: Lugano - St. Truidense
+- 25.12 14:03 beIN SPORTS 3: Arsenal - Man Utd
 - 25.12 14:15 beIN SPORTS 4: Stade Bordelais - Lorient
 - 25.12 14:30 beIN SPORTS 1: A. Çorum FK - Amedspor
 - 25.12 15:45 beIN SPORTS 2: Vanspor FK - E. Erokspor
-- 25.12 15:45 beIN SPORTS 3: Chelsea - Aston Villa
+- 25.12 15:46 beIN SPORTS 3: Chelsea - Aston Villa
 - 25.12 16:00 beIN SPORTS 4: US Oberlauterbach - Strasbourg
 - 25.12 16:15 tabii spor: Panathinaikos - Brighton
 - 25.12 16:15 beIN SPORTS 1: Erzurumspor FK - Kasımpaşa
 - 25.12 17:30 beIN SPORTS 2: Antalyaspor - Manisa FK
-- 25.12 17:32 beIN SPORTS 3: Brentford - Newcastle
+- 25.12 17:33 beIN SPORTS 3: Brentford - Newcastle
 - 25.12 17:34 beIN SPORTS 4: Lannion - Le Mans
 - 25.12 18:00 beIN SPORTS 1: C. Alanyaspor - Samsunspor
 - 25.12 19:15 beIN SPORTS 2: A. Keçiörengücü - Mardin 1969
 - 25.12 19:15 beIN SPORTS 4: Saint-Pierre Milizac - PSG
-- 25.12 19:17 beIN SPORTS 3: Man City - Hull City
-- 25.12 19:45 beIN SPORTS 1: Eyüpspor - Galatasaray
+- 25.12 19:19 beIN SPORTS 3: Man City - Hull City
+- 25.12 19:47 beIN SPORTS 1: Eyüpspor - Galatasaray
 - 25.12 20:40 tabii spor: Kızılyıldız - Trabzonspor
 - 25.12 21:00 beIN SPORTS 2: Sivasspor - F. Karagümrük
 - 25.12 21:00 beIN SPORTS 4: Valenciennes - Lille
-- 25.12 21:03 beIN SPORTS 3: Leeds - Fulham
+- 25.12 21:05 beIN SPORTS 3: Leeds - Fulham
 - 25.12 21:30 beIN SPORTS 1: Fenerbahçe - Trabzonspor
 - 25.12 22:20 tabii spor: Monaco - Lincoln Red Imps
 - 25.12 22:45 beIN SPORTS 2: Pendikspor - Muğlaspor
-- 25.12 23:15 beIN SPORTS 1: Gaziantep FK - Beşiktaş
+- 25.12 23:16 beIN SPORTS 1: Gaziantep FK - Beşiktaş
 - 26.12 01:00 TRT SPOR YILDIZ: Galatasaray M.T. - Cibona
+- 26.12 05:15 beIN SPORTS 4: Riviera FC - Monaco
+- 26.12 07:00 beIN SPORTS 3: Sunderland - C. Palace
+- 26.12 07:00 beIN SPORTS 4: Lens - US Reipertswiller
 - 26.12 07:30 beIN SPORTS 2: Muğlaspor - Antalyaspor
+- 26.12 08:45 beIN SPORTS 4: Nice - Toulouse
 - 26.12 09:15 beIN SPORTS 2: Bursaspor - Boluspor
 - 26.12 09:45 beIN SPORTS 1: T. Konyaspor - Gaziantep FK
 - 26.12 11:00 beIN SPORTS 2: Igdır FK - Sivasspor
@@ -90,10 +77,10 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 190 program
 - 26.12 12:45 beIN SPORTS 2: Mardin 1969 - Sarıyer
 - 26.12 12:55 TRT SPOR YILDIZ: Gebze B. - Halkbank
 - 26.12 13:15 beIN SPORTS 1: Erzurumspor FK - Kocaelispor
-- 26.12 14:00 TRT SPOR: Sms Grup Efeler Ligi Voleybol Karşılaşmasıziraat Bankkart - İstanbul Gençlik
+- 26.12 14:00 TRT SPOR: Ziraat B. - İstanbul G.
 - 26.12 14:30 beIN SPORTS 2: E. Erokspor - Pendikspor
 - 26.12 15:00 beIN SPORTS 1: Gençlerbirliği - Eyüpspor
-- 26.12 16:00 beIN SPORTS 2: F. Karagümrük - Vanspor FK
+- 26.12 16:07 beIN SPORTS 2: F. Karagümrük - Vanspor FK
 - 26.12 16:15 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıreal Betıs - Como
 - 26.12 16:45 beIN SPORTS 1: Galatasaray - Ç. Rizespor
 - 26.12 18:20 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasılıverpool - Porto
@@ -109,6 +96,15 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 190 program
 - 27.12 05:00 S SPORT 2: Moto GP - Moto 2
 - 27.12 07:00 beIN SPORTS 3: Ipswich - Brentford
 - 27.12 08:15 beIN SPORTS 2: Vanspor FK - Bursaspor
+- 27.12 10:00 beIN SPORTS 2: Muğlaspor - Mardin 1969
+- 27.12 10:30 beIN SPORTS 1: Ç. Rizespor - Kasımpaşa
+- 27.12 11:45 beIN SPORTS 2: Pendikspor - Igdır FK
+- 27.12 12:15 beIN SPORTS 1: C. Alanyaspor - T. Konyaspor
+- 27.12 13:30 beIN SPORTS 2: Antalyaspor - F. Karagümrük
+- 27.12 14:00 beIN SPORTS 1: Samsunspor - Gençlerbirliği
+- 27.12 14:00 beIN SPORTS 3: Everton - Sunderland
+- 27.12 15:15 beIN SPORTS 2: Boluspor - E. Erokspor
+- 27.12 15:45 beIN SPORTS 1: Gaziantep FK - Amedspor
 
 ## ESPN maçları (önümüzdeki 48 saat)
 - 26.12 15:30 Aston Villa - Leeds United → beIN SPORTS 3

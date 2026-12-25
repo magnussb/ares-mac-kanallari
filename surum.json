@@ -1,12 +1,18 @@
 {
   "android": {
-    "build": 56,
-    "name": "1.3.31",
-    "url": "https://rsplayer.app/uygulama/Ares-1.3.31-56.apk",
-    "size": 76632695,
-    "notes": "• TV: bilgi bandında Yukarı tuşu doğrudan geri sarma (timeshift) ekranını açar\n• Canlıda ve geriden izlerken aynı ekran: zaman çubuğu, 10 / 30 sn sarma, Canlıya dön\n• Geriden izlerken bant yüklenme bitince kendiliğinden kapanır\n• Yüklenirken Geri tuşu oynatıcıdan çıkmaz, yalnız bandı kapatır\n• Geriden izlerken başlıkta yanlış saat görünmez"
+    "build": 58,
+    "name": "1.3.32",
+    "url": "https://github.com/magnussb/ares-mac-kanallari/releases/download/v1.3.32/Ares.apk",
+    "size": 77042783,
+    "notes": "• TV: yeni ekran klavyesi, her kutuda kumandayla çalışır; Türkçe harfler, yazılan alan hep görünür\n• TV: telefondan yazma — klavyedeki telefon tuşuna bas, QR'ı okut, adresi ya da şifreyi telefonda yaz\n• Tablet: kanal adları artık okunuyor; Canlı TV, Rehber, Film ve oynatıcı tablete göre düzenlendi\n• Kanallar daha hızlı açılır; canlıdan geriye sarmaya geçiş hızlandı\n• Tablette önizlemenin altında günün devamındaki programlar"
   },
   "history": [
+    {
+      "name": "1.3.32",
+      "build": 58,
+      "date": "2026-12-25",
+      "notes": "• TV: yeni ekran klavyesi, her kutuda kumandayla çalışır; Türkçe harfler, yazılan alan hep görünür\n• TV: telefondan yazma — klavyedeki telefon tuşuna bas, QR'ı okut, adresi ya da şifreyi telefonda yaz\n• Tablet: kanal adları artık okunuyor; Canlı TV, Rehber, Film ve oynatıcı tablete göre düzenlendi\n• Kanallar daha hızlı açılır; canlıdan geriye sarmaya geçiş hızlandı\n• Tablette önizlemenin altında günün devamındaki programlar"
+    },
     {
       "name": "1.3.31",
       "build": 56,

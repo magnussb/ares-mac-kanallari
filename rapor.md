@@ -1,6 +1,6 @@
-# Rapor 2026-12-26 18:01 UTC
+# Rapor 2026-12-26 21:41 UTC
 
-ESPN maç: 77 · EPG program: 555 · eşleşen maç: 19
+ESPN maç: 93 · EPG program: 518 · eşleşen maç: 16
 
 ## Çekim
 ```
@@ -16,42 +16,34 @@ ch_dsmart deneme 3: 0/2 kanal, 0 program
 [info]     ERR: Request failed with status code 403
 [info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 28, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 363 program
+ch_tvplus deneme 1: 9/9 kanal, 343 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
-beIN: 4 kanal, 16 sayfa ok, 0 hata, 197 program
+beIN: 4 kanal, 15 sayfa ok, 1 hata, 181 program
 ```
 
 ## Kanal başına program
-- S SPORT: 40
-- S SPORT 2: 38
-- SPORTS TV: 41
+- S SPORT: 38
+- S SPORT 2: 34
+- SPORTS TV: 42
 - TRT 1: 41
-- TRT SPOR: 35
-- TRT SPOR YILDIZ: 89
+- TRT SPOR: 33
+- TRT SPOR YILDIZ: 81
 - TV8: 37
-- TV8,5: 16
-- beIN SPORTS 1: 43
-- beIN SPORTS 2: 44
-- beIN SPORTS 3: 53
-- beIN SPORTS 4: 57
-- tabii spor: 21
+- TV8,5: 13
+- beIN SPORTS 1: 47
+- beIN SPORTS 2: 43
+- beIN SPORTS 3: 37
+- beIN SPORTS 4: 54
+- tabii spor: 18
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 26.12 18:30 beIN SPORTS 1: Başakşehir FK - Fenerbahçe
-- 26.12 20:00 beIN SPORTS 2: Manisa FK - Bandırmaspor
-- 26.12 20:02 beIN SPORTS 4: Valenciennes - Lille
-- 26.12 20:17 beIN SPORTS 1: Beşiktaş - Samsunspor
-- 26.12 20:25 tabii spor: AEK - Galatasaray
-- 26.12 21:45 beIN SPORTS 2: İstanbulspor - Ümraniyespor
-- 26.12 22:00 beIN SPORTS 1: Trabzonspor - A. Çorum FK
-- 26.12 22:20 tabii spor: Lask - Fenerbahçe
-- 26.12 23:30 beIN SPORTS 2: Kayserispor - Bodrum FK
 - 27.12 02:45 TRT SPOR YILDIZ: Galatasaray M.T. - Cibona
 - 27.12 05:00 S SPORT 2: Moto GP - Moto 2
 - 27.12 06:30 beIN SPORTS 4: Sable FC - Rennes
-- 27.12 08:06 beIN SPORTS 4: Riviera FC - Monaco
+- 27.12 07:15 beIN SPORTS 3: Fulham - Brighton
+- 27.12 08:07 beIN SPORTS 4: Riviera FC - Monaco
 - 27.12 08:15 beIN SPORTS 2: Vanspor FK - Bursaspor
 - 27.12 09:00 beIN SPORTS 3: Everton - Sunderland
 - 27.12 09:45 beIN SPORTS 4: Lens - US Reipertswiller
@@ -64,13 +56,15 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 197 program
 - 27.12 11:45 beIN SPORTS 2: Pendikspor - Igdır FK
 - 27.12 12:00 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıpsv Eındhoven - Atletıco Madrıd
 - 27.12 12:15 beIN SPORTS 1: C. Alanyaspor - T. Konyaspor
+- 27.12 12:30 beIN SPORTS 3: Hull City - Liverpool
 - 27.12 13:15 beIN SPORTS 4: Stade Bordelais - Lorient
 - 27.12 13:30 beIN SPORTS 2: Antalyaspor - F. Karagümrük
-- 27.12 14:00 beIN SPORTS 1: Samsunspor - Gençlerbirliği
+- 27.12 14:02 beIN SPORTS 1: Samsunspor - Gençlerbirliği
 - 27.12 14:05 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıstuttgart - Lılle
+- 27.12 14:15 beIN SPORTS 3: Newcastle - Man City
 - 27.12 15:00 beIN SPORTS 4: US Oberlauterbach - Strasbourg
 - 27.12 15:15 beIN SPORTS 2: Boluspor - E. Erokspor
-- 27.12 15:45 beIN SPORTS 1: Gaziantep FK - Amedspor
+- 27.12 15:46 beIN SPORTS 1: Gaziantep FK - Amedspor
 - 27.12 16:15 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasılens - Bodo/glımt
 - 27.12 16:45 beIN SPORTS 4: Lannion - Le Mans
 - 27.12 17:00 beIN SPORTS 2: A. Keçiörengücü - Kayserispor
@@ -80,6 +74,7 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 197 program
 - 27.12 18:30 beIN SPORTS 4: Saint-Pierre Milizac - PSG
 - 27.12 18:45 beIN SPORTS 2: Sarıyer - İstanbulspor
 - 27.12 19:15 beIN SPORTS 1: Fenerbahçe - Erzurumspor FK
+- 27.12 20:15 beIN SPORTS 4: Valenciennes - Lille
 - 27.12 20:30 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıaek - Galatasaray
 - 27.12 20:30 beIN SPORTS 2: Ümraniyespor - Manisa FK
 - 27.12 21:00 beIN SPORTS 1: Beşiktaş - Galatasaray
@@ -88,7 +83,6 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 197 program
 - 27.12 22:45 beIN SPORTS 1: Göztepe - Trabzonspor
 
 ## ESPN maçları (önümüzdeki 48 saat)
-- 26.12 20:30 Hull City - Liverpool → beIN SPORTS 3
 - 26.12 23:00 Newcastle United - Manchester City → beIN SPORTS 4
 - 27.12 17:00 Coventry City - Chelsea → beIN SPORTS 3
 - 27.12 19:30 Manchester United - Nottingham Forest → beIN SPORTS 3
@@ -96,7 +90,8 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 197 program
 - 27.12 18:30 Santa Clara - Estrela → —
 - 27.12 18:00 Saudi Arabia - Qatar → —
 - 28.12 21:00 Maritimo - Braga → —
-- 26.12 21:00 Washington Wizards - Portland Trail Blazers → —
+- 28.12 21:45 Gil Vicente - Arouca → —
+- 28.12 23:45 FC Porto - C.D. Nacional → —
 - 26.12 23:30 Atlanta Hawks - Charlotte Hornets → S SPORT
 - 27.12 01:00 Utah Jazz - Indiana Pacers → —
 - 27.12 02:00 Brooklyn Nets - New Orleans Pelicans → —

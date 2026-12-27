@@ -1,6 +1,6 @@
-# Rapor 2026-12-27 16:02 UTC
+# Rapor 2026-12-27 20:34 UTC
 
-ESPN maç: 93 · EPG program: 522 · eşleşen maç: 16
+ESPN maç: 93 · EPG program: 517 · eşleşen maç: 16
 
 ## Çekim
 ```
@@ -16,59 +16,49 @@ ch_dsmart deneme 3: 0/2 kanal, 0 program
 [info]     ERR: Request failed with status code 403
 [info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 29, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 338 program
+ch_tvplus deneme 1: 9/9 kanal, 317 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
-beIN: 4 kanal, 16 sayfa ok, 0 hata, 190 program
+beIN: 4 kanal, 16 sayfa ok, 0 hata, 206 program
 ```
 
 ## Kanal başına program
-- S SPORT: 25
-- S SPORT 2: 22
+- S SPORT: 22
+- S SPORT 2: 19
 - SPORTS TV: 49
-- TRT 1: 41
-- TRT SPOR: 36
-- TRT SPOR YILDIZ: 54
+- TRT 1: 42
+- TRT SPOR: 33
+- TRT SPOR YILDIZ: 47
 - TV8: 38
-- TV8,5: 42
-- beIN SPORTS 1: 47
-- beIN SPORTS 2: 43
-- beIN SPORTS 3: 46
+- TV8,5: 41
+- beIN SPORTS 1: 54
+- beIN SPORTS 2: 47
+- beIN SPORTS 3: 51
 - beIN SPORTS 4: 54
-- tabii spor: 25
+- tabii spor: 20
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 27.12 16:45 beIN SPORTS 4: Lannion - Le Mans
-- 27.12 17:00 beIN SPORTS 2: A. Keçiörengücü - Kayserispor
-- 27.12 17:30 beIN SPORTS 1: A. Çorum FK - Kocaelispor
-- 27.12 18:15 TRT SPOR YILDIZ: Galatasaray M. - Spor Toto
-- 27.12 18:20 tabii spor: Lask - Fenerbahçe
-- 27.12 18:30 beIN SPORTS 4: Saint-Pierre Milizac - PSG
-- 27.12 18:45 beIN SPORTS 2: Sarıyer - İstanbulspor
-- 27.12 19:15 beIN SPORTS 1: Fenerbahçe - Erzurumspor FK
-- 27.12 20:15 beIN SPORTS 4: Valenciennes - Lille
-- 27.12 20:30 tabii spor: AEK - Galatasaray
-- 27.12 20:30 beIN SPORTS 2: Ümraniyespor - Manisa FK
 - 27.12 21:00 beIN SPORTS 1: Beşiktaş - Galatasaray
 - 27.12 22:00 beIN SPORTS 4: Lyon - Nancy
 - 27.12 22:15 beIN SPORTS 2: Bandırmaspor - Batman P.
 - 27.12 22:45 beIN SPORTS 1: Göztepe - Trabzonspor
 - 28.12 00:45 TRT SPOR YILDIZ: Ziraat B. - İstanbul G.
+- 28.12 03:00 TRT SPOR YILDIZ: Galatasaray M. - Spor Toto
 - 28.12 09:55 tabii spor: Kızılyıldız - Trabzonspor , Uefa Avrupa Konferans Ligi Grup Maçları
 - 28.12 18:10 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıvıllareal - Sabah
 - 28.12 20:15 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıbarcelona - Manchester Cıty
 - 28.12 21:55 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıs.bratıslava - Shakhtar Donetsk
 
 ## ESPN maçları (önümüzdeki 48 saat)
-- 27.12 17:00 Coventry City - Chelsea → beIN SPORTS 3
-- 27.12 19:30 Manchester United - Nottingham Forest → beIN SPORTS 3
 - 27.12 22:00 Crystal Palace - Arsenal → beIN SPORTS 3
-- 27.12 18:30 Santa Clara - Estrela → —
-- 27.12 18:00 Saudi Arabia - Qatar → —
 - 28.12 21:00 Maritimo - Braga → —
 - 28.12 21:45 Gil Vicente - Arouca → —
 - 28.12 23:45 FC Porto - C.D. Nacional → —
+- 29.12 22:30 Hull City - Leeds United → —
+- 29.12 22:30 Tottenham Hotspur - Brighton & Hove Albion → —
+- 29.12 23:15 Everton - Manchester City → —
+- 29.12 21:45 Casa Pia - FC Famalicao → —
 - 27.12 23:30 Houston Rockets - Oklahoma City Thunder → S SPORT
 - 28.12 02:00 Cleveland Cavaliers - Washington Wizards → —
 - 28.12 02:00 Miami Heat - Charlotte Hornets → —
@@ -85,3 +75,16 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 190 program
 - 29.12 04:00 Boston Celtics - Cleveland Cavaliers → S SPORT
 - 29.12 05:00 Phoenix Suns - Golden State Warriors → —
 - 29.12 06:30 Denver Nuggets - Minnesota Timberwolves → —
+- 29.12 23:00 Real - Dubai → —
+- 29.12 22:45 Partizan - Zalgiris → —
+- 29.12 22:30 Baskonia - Valencia → —
+- 29.12 22:00 Hapoel - Maccabi → —
+- 29.12 20:45 Fenerbahce - Panathinaikos → —
+- 29.12 22:30 Manresa - Balkan → —
+- 29.12 22:30 Maxima Roma - Siauliai  → —
+- 29.12 22:00 Reyer Venice - La Laguna Tenerife → —
+- 29.12 22:00  Rostock - Derthona → —
+- 29.12 21:30 PAOK - Bahcesehir → —
+- 29.12 21:30 Bourg - Chemnitz → —
+- 29.12 21:00 Buducnost - Trento → —
+- 29.12 19:30 Turk Telekom - London → —

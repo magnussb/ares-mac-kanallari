@@ -1,6 +1,6 @@
-# Rapor 2026-12-27 01:24 UTC
+# Rapor 2026-12-27 08:41 UTC
 
-ESPN maç: 93 · EPG program: 572 · eşleşen maç: 16
+ESPN maç: 93 · EPG program: 530 · eşleşen maç: 16
 
 ## Çekim
 ```
@@ -16,38 +16,31 @@ ch_dsmart deneme 3: 0/2 kanal, 0 program
 [info]     ERR: Request failed with status code 403
 [info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 29, 2026 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 373 program
+ch_tvplus deneme 1: 9/9 kanal, 346 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
-beIN: 4 kanal, 16 sayfa ok, 0 hata, 202 program
+beIN: 4 kanal, 16 sayfa ok, 0 hata, 190 program
 ```
 
 ## Kanal başına program
-- S SPORT: 36
-- S SPORT 2: 33
-- SPORTS TV: 42
-- TRT 1: 40
-- TRT SPOR: 28
-- TRT SPOR YILDIZ: 77
-- TV8: 37
-- TV8,5: 42
+- S SPORT: 30
+- S SPORT 2: 28
+- SPORTS TV: 48
+- TRT 1: 42
+- TRT SPOR: 18
+- TRT SPOR YILDIZ: 63
+- TV8: 36
+- TV8,5: 43
 - beIN SPORTS 1: 47
 - beIN SPORTS 2: 43
-- beIN SPORTS 3: 58
+- beIN SPORTS 3: 46
 - beIN SPORTS 4: 54
-- tabii spor: 35
+- tabii spor: 32
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 27.12 02:45 TRT SPOR YILDIZ: Galatasaray M.T. - Cibona
-- 27.12 05:00 S SPORT 2: Moto GP - Moto 2
-- 27.12 06:30 beIN SPORTS 4: Sable FC - Rennes
-- 27.12 07:15 beIN SPORTS 3: Fulham - Brighton
-- 27.12 08:07 beIN SPORTS 4: Riviera FC - Monaco
-- 27.12 08:15 beIN SPORTS 2: Vanspor FK - Bursaspor
 - 27.12 09:00 beIN SPORTS 3: Everton - Sunderland
 - 27.12 09:45 beIN SPORTS 4: Lens - US Reipertswiller
-- 27.12 09:55 tabii spor: Borussia Dortmund - Inter
 - 27.12 10:00 beIN SPORTS 2: Muğlaspor - Mardin 1969
 - 27.12 10:10 TRT SPOR YILDIZ: Ziraat B. - İstanbul G.
 - 27.12 10:30 beIN SPORTS 1: Ç. Rizespor - Kasımpaşa
@@ -95,11 +88,6 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 202 program
 - 28.12 21:00 Maritimo - Braga → —
 - 28.12 21:45 Gil Vicente - Arouca → —
 - 28.12 23:45 FC Porto - C.D. Nacional → —
-- 27.12 02:00 Brooklyn Nets - New Orleans Pelicans → —
-- 27.12 03:00 Orlando Magic - Toronto Raptors → —
-- 27.12 04:00 Chicago Bulls - Detroit Pistons → —
-- 27.12 04:00 Dallas Mavericks - Phoenix Suns → —
-- 27.12 06:30 LA Clippers - Memphis Grizzlies → —
 - 27.12 23:30 Houston Rockets - Oklahoma City Thunder → S SPORT
 - 28.12 02:00 Cleveland Cavaliers - Washington Wizards → —
 - 28.12 02:00 Miami Heat - Charlotte Hornets → —
@@ -114,3 +102,5 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 202 program
 - 28.12 05:00 Los Angeles Lakers - Memphis Grizzlies → —
 - 29.12 03:30 Toronto Raptors - New Orleans Pelicans → —
 - 29.12 04:00 Boston Celtics - Cleveland Cavaliers → S SPORT
+- 29.12 05:00 Phoenix Suns - Golden State Warriors → —
+- 29.12 06:30 Denver Nuggets - Minnesota Timberwolves → —

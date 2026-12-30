@@ -1,6 +1,6 @@
-# Rapor 2026-12-30 00:25 UTC
+# Rapor 2026-12-30 07:50 UTC
 
-ESPN maç: 103 · EPG program: 748 · eşleşen maç: 30
+ESPN maç: 103 · EPG program: 722 · eşleşen maç: 31
 
 ## Çekim
 ```
@@ -16,7 +16,7 @@ ch_dsmart deneme 3: 0/2 kanal, 0 program
 [info]     ERR: Request failed with status code 403
 [info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 575 program
+ch_tvplus deneme 1: 9/9 kanal, 549 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
@@ -24,24 +24,21 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 175 program
 ```
 
 ## Kanal başına program
-- S SPORT: 49
-- S SPORT 2: 54
-- SPORTS TV: 56
-- TRT 1: 42
-- TRT SPOR: 83
-- TRT SPOR YILDIZ: 180
-- TV8: 37
-- TV8,5: 41
+- S SPORT: 50
+- S SPORT 2: 55
+- SPORTS TV: 53
+- TRT 1: 43
+- TRT SPOR: 75
+- TRT SPOR YILDIZ: 165
+- TV8: 38
+- TV8,5: 39
 - beIN SPORTS 1: 44
 - beIN SPORTS 2: 32
 - beIN SPORTS 3: 50
 - beIN SPORTS 4: 49
-- tabii spor: 31
+- tabii spor: 29
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 30.12 05:45 beIN SPORTS 4: Angers - Lens
-- 30.12 07:17 beIN SPORTS 2: Manisa FK - Batman P.
-- 30.12 07:30 beIN SPORTS 4: PSG - Lorient
 - 30.12 08:15 beIN SPORTS 3: Coventry - Chelsea
 - 30.12 09:00 beIN SPORTS 2: Sivasspor - Boluspor
 - 30.12 09:15 beIN SPORTS 4: Le Mans - Lille
@@ -93,7 +90,7 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 175 program
 - 31.12 12:00 beIN SPORTS 2: Batman P. - E. Erokspor
 - 31.12 12:45 beIN SPORTS 4: Rennes - Brest
 - 31.12 13:30 beIN SPORTS 3: Ipswich - Chelsea
-- 31.12 13:45 TRT SPOR YILDIZ: Vnl Kadınlar Türkiye - Brezilya Final
+- 31.12 13:45 TRT SPOR YILDIZ: Brezilya - Türkiye
 - 31.12 13:45 beIN SPORTS 2: Antalyaspor - Bodrum FK
 - 31.12 14:30 beIN SPORTS 4: Marseille - Nice
 - 31.12 15:05 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıroma - Sportıng Cp
@@ -118,6 +115,10 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 175 program
 - 01.01 01:00 S SPORT: Barcelona - Real Madrid
 - 01.01 02:30 S SPORT 2: Türkiye - Brezilya
 - 01.01 03:00 S SPORT: Beşiktaş Fuzul - Fenerbahçe Tarfin
+- 01.01 05:15 beIN SPORTS 4: Brest - Troyes
+- 01.01 07:00 beIN SPORTS 4: Le Havre - Le Mans
+- 01.01 08:45 beIN SPORTS 4: Angers - Strasbourg
+- 01.01 10:30 beIN SPORTS 4: Lorient - Lille
 
 ## ESPN maçları (önümüzdeki 48 saat)
 - 30.12 22:30 Coventry City - Brentford → —
@@ -128,15 +129,6 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 175 program
 - 30.12 23:15 Aston Villa - Liverpool → beIN SPORTS 3
 - 30.12 23:15 Ipswich Town - Chelsea → —
 - 30.12 23:15 Estoril - Alverca → —
-- 30.12 03:00 Atlanta Hawks - Chicago Bulls → —
-- 30.12 03:00 Charlotte Hornets - Orlando Magic → —
-- 30.12 03:00 Indiana Pacers - LA Clippers → —
-- 30.12 04:00 Dallas Mavericks - Miami Heat → —
-- 30.12 04:00 Memphis Grizzlies - San Antonio Spurs → —
-- 30.12 04:00 Oklahoma City Thunder - Milwaukee Bucks → —
-- 30.12 06:00 Portland Trail Blazers - Brooklyn Nets → —
-- 30.12 06:00 Sacramento Kings - Philadelphia 76ers → —
-- 30.12 06:30 Los Angeles Lakers - Houston Rockets → S SPORT
 - 31.12 03:00 Detroit Pistons - New Orleans Pelicans → —
 - 31.12 03:30 Toronto Raptors - Washington Wizards → —
 - 31.12 04:00 Chicago Bulls - Boston Celtics → —
@@ -149,6 +141,9 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 175 program
 - 31.12 23:00 Indiana Pacers - Orlando Magic → —
 - 01.01 00:00 Minnesota Timberwolves - Denver Nuggets → —
 - 01.01 02:00 Sacramento Kings - Brooklyn Nets → —
+- 01.01 04:00 New Orleans Pelicans - Los Angeles Lakers → —
+- 01.01 04:00 Oklahoma City Thunder - Miami Heat → —
+- 01.01 05:00 Phoenix Suns - New York Knicks → —
 - 30.12 22:45 Paris - Crvena → —
 - 30.12 22:30 Virtus - Milan → —
 - 30.12 22:00 Bayern - Besiktas → S SPORT 2

@@ -1,6 +1,6 @@
-# Rapor 2027-01-01 00:18 UTC
+# Rapor 2027-01-01 08:04 UTC
 
-ESPN maç: 83 · EPG program: 717 · eşleşen maç: 39
+ESPN maç: 83 · EPG program: 709 · eşleşen maç: 34
 
 ## Çekim
 ```
@@ -16,7 +16,7 @@ ch_dsmart deneme 3: 0/2 kanal, 0 program
 [info]     ERR: Request failed with status code 403
 [info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Jan 3, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 536 program
+ch_tvplus deneme 1: 9/9 kanal, 528 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
@@ -24,26 +24,21 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 182 program
 ```
 
 ## Kanal başına program
-- S SPORT: 55
+- S SPORT: 56
 - S SPORT 2: 58
 - SPORTS TV: 36
 - TRT 1: 43
-- TRT SPOR: 93
-- TRT SPOR YILDIZ: 128
+- TRT SPOR: 84
+- TRT SPOR YILDIZ: 130
 - TV8: 32
 - TV8,5: 42
 - beIN SPORTS 1: 35
 - beIN SPORTS 2: 43
 - beIN SPORTS 3: 53
 - beIN SPORTS 4: 51
-- tabii spor: 48
+- tabii spor: 46
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 01.01 02:30 S SPORT 2: Türkiye - Brezilya
-- 01.01 03:00 S SPORT: Beşiktaş Fuzul - Fenerbahçe Tarfin
-- 01.01 05:15 beIN SPORTS 4: Nice - Lens
-- 01.01 07:00 beIN SPORTS 4: Brest - Troyes
-- 01.01 07:15 beIN SPORTS 3: Hull City - Leeds
 - 01.01 08:15 beIN SPORTS 2: Kayserispor - Batman P.
 - 01.01 08:46 beIN SPORTS 4: Le Havre - Le Mans
 - 01.01 09:00 beIN SPORTS 3: Tottenham - Brighton
@@ -95,9 +90,11 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 182 program
 - 02.01 10:30 beIN SPORTS 4: PSG - Paris FC
 - 02.01 10:45 beIN SPORTS 2: A. Keçiörengücü - Igdır FK
 - 02.01 12:15 beIN SPORTS 1: Erzurumspor FK - Eyüpspor
+- 02.01 12:15 beIN SPORTS 4: Nice - Lens
 - 02.01 12:30 beIN SPORTS 2: Mardin 1969 - F. Karagümrük
 - 02.01 14:00 TRT SPOR: Vakıfbank - Göztepe Yuppo
 - 02.01 14:00 beIN SPORTS 1: Amedspor - T. Konyaspor
+- 02.01 14:00 beIN SPORTS 4: Brest - Troyes
 - 02.01 14:15 beIN SPORTS 2: Muğlaspor - Bursaspor
 - 02.01 15:45 beIN SPORTS 1: Kasımpaşa - Samsunspor
 - 02.01 16:00 beIN SPORTS 2: Manisa FK - E. Erokspor
@@ -112,6 +109,17 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 182 program
 - 02.01 22:20 tabii spor: Lask - Fenerbahçe , Uefa Şampiyonlar Ligi Grup Maçları
 - 02.01 22:45 beIN SPORTS 1: Fenerbahçe - C. Alanyaspor
 - 03.01 01:00 S SPORT: Cleveland Cavaliers - Charlotte Hornets
+- 03.01 07:15 TRT SPOR YILDIZ: Vakıfbank - Göztepe Yuppo
+- 03.01 08:00 beIN SPORTS 2: Boluspor - Antalyaspor
+- 03.01 08:00 beIN SPORTS 3: Brentford - C. Palace
+- 03.01 08:00 beIN SPORTS 4: Toulouse - Angers
+- 03.01 09:10 TRT SPOR: Motogp - Superbike 2026 Derleme
+- 03.01 09:15 beIN SPORTS 1: Gençlerbirliği - Amedspor
+- 03.01 09:45 beIN SPORTS 2: Igdır FK - Batman P.
+- 03.01 09:45 beIN SPORTS 3: Nott'm Forest - Fulham
+- 03.01 09:45 beIN SPORTS 4: Brest - Marseille
+- 03.01 09:55 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıborussıa Dortmund - Inter
+- 03.01 11:00 beIN SPORTS 1: C. Alanyaspor - Erzurumspor FK
 
 ## ESPN maçları (önümüzdeki 48 saat)
 - 01.01 23:00 Leeds United - Everton → beIN SPORTS 3
@@ -138,10 +146,6 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 182 program
 - 02.01 23:00 Troyes - Stade Rennais → beIN SPORTS 2
 - 02.01 23:30 Sporting CP - Santa Clara → —
 - 02.01 18:00 Saudi Arabia - Jordan → —
-- 01.01 02:00 Sacramento Kings - Brooklyn Nets → —
-- 01.01 04:00 New Orleans Pelicans - Los Angeles Lakers → —
-- 01.01 04:00 Oklahoma City Thunder - Miami Heat → —
-- 01.01 05:00 Phoenix Suns - New York Knicks → —
 - 02.01 01:00 Washington Wizards - San Antonio Spurs → —
 - 02.01 03:30 Detroit Pistons - Orlando Magic → —
 - 02.01 03:30 Toronto Raptors - LA Clippers → —
@@ -152,3 +156,9 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 182 program
 - 03.01 01:00 Denver Nuggets - New York Knicks → —
 - 03.01 03:00 Indiana Pacers - Minnesota Timberwolves → —
 - 03.01 03:00 New Orleans Pelicans - Miami Heat → —
+- 03.01 03:30 Atlanta Hawks - Dallas Mavericks → —
+- 03.01 04:00 Chicago Bulls - Los Angeles Lakers → —
+- 03.01 04:00 Oklahoma City Thunder - Utah Jazz → —
+- 03.01 04:30 Golden State Warriors - Brooklyn Nets → —
+- 03.01 05:00 Phoenix Suns - Sacramento Kings → —
+- 03.01 06:00 Portland Trail Blazers - Boston Celtics → —

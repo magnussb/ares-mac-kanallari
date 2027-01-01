@@ -1,6 +1,6 @@
-# Rapor 2026-12-31 18:38 UTC
+# Rapor 2027-01-01 00:18 UTC
 
-ESPN maç: 95 · EPG program: 705 · eşleşen maç: 41
+ESPN maç: 83 · EPG program: 717 · eşleşen maç: 39
 
 ## Çekim
 ```
@@ -8,44 +8,37 @@ ch_dsmart deneme 1: 0/2 kanal, 0 program
 ch_dsmart deneme 2: 0/2 kanal, 0 program
 ch_dsmart deneme 3: 0/2 kanal, 0 program
 --- ch_dsmart son log:
-[info]   [3/6] dsmart.com.tr (tr) - SporSmart.tr - Jan 2, 2027 (0 programs)
+[info]   [3/6] dsmart.com.tr (tr) - SporSmart.tr - Jan 3, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [4/6] dsmart.com.tr (tr) - SporSmart2.tr - Dec 31, 2026 (0 programs)
+[info]   [4/6] dsmart.com.tr (tr) - SporSmart2.tr - Jan 1, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [5/6] dsmart.com.tr (tr) - SporSmart2.tr - Jan 1, 2027 (0 programs)
+[info]   [5/6] dsmart.com.tr (tr) - SporSmart2.tr - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Jan 2, 2027 (0 programs)
+[info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Jan 3, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 514 program
+ch_tvplus deneme 1: 9/9 kanal, 536 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
-beIN: 4 kanal, 16 sayfa ok, 0 hata, 192 program
+beIN: 4 kanal, 16 sayfa ok, 0 hata, 182 program
 ```
 
 ## Kanal başına program
-- S SPORT: 54
-- S SPORT 2: 55
-- SPORTS TV: 35
+- S SPORT: 55
+- S SPORT 2: 58
+- SPORTS TV: 36
 - TRT 1: 43
-- TRT SPOR: 88
-- TRT SPOR YILDIZ: 136
-- TV8: 35
-- TV8,5: 20
-- beIN SPORTS 1: 42
-- beIN SPORTS 2: 47
+- TRT SPOR: 93
+- TRT SPOR YILDIZ: 128
+- TV8: 32
+- TV8,5: 42
+- beIN SPORTS 1: 35
+- beIN SPORTS 2: 43
 - beIN SPORTS 3: 53
-- beIN SPORTS 4: 50
-- tabii spor: 47
+- beIN SPORTS 4: 51
+- tabii spor: 48
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 31.12 19:15 beIN SPORTS 3: C. Palace - Bournemouth
-- 31.12 19:45 beIN SPORTS 4: Benfica - Sporting CP
-- 31.12 21:15 TRT SPOR: İspanya - Arjantin
-- 31.12 21:50 tabii spor: Lask - Fenerbahçe
-- 31.12 22:30 S SPORT 2: Inter - Parma
-- 01.01 00:30 S SPORT 2: Fenerbahçe Tarfin - Anadolu Efes
-- 01.01 01:00 S SPORT: Barcelona - Real Madrid
 - 01.01 02:30 S SPORT 2: Türkiye - Brezilya
 - 01.01 03:00 S SPORT: Beşiktaş Fuzul - Fenerbahçe Tarfin
 - 01.01 05:15 beIN SPORTS 4: Nice - Lens
@@ -63,6 +56,7 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 192 program
 - 01.01 11:45 beIN SPORTS 2: İstanbulspor - Antalyaspor
 - 01.01 12:05 tabii spor: Uefa Avrupa Konferans Ligi Futbol Karşılaşmasıajax - Getafe
 - 01.01 12:16 beIN SPORTS 4: Lorient - Lille
+- 01.01 12:30 S SPORT: Barcelona - Real Madrid
 - 01.01 12:30 beIN SPORTS 3: Fulham - Arsenal
 - 01.01 13:30 beIN SPORTS 1: T. Konyaspor - Eyüpspor
 - 01.01 13:30 beIN SPORTS 2: F.Karagümrük - Keçiörengücü
@@ -80,6 +74,7 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 192 program
 - 01.01 17:00 beIN SPORTS 2: Bursaspor - Pendikspor
 - 01.01 17:15 TRT SPOR YILDIZ: Brezilya - Türkiye
 - 01.01 17:30 beIN SPORTS 4: Auxerre - Toulouse
+- 01.01 17:45 beIN SPORTS 3: C. Palace - Bournemouth
 - 01.01 18:00 S SPORT 2: Beşiktaş Fuzul - Fenerbahçe Tarfin
 - 01.01 18:45 beIN SPORTS 1: Galatasaray - C. Alanyaspor
 - 01.01 18:45 beIN SPORTS 2: Sivasspor - Sarıyer
@@ -89,6 +84,7 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 192 program
 - 01.01 20:30 beIN SPORTS 1: Beşiktaş - Ç. Rizespor
 - 01.01 20:30 beIN SPORTS 2: Bodrum FK - Bandırmaspor
 - 01.01 20:40 tabii spor: Uefa Avrupa Konferans Ligi Futbol Karşılaşmasıkızılyıldız - Trabzonspor
+- 01.01 21:00 beIN SPORTS 4: Benfica - Sporting CP
 - 01.01 22:15 beIN SPORTS 1: Trabzonspor - Kocaelispor
 - 01.01 22:15 beIN SPORTS 2: E. Erokspor - Mardin 1969
 - 01.01 22:20 tabii spor: Uefa Avrupa Konferans Ligi Futbol Karşılaşmasımonaco - Lıncoln Red Imps
@@ -113,6 +109,9 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 192 program
 - 02.01 20:01 beIN SPORTS 2: Bandırmaspor - Sivasspor
 - 02.01 20:25 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıaek - Galatasaray
 - 02.01 21:00 beIN SPORTS 1: Trabzonspor - Beşiktaş
+- 02.01 22:20 tabii spor: Lask - Fenerbahçe , Uefa Şampiyonlar Ligi Grup Maçları
+- 02.01 22:45 beIN SPORTS 1: Fenerbahçe - C. Alanyaspor
+- 03.01 01:00 S SPORT: Cleveland Cavaliers - Charlotte Hornets
 
 ## ESPN maçları (önümüzdeki 48 saat)
 - 01.01 23:00 Leeds United - Everton → beIN SPORTS 3
@@ -126,17 +125,19 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 192 program
 - 02.01 16:00 Rayo Vallecano - Atlético Madrid → S SPORT
 - 02.01 18:15 Levante - Valencia → S SPORT
 - 02.01 20:30 Real Sociedad - Osasuna → S SPORT
+- 02.01 23:00 Espanyol - Barcelona → S SPORT
 - 02.01 14:30 Cagliari - Genoa → S SPORT 2
 - 02.01 17:00 Fiorentina - Lazio → S SPORT 2
 - 02.01 17:00 Torino - Venezia → —
 - 02.01 20:00 AS Roma - Frosinone → S SPORT 2
+- 02.01 22:45 Monza - AC Milan → S SPORT 2
 - 02.01 19:00 Brest - Marseille → —
+- 02.01 23:00 AS Monaco - Nice → beIN SPORTS 3
+- 02.01 23:00 Lorient - AJ Auxerre → beIN SPORTS 4
+- 02.01 23:00 Toulouse - Angers → —
+- 02.01 23:00 Troyes - Stade Rennais → beIN SPORTS 2
+- 02.01 23:30 Sporting CP - Santa Clara → —
 - 02.01 18:00 Saudi Arabia - Jordan → —
-- 31.12 21:00 Charlotte Hornets - San Antonio Spurs → S SPORT
-- 31.12 23:00 Atlanta Hawks - Milwaukee Bucks → —
-- 31.12 23:00 Cleveland Cavaliers - LA Clippers → —
-- 31.12 23:00 Indiana Pacers - Orlando Magic → —
-- 01.01 00:00 Minnesota Timberwolves - Denver Nuggets → —
 - 01.01 02:00 Sacramento Kings - Brooklyn Nets → —
 - 01.01 04:00 New Orleans Pelicans - Los Angeles Lakers → —
 - 01.01 04:00 Oklahoma City Thunder - Miami Heat → —
@@ -148,3 +149,6 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 192 program
 - 02.01 04:30 Houston Rockets - Dallas Mavericks → S SPORT
 - 02.01 05:30 Utah Jazz - Boston Celtics → —
 - 02.01 21:00 Charlotte Hornets - Cleveland Cavaliers → —
+- 03.01 01:00 Denver Nuggets - New York Knicks → —
+- 03.01 03:00 Indiana Pacers - Minnesota Timberwolves → —
+- 03.01 03:00 New Orleans Pelicans - Miami Heat → —

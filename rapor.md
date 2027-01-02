@@ -1,6 +1,6 @@
-# Rapor 2027-01-02 11:19 UTC
+# Rapor 2027-01-02 18:14 UTC
 
-ESPN maç: 99 · EPG program: 633 · eşleşen maç: 34
+ESPN maç: 103 · EPG program: 602 · eşleşen maç: 34
 
 ## Çekim
 ```
@@ -16,44 +16,29 @@ ch_dsmart deneme 3: 0/2 kanal, 0 program
 [info]     ERR: Request failed with status code 403
 [info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Jan 4, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 438 program
+ch_tvplus deneme 1: 9/9 kanal, 405 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
-beIN: 4 kanal, 16 sayfa ok, 0 hata, 198 program
+beIN: 4 kanal, 16 sayfa ok, 0 hata, 200 program
 ```
 
 ## Kanal başına program
-- S SPORT: 47
-- S SPORT 2: 47
+- S SPORT: 40
+- S SPORT 2: 42
 - SPORTS TV: 41
 - TRT 1: 42
-- TRT SPOR: 48
-- TRT SPOR YILDIZ: 107
-- TV8: 34
+- TRT SPOR: 40
+- TRT SPOR YILDIZ: 99
+- TV8: 35
 - TV8,5: 42
 - beIN SPORTS 1: 38
 - beIN SPORTS 2: 48
 - beIN SPORTS 3: 55
-- beIN SPORTS 4: 57
-- tabii spor: 27
+- beIN SPORTS 4: 59
+- tabii spor: 21
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 02.01 11:31 beIN SPORTS 3: Coventry - Brentford
-- 02.01 12:15 beIN SPORTS 1: Erzurumspor FK - Eyüpspor
-- 02.01 12:15 beIN SPORTS 4: Nice - Lens
-- 02.01 12:30 beIN SPORTS 2: Mardin 1969 - F. Karagümrük
-- 02.01 14:00 TRT SPOR: Vakıfbank - Göztepe Yuppo
-- 02.01 14:00 beIN SPORTS 1: Amedspor - T. Konyaspor
-- 02.01 14:00 beIN SPORTS 4: Brest - Troyes
-- 02.01 14:15 beIN SPORTS 2: Muğlaspor - Bursaspor
-- 02.01 15:45 beIN SPORTS 1: Kasımpaşa - Samsunspor
-- 02.01 15:45 beIN SPORTS 4: Le Havre - Le Mans
-- 02.01 16:00 beIN SPORTS 2: Manisa FK - E. Erokspor
-- 02.01 16:15 tabii spor: Real Betis - Como
-- 02.01 17:30 beIN SPORTS 1: Kocaelispor - Göztepe
-- 02.01 18:20 tabii spor: Liverpool - Porto
-- 02.01 18:55 TRT SPOR YILDIZ: Fenerbahçe M. - Beşiktaş
 - 02.01 19:15 beIN SPORTS 1: Gençlerbirliği - Galatasaray
 - 02.01 20:01 beIN SPORTS 2: Bandırmaspor - Sivasspor
 - 02.01 20:25 tabii spor: AEK - Galatasaray
@@ -92,25 +77,15 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 198 program
 - 03.01 19:47 beIN SPORTS 1: Samsunspor - Trabzonspor
 - 03.01 20:30 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıaek - Galatasaray
 - 03.01 21:30 beIN SPORTS 1: Ç. Rizespor - Fenerbahçe
-- 03.01 22:02 beIN SPORTS 2: Bodrum FK - A. Keçiörengücü
+- 03.01 22:03 beIN SPORTS 2: Bodrum FK - A. Keçiörengücü
 - 03.01 23:15 beIN SPORTS 1: Beşiktaş - Kocaelispor
 - 04.01 07:15 TRT SPOR YILDIZ: Nilüfer B. - Galatasaray
 
 ## ESPN maçları (önümüzdeki 48 saat)
-- 02.01 15:30 Brighton & Hove Albion - Manchester United → beIN SPORTS 3
-- 02.01 18:00 Arsenal - Ipswich Town → beIN SPORTS 3
-- 02.01 18:00 Brentford - Crystal Palace → —
-- 02.01 18:00 Liverpool - Coventry City → beIN SPORTS 4
-- 02.01 18:00 Nottingham Forest - Fulham → —
-- 02.01 18:00 Sunderland - Hull City → beIN SPORTS 2
 - 02.01 20:30 AFC Bournemouth - Aston Villa → beIN SPORTS 3
-- 02.01 16:00 Rayo Vallecano - Atlético Madrid → S SPORT
 - 02.01 18:15 Levante - Valencia → S SPORT
 - 02.01 20:30 Real Sociedad - Osasuna → S SPORT
 - 02.01 23:00 Espanyol - Barcelona → S SPORT
-- 02.01 14:30 Cagliari - Genoa → S SPORT 2
-- 02.01 17:00 Fiorentina - Lazio → S SPORT 2
-- 02.01 17:00 Torino - Venezia → —
 - 02.01 20:00 AS Roma - Frosinone → S SPORT 2
 - 02.01 22:45 Monza - AC Milan → S SPORT 2
 - 02.01 19:00 Brest - Marseille → —
@@ -119,7 +94,6 @@ beIN: 4 kanal, 16 sayfa ok, 0 hata, 198 program
 - 02.01 23:00 Toulouse - Angers → —
 - 02.01 23:00 Troyes - Stade Rennais → beIN SPORTS 2
 - 02.01 23:30 Sporting CP - Santa Clara → —
-- 02.01 18:00 Saudi Arabia - Jordan → —
 - 03.01 17:00 Chelsea - Newcastle United → beIN SPORTS 3
 - 03.01 19:30 Manchester City - Tottenham Hotspur → beIN SPORTS 3
 - 03.01 16:00 Villarreal - Sevilla → S SPORT

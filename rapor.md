@@ -1,6 +1,6 @@
-# Rapor 2027-01-01 22:41 UTC
+# Rapor 2027-01-02 03:19 UTC
 
-ESPN maç: 99 · EPG program: 664 · eşleşen maç: 34
+ESPN maç: 99 · EPG program: 673 · eşleşen maç: 34
 
 ## Çekim
 ```
@@ -8,38 +8,37 @@ ch_dsmart deneme 1: 0/2 kanal, 0 program
 ch_dsmart deneme 2: 0/2 kanal, 0 program
 ch_dsmart deneme 3: 0/2 kanal, 0 program
 --- ch_dsmart son log:
-[info]   [3/6] dsmart.com.tr (tr) - SporSmart.tr - Jan 3, 2027 (0 programs)
+[info]   [3/6] dsmart.com.tr (tr) - SporSmart.tr - Jan 4, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [4/6] dsmart.com.tr (tr) - SporSmart2.tr - Jan 1, 2027 (0 programs)
+[info]   [4/6] dsmart.com.tr (tr) - SporSmart2.tr - Jan 2, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [5/6] dsmart.com.tr (tr) - SporSmart2.tr - Jan 2, 2027 (0 programs)
+[info]   [5/6] dsmart.com.tr (tr) - SporSmart2.tr - Jan 3, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-[info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Jan 3, 2027 (0 programs)
+[info]   [6/6] dsmart.com.tr (tr) - SporSmart2.tr - Jan 4, 2027 (0 programs)
 [info]     ERR: Request failed with status code 403
-ch_tvplus deneme 1: 9/9 kanal, 494 program
+ch_tvplus deneme 1: 9/9 kanal, 478 program
 https://www.digiturk.com.tr/ -> 403
 https://izmaottvsc14.tvplus.com.tr:33207/EPG/JSON/Authenticate -> 404
 https://www.dsmart.com.tr/ -> 403
-beIN: 4 kanal, 14 sayfa ok, 2 hata, 171 program
+beIN: 4 kanal, 16 sayfa ok, 0 hata, 197 program
 ```
 
 ## Kanal başına program
-- S SPORT: 56
-- S SPORT 2: 56
+- S SPORT: 53
+- S SPORT 2: 52
 - SPORTS TV: 36
 - TRT 1: 43
-- TRT SPOR: 66
-- TRT SPOR YILDIZ: 128
-- TV8: 32
+- TRT SPOR: 57
+- TRT SPOR YILDIZ: 127
+- TV8: 33
 - TV8,5: 42
 - beIN SPORTS 1: 38
 - beIN SPORTS 2: 47
-- beIN SPORTS 3: 42
-- beIN SPORTS 4: 44
-- tabii spor: 34
+- beIN SPORTS 3: 55
+- beIN SPORTS 4: 57
+- tabii spor: 33
 
 ## Eşleşmeyen, maç gibi görünen yayınlar (önümüzdeki 48 saat)
-- 02.01 00:00 S SPORT 2: Anadolu Efes - Beşiktaş Fuzul
 - 02.01 05:15 beIN SPORTS 4: Rennes - Monaco
 - 02.01 07:00 beIN SPORTS 4: Lyon - Marseille
 - 02.01 07:15 beIN SPORTS 2: Ümraniyespor - Boluspor
@@ -76,9 +75,13 @@ beIN: 4 kanal, 14 sayfa ok, 2 hata, 171 program
 - 03.01 01:00 S SPORT: Cleveland Cavaliers - Charlotte Hornets
 - 03.01 07:15 TRT SPOR YILDIZ: Vakıfbank - Göztepe Yuppo
 - 03.01 08:00 beIN SPORTS 2: Boluspor - Antalyaspor
+- 03.01 08:00 beIN SPORTS 3: Brentford - C. Palace
+- 03.01 08:00 beIN SPORTS 4: Toulouse - Angers
 - 03.01 09:10 TRT SPOR: Motogp - Superbike 2026 Derleme
 - 03.01 09:15 beIN SPORTS 1: Gençlerbirliği - Amedspor
 - 03.01 09:45 beIN SPORTS 2: Igdır FK - Batman P.
+- 03.01 09:45 beIN SPORTS 3: Nott'm Forest - Fulham
+- 03.01 09:45 beIN SPORTS 4: Brest - Marseille
 - 03.01 09:55 tabii spor: Uefa Şampiyonlar Ligi Futbol Karşılaşmasıborussıa Dortmund - Inter
 - 03.01 11:00 beIN SPORTS 1: C. Alanyaspor - Erzurumspor FK
 - 03.01 11:30 beIN SPORTS 2: Kayserispor - Manisa FK
@@ -103,7 +106,6 @@ beIN: 4 kanal, 14 sayfa ok, 2 hata, 171 program
 - 03.01 23:15 beIN SPORTS 1: Beşiktaş - Kocaelispor
 
 ## ESPN maçları (önümüzdeki 48 saat)
-- 01.01 23:00 Leeds United - Everton → beIN SPORTS 3
 - 02.01 15:30 Brighton & Hove Albion - Manchester United → beIN SPORTS 3
 - 02.01 18:00 Arsenal - Ipswich Town → beIN SPORTS 3
 - 02.01 18:00 Brentford - Crystal Palace → —
@@ -145,7 +147,6 @@ beIN: 4 kanal, 14 sayfa ok, 2 hata, 171 program
 - 03.01 22:45 Lens - Paris Saint-Germain → beIN SPORTS 4
 - 03.01 18:30 Moreirense - Académico de Viseu → —
 - 03.01 23:30 Vitória de Guimaraes - Rio Ave → —
-- 02.01 01:00 Washington Wizards - San Antonio Spurs → —
 - 02.01 03:30 Detroit Pistons - Orlando Magic → —
 - 02.01 03:30 Toronto Raptors - LA Clippers → —
 - 02.01 04:00 Milwaukee Bucks - Philadelphia 76ers → —
@@ -163,3 +164,9 @@ beIN: 4 kanal, 14 sayfa ok, 2 hata, 171 program
 - 03.01 06:00 Portland Trail Blazers - Boston Celtics → —
 - 04.01 01:00 Denver Nuggets - Detroit Pistons → —
 - 04.01 01:30 Milwaukee Bucks - Charlotte Hornets → —
+- 04.01 02:00 Orlando Magic - Memphis Grizzlies → —
+- 04.01 03:00 Toronto Raptors - Los Angeles Lakers → —
+- 04.01 03:00 Washington Wizards - LA Clippers → —
+- 04.01 03:00 Houston Rockets - Cleveland Cavaliers → S SPORT
+- 04.01 03:00 Minnesota Timberwolves - San Antonio Spurs → —
+- 04.01 04:00 Oklahoma City Thunder - Sacramento Kings → —
